@@ -12,9 +12,8 @@ This android app combines comprehensive Python notes with a built‑in compiler,
 <p align="left">
   <img src="https://github.com/heysanzu/sanzu/raw/main/sanzu.gif" alt="Sanzu - Python notes & IDE for Android" width="100">
 </p>
-👉 <a href="https://heysanzu.github.io/sanzu/" download>
-  <button style="padding:10px 20px; background:green; color:white; border:none; border-radius:5px;">Download</button>
-</a>
+
+[![Download](https://img.shields.io/badge/⬇_Download-grey?style=for-the-badge)](https://heysanzu.github.io/sanzu/)
 
 ---
 
