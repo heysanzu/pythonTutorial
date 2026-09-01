@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="cover.gif" alt="Thumbnail" width="800">
-</p>
+![Thumbnail](cover.gif)
 
 ## Download "Sanzu" 
 This android app combines comprehensive Python notes with a built‑in compiler, so you can study and practice anywhere, without an internet connection (Offline).
