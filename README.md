@@ -131,6 +131,9 @@ python exponentPower.py
 4. Displays the result in a formatted output
 
 ---
-<p align="center">
-  Shahnewaz (<a href="https://github.com/heysanzu">@heysanzu</a>)
-</p>
+
+```bash
+git clone https://github.com/heysanzu/python.git
+cd python
+```
+Maintained by [@heysanzu](https://github.com/heysanzu)
