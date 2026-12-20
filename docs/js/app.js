@@ -132,6 +132,8 @@ function codeBox(topic, file, text) {
         ${chips}
         <a class="bar-btn" href="${GITHUB_TREE}${topic.path}/${file}" target="_blank" rel="noopener">${ICONS.external}<span>GitHub</span></a>
         <button type="button" class="bar-btn" data-ide>${ICONS.play}<span>Try in IDE</span></button>
+        <button type="button" class="bar-btn" data-download>${ICONS.download}<span>Download</span></button>
+        <button type="button" class="bar-btn" data-image>${ICONS.image}<span>Image</span></button>
         <button type="button" class="bar-btn" data-copy>${ICONS.copy}<span>Copy</span></button>
       </div>
       <pre class="code">${highlightPython(text.replace(/\n$/, ""))}</pre>
@@ -193,6 +195,14 @@ function bindCodeBox(topic, text) {
     state.ideSeed = { code: text, name: file.split("/").pop() };
     location.hash = "#/ide";
   });
+
+  const slug = topic.id.replace(/^\d+-/, "");
+  const activeFile = topic.activeFile || topic.files[0];
+  const baseName = activeFile.split("/").pop();
+  const downloadName = baseName === "main.py" ? `${slug}.py` : baseName;
+
+  panel.querySelector("[data-download]").addEventListener("click", () => downloadPython(text, downloadName));
+  panel.querySelector("[data-image]").addEventListener("click", () => downloadImage(text, downloadName));
 
   const copyBtn = panel.querySelector("[data-copy]");
   copyBtn.addEventListener("click", async () => {

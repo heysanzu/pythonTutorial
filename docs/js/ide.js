@@ -35,6 +35,8 @@ function mountIde(root, seed) {
         <button type="button" class="btn small" id="ideRun">${ICONS.play}<span>Run</span></button>
         <button type="button" class="bar-btn" id="ideStop" disabled>Stop</button>
         <button type="button" class="bar-btn" id="ideReset">Reset</button>
+        <button type="button" class="bar-btn" id="ideDownload">${ICONS.download}<span>Download</span></button>
+        <button type="button" class="bar-btn" id="ideImage">${ICONS.image}<span>Image</span></button>
         <button type="button" class="bar-btn" id="ideCopy">${ICONS.copy}<span>Copy</span></button>
         <span class="ide-status" id="ideStatus">Ready</span>
       </div>
@@ -176,6 +178,10 @@ function mountIde(root, seed) {
     images.innerHTML = "";
     paint();
   });
+
+  const exportName = () => (seed ? seed.name : "main.py");
+  el("ideDownload").addEventListener("click", () => downloadPython(code.value, exportName(), true));
+  el("ideImage").addEventListener("click", () => downloadImage(code.value, exportName()));
 
   el("ideCopy").addEventListener("click", async (e) => {
     const button = e.currentTarget;

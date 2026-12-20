@@ -1,7 +1,7 @@
 const PY_KEYWORDS = new Set(
   "and as assert async await break case class continue def del elif else except finally for from global if import in is lambda match nonlocal not or pass raise return try while with yield".split(" ")
 );
-const PY_CONSTANTS = new Set(["True", "False", "None", "self", "cls"]);
+const PY_CONSTANTS = new Set(["True", "False", "None"]);
 const PY_BUILTINS = new Set(
   "abs all any bin bool bytes callable chr dict dir divmod enumerate filter float format frozenset getattr hasattr hash int isinstance issubclass iter len list map max min next object open ord pow print property range repr reversed round set setattr slice sorted staticmethod str sum super tuple type vars zip".split(" ")
 );
@@ -18,22 +18,16 @@ const PY_TOKEN = new RegExp(
   "g"
 );
 
-function wrapToken(cls, text) {
-  return escapeHtml(text)
-    .split("\n")
-    .map((part) => (cls ? `<span class="tok-${cls}">${part}</span>` : part))
-    .join("\n");
-}
-
-function highlightPython(code) {
-  let out = "";
+function pythonTokens(code) {
+  const tokens = [];
   let last = 0;
   let prevWord = "";
 
   for (const match of code.matchAll(PY_TOKEN)) {
-    out += escapeHtml(code.slice(last, match.index));
-    const { doc, comment, string, number, deco, word } = match.groups;
     const text = match[0];
+    if (match.index > last) tokens.push({ cls: "", text: code.slice(last, match.index) });
+
+    const { doc, comment, string, number, deco, word } = match.groups;
     let cls = "";
 
     if (doc || string) cls = "s";
@@ -41,19 +35,43 @@ function highlightPython(code) {
     else if (number) cls = "n";
     else if (deco) cls = "d";
     else if (word) {
-      if (PY_KEYWORDS.has(word) || PY_CONSTANTS.has(word)) cls = "k";
+      const isCall = code[match.index + text.length] === "(";
+      if (code[match.index - 1] === ".") cls = isCall ? "p" : "";
       else if (prevWord === "def" || prevWord === "class") cls = "f";
+      else if (PY_KEYWORDS.has(word)) cls = "k";
+      else if (word === "self" || word === "cls") cls = "v";
+      else if (PY_CONSTANTS.has(word)) cls = "m";
       else if (PY_BUILTINS.has(word)) cls = "b";
+      else if (isCall) cls = "p";
       prevWord = word;
     }
 
-    out += wrapToken(cls, text);
+    tokens.push({ cls, text });
     last = match.index + text.length;
   }
 
-  out += escapeHtml(code.slice(last));
-  return out
-    .split("\n")
-    .map((line) => `<span class="ln">${line}</span>`)
+  if (last < code.length) tokens.push({ cls: "", text: code.slice(last) });
+  return tokens;
+}
+
+function tokensToLines(tokens) {
+  const lines = [[]];
+  for (const token of tokens) {
+    token.text.split("\n").forEach((part, i) => {
+      if (i > 0) lines.push([]);
+      if (part) lines[lines.length - 1].push({ cls: token.cls, text: part });
+    });
+  }
+  return lines;
+}
+
+function highlightPython(code) {
+  return tokensToLines(pythonTokens(code))
+    .map((line) => {
+      const inner = line
+        .map((t) => (t.cls ? `<span class="tok-${t.cls}">${escapeHtml(t.text)}</span>` : escapeHtml(t.text)))
+        .join("");
+      return `<span class="ln">${inner}</span>`;
+    })
     .join("");
 }

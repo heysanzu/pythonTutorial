@@ -17,6 +17,16 @@
   --shadow: #111111;
   --header-h: 56px;
   --sidebar-w: 292px;
+  --c-kw: #d6336c;
+  --c-str: #2b8a3e;
+  --c-com: #868e96;
+  --c-num: #e67700;
+  --c-deco: #9c36b5;
+  --c-def: #1864ab;
+  --c-call: #1971c2;
+  --c-builtin: #0b7285;
+  --c-const: #e8590c;
+  --c-self: #7048e8;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
   color-scheme: light;
 }
@@ -30,6 +40,16 @@
   --ink: #eeeeee;
   --on-ink: #0b0b0b;
   --shadow: #eeeeee;
+  --c-kw: #ff6b9a;
+  --c-str: #8ce99a;
+  --c-com: #7d868e;
+  --c-num: #ffa94d;
+  --c-deco: #da77f2;
+  --c-def: #4dabf7;
+  --c-call: #a5d8ff;
+  --c-builtin: #3bc9db;
+  --c-const: #ffa94d;
+  --c-self: #b197fc;
   color-scheme: dark;
 }
 
@@ -628,3 +648,17 @@ pre.hl .ln { display: block; height: var(--lh); }
   .ide-grid { grid-template-columns: minmax(0, 1fr); }
   .editor { height: 420px; }
 }
+
+.tok-m { font-weight: 700; }
+.tok-v { font-style: italic; }
+
+.editor .hl .tok-k { color: var(--c-kw); font-weight: 400; }
+.editor .hl .tok-s { color: var(--c-str); }
+.editor .hl .tok-c { color: var(--c-com); font-style: italic; opacity: 1; }
+.editor .hl .tok-n { color: var(--c-num); text-decoration: none; }
+.editor .hl .tok-d { color: var(--c-deco); opacity: 1; }
+.editor .hl .tok-f { color: var(--c-def); text-decoration: none; }
+.editor .hl .tok-p { color: var(--c-call); }
+.editor .hl .tok-b { color: var(--c-builtin); font-style: normal; }
+.editor .hl .tok-m { color: var(--c-const); font-weight: 400; }
+.editor .hl .tok-v { color: var(--c-self); }
