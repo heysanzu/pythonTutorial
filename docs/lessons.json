@@ -1,0 +1,339 @@
+[
+  {
+    "id": "01-basics",
+    "title": "Basics",
+    "topics": [
+      {
+        "id": "01-hello-world",
+        "title": "Hello World",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-variables-data-types",
+        "title": "Variables and Data Types",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-input-output",
+        "title": "Input and Output",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-operators",
+        "title": "Operators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-strings",
+        "title": "Strings",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-conditionals",
+        "title": "Conditionals",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "07-loops",
+        "title": "Loops",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-data-structures",
+    "title": "Data Structures",
+    "topics": [
+      {
+        "id": "01-lists",
+        "title": "Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-tuples",
+        "title": "Tuples",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-sets",
+        "title": "Sets",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-dictionaries",
+        "title": "Dictionaries",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-comprehensions",
+        "title": "Comprehensions",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03-functions",
+    "title": "Functions",
+    "topics": [
+      {
+        "id": "01-functions",
+        "title": "Functions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-lambda-map-filter",
+        "title": "Lambda, map, filter, sorted",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-scope-recursion",
+        "title": "Scope, Closures and Recursion",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-oop",
+    "title": "OOP",
+    "topics": [
+      {
+        "id": "01-classes-objects",
+        "title": "Classes and Objects",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-inheritance",
+        "title": "Inheritance and Polymorphism",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-dunder-methods",
+        "title": "Dunder (Magic) Methods",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-intermediate",
+    "title": "Intermediate",
+    "topics": [
+      {
+        "id": "01-file-handling",
+        "title": "File Handling",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-exceptions",
+        "title": "Exception Handling",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-modules-packages",
+        "title": "Modules and Packages",
+        "files": [
+          "main.py",
+          "mathtools/__init__.py",
+          "mathtools/basic.py"
+        ]
+      },
+      {
+        "id": "04-iterators-generators",
+        "title": "Iterators and Generators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-decorators",
+        "title": "Decorators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-regex",
+        "title": "Regular Expressions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "07-datetime-json",
+        "title": "Datetime and JSON",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "06-advanced",
+    "title": "Advanced",
+    "topics": [
+      {
+        "id": "01-context-managers",
+        "title": "Context Managers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-type-hints",
+        "title": "Type Hints",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-threading-asyncio",
+        "title": "Concurrency: Threads and Asyncio",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-testing",
+        "title": "Testing",
+        "files": [
+          "calculator.py",
+          "test_calculator.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07-data-science",
+    "title": "Data Science",
+    "topics": [
+      {
+        "id": "01-numpy",
+        "title": "NumPy",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-pandas",
+        "title": "Pandas",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-matplotlib",
+        "title": "Matplotlib",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "08-machine-learning",
+    "title": "Machine Learning",
+    "topics": [
+      {
+        "id": "01-ml-intro",
+        "title": "Introduction to Machine Learning",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-linear-regression",
+        "title": "Linear Regression",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-classification",
+        "title": "Classification",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-clustering",
+        "title": "Clustering (Unsupervised Learning)",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-model-evaluation",
+        "title": "Model Evaluation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-neural-network",
+        "title": "Neural Network from Scratch",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09-projects",
+    "title": "Projects",
+    "topics": [
+      {
+        "id": "01-todo-cli",
+        "title": "Project: To-Do CLI",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-number-guessing-game",
+        "title": "Project: Number Guessing Game",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  }
+]
