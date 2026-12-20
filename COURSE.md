@@ -122,6 +122,19 @@ This list is generated automatically by `scripts/build_manifest.py`.
 5. [Dynamic Programming](10-algorithms/05-dynamic-programming)
 6. [Backtracking](10-algorithms/06-backtracking)
 
+### 11 Practice Programs
+
+1. [Even or Odd](11-practice/001-even-or-odd)
+2. [Factorial](11-practice/002-factorial)
+3. [Fibonacci Series](11-practice/003-fibonacci-series)
+4. [Prime Number Check](11-practice/004-prime-number-check)
+5. [Palindrome Check](11-practice/005-palindrome-check)
+6. [Armstrong Number](11-practice/006-armstrong-number)
+7. [Reverse a Number](11-practice/007-reverse-a-number)
+8. [GCD and LCM](11-practice/008-gcd-and-lcm)
+9. [Leap Year](11-practice/009-leap-year)
+10. [Temperature Converter](11-practice/010-temperature-converter)
+
 ## Requirements
 
 Python 3.10 or newer. Data science and machine learning topics need the libraries in `requirements.txt`.

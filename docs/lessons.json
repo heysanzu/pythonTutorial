@@ -502,5 +502,81 @@
         ]
       }
     ]
+  },
+  {
+    "id": "11-practice",
+    "title": "Practice Programs",
+    "topics": [
+      {
+        "id": "001-even-or-odd",
+        "title": "Even or Odd",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-factorial",
+        "title": "Factorial",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-fibonacci-series",
+        "title": "Fibonacci Series",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-prime-number-check",
+        "title": "Prime Number Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-palindrome-check",
+        "title": "Palindrome Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-armstrong-number",
+        "title": "Armstrong Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-reverse-a-number",
+        "title": "Reverse a Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-gcd-and-lcm",
+        "title": "GCD and LCM",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-leap-year",
+        "title": "Leap Year",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-temperature-converter",
+        "title": "Temperature Converter",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
   }
 ]
