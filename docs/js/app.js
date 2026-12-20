@@ -16,6 +16,8 @@ const state = { sections: [], flat: [], cache: new Map() };
 function initIcons() {
   els.menuBtn.innerHTML = ICONS.menu;
   document.getElementById("githubLink").innerHTML = ICONS.github;
+  document.getElementById("ideNavLink").innerHTML = ICONS.terminal;
+  document.getElementById("ideSideLink").innerHTML = `${ICONS.terminal}<span>Python IDE</span>`;
   document.getElementById("searchIcon").innerHTML = ICONS.search;
   applyTheme(localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
 }
@@ -104,9 +106,11 @@ function renderHome() {
       <div class="stats">
         <span class="stat">${topicCount} topics</span>
         <span class="stat">${state.sections.length} parts</span>
+        <span class="stat">Online Python IDE</span>
         <span class="stat">Free and open source</span>
       </div>
       <a class="btn" href="#/${first.path}">${ICONS.play}<span>Start learning</span></a>
+      <a class="btn ghost" href="#/ide">${ICONS.terminal}<span>Open IDE</span></a>
       <a class="btn ghost" href="https://github.com/${REPO}" target="_blank" rel="noopener">${ICONS.github}<span>View on GitHub</span></a>
     </section>
     <section class="cards">${cards}</section>`;
@@ -127,6 +131,7 @@ function codeBox(topic, file, text) {
         ${topic.files.length > 1 ? `<span class="name">${topic.path.split("/").pop()}/</span>` : ""}
         ${chips}
         <a class="bar-btn" href="${GITHUB_TREE}${topic.path}/${file}" target="_blank" rel="noopener">${ICONS.external}<span>GitHub</span></a>
+        <button type="button" class="bar-btn" data-ide>${ICONS.play}<span>Try in IDE</span></button>
         <button type="button" class="bar-btn" data-copy>${ICONS.copy}<span>Copy</span></button>
       </div>
       <pre class="code">${highlightPython(text.replace(/\n$/, ""))}</pre>
@@ -183,6 +188,12 @@ function bindCodeBox(topic, text) {
     })
   );
 
+  panel.querySelector("[data-ide]").addEventListener("click", () => {
+    const file = topic.activeFile || topic.files[0];
+    state.ideSeed = { code: text, name: file.split("/").pop() };
+    location.hash = "#/ide";
+  });
+
   const copyBtn = panel.querySelector("[data-copy]");
   copyBtn.addEventListener("click", async () => {
     try {
@@ -201,8 +212,16 @@ function renderMissing() {
 
 function route() {
   const [sectionId, topicId, tab] = location.hash.replace(/^#\/?/, "").split("/");
-  if (sectionId && topicId) renderTopic(sectionId, topicId, tab === "code" ? "code" : "learn");
+  const onIde = sectionId === "ide";
+  document.getElementById("ideSideLink").classList.toggle("active", onIde);
+
+  if (onIde) {
+    mountIde(els.content, state.ideSeed);
+    state.ideSeed = null;
+    document.title = "Python IDE - Python Tutorial";
+  } else if (sectionId && topicId) renderTopic(sectionId, topicId, tab === "code" ? "code" : "learn");
   else renderHome();
+
   buildNav(els.search.value);
   setMenu(false);
   window.scrollTo(0, 0);

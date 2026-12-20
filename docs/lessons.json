@@ -92,6 +92,13 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "06-collections-module",
+        "title": "The collections Module",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
@@ -203,6 +210,34 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "08-os-sys-argparse",
+        "title": "os, sys and argparse",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "09-logging",
+        "title": "Logging",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "10-csv-files",
+        "title": "CSV Files",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "11-sqlite-database",
+        "title": "SQLite Database",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
@@ -238,6 +273,27 @@
           "calculator.py",
           "test_calculator.py"
         ]
+      },
+      {
+        "id": "05-multiprocessing",
+        "title": "Multiprocessing",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-design-patterns",
+        "title": "Design Patterns",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "07-profiling-optimization",
+        "title": "Profiling and Optimization",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
@@ -262,6 +318,13 @@
       {
         "id": "03-matplotlib",
         "title": "Matplotlib",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-data-cleaning-eda",
+        "title": "Data Cleaning and EDA",
         "files": [
           "main.py"
         ]
@@ -313,6 +376,34 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "07-feature-engineering",
+        "title": "Feature Engineering",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "08-text-classification",
+        "title": "Text Classification (NLP Basics)",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "09-pca-dimensionality-reduction",
+        "title": "PCA: Dimensionality Reduction",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "10-saving-models",
+        "title": "Saving and Loading Models",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
@@ -330,6 +421,82 @@
       {
         "id": "02-number-guessing-game",
         "title": "Project: Number Guessing Game",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-password-generator",
+        "title": "Project: Password Generator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-tic-tac-toe",
+        "title": "Project: Tic-Tac-Toe",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-expense-tracker",
+        "title": "Project: Expense Tracker",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-quiz-game",
+        "title": "Project: Quiz Game",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "10-algorithms",
+    "title": "Algorithms",
+    "topics": [
+      {
+        "id": "01-binary-search",
+        "title": "Binary Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-linked-list",
+        "title": "Linked List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-stack-and-queue",
+        "title": "Stack and Queue",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-graph-traversal",
+        "title": "Graph Traversal: BFS and DFS",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-dynamic-programming",
+        "title": "Dynamic Programming",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-backtracking",
+        "title": "Backtracking",
         "files": [
           "main.py"
         ]
