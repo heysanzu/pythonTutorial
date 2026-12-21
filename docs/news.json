@@ -1,82 +1,110 @@
 {
- "updated": "2026-12-21T03:06:34+00:00",
+ "updated": "2026-12-21T15:02:10+00:00",
  "items": [
   {
-   "title": "Python's deque: Implement Efficient Queues and Stacks",
-   "link": "https://realpython.com/python-deque/",
+   "title": "Linear Algebra in Python: Matrix Inverses and Least Squares",
+   "link": "https://realpython.com/python-linear-algebra/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Use a Python deque to efficiently append and pop elements from both ends of a sequence, build queues and stacks, and set maxlen for history buffers."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn Python linear algebra with scipy.linalg: use determinants and matrix inverses, fit polynomials, and predict car prices with least squares."
   },
   {
-   "title": "Exploring HTTPS With Python",
-   "link": "https://realpython.com/python-https/",
+   "title": "Using the \"and\" Boolean Operator in Python",
+   "link": "https://realpython.com/python-and-operator/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn how the Python \"and\" operator works, how it short-circuits, and how to use it to combine conditions and objects in your own code."
   },
   {
-   "title": "Python's sum(): The Pythonic Way to Sum Values",
-   "link": "https://realpython.com/python-sum-function/",
+   "title": "Using the \"not\" Boolean Operator in Python",
+   "link": "https://realpython.com/python-not-operator/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Learn how to use Python's sum() to add numeric values, concatenate lists and tuples, and pick better alternatives when sum() falls short."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn how Python's not operator works, how to use it in Boolean and non-Boolean contexts, and how to avoid unnecessary negative logic."
   },
   {
-   "title": "Invalid Syntax in Python: What It Means and How to Fix It",
-   "link": "https://realpython.com/invalid-syntax-python/",
+   "title": "Django Templates: Built-in Tags and Filters",
+   "link": "https://realpython.com/django-templates-tags-filters/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Learn what SyntaxError: invalid syntax means in Python and how to fix it. See common causes like missing quotes, brackets, and misspelled keywords."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn how Django templates use built-in tags and filters for conditional blocks, loops, inheritance, and string and list formatting in your HTML."
   },
   {
-   "title": "Build an LLM RAG Chatbot With LangChain",
-   "link": "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+   "title": "Representing Rational Numbers With Python Fractions",
+   "link": "https://realpython.com/python-fractions/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Build an LLM RAG chatbot in Python with LangChain and Neo4j. Retrieve structured and unstructured data and serve it through a FastAPI app."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn how the Python Fraction data type represents rational numbers precisely, avoiding the rounding errors of binary floating-point arithmetic."
   },
   {
-   "title": "Getting Started With Testing in Python",
-   "link": "https://realpython.com/python-testing/",
+   "title": "Python Descriptors: An Introduction",
+   "link": "https://realpython.com/python-descriptors/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Learn Python testing by writing unit and integration tests, measuring performance, and uncovering security issues. Find bugs before your users do!"
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn what Python descriptors are, how the descriptor protocol and the attribute lookup chain work, and when descriptors come in handy."
   },
   {
-   "title": "Hugging Face Transformers: Leverage Open-Source AI in Python",
-   "link": "https://realpython.com/huggingface-transformers/",
+   "title": "AI Red Teaming in Python: Attack Your LLM Agent With PyRIT",
+   "link": "https://realpython.com/ai-red-teaming/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Get hands-on with Hugging Face Transformers in Python. Download, run, and inspect pretrained open-source AI models, and speed up inference on GPUs."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn AI red teaming in Python. Point PyRIT at your own LLM agent, run prompt injection attacks, and rerun them to verify your hardening works."
   },
   {
-   "title": "pytest Tutorial: Effective Python Testing",
-   "link": "https://realpython.com/pytest-python-testing/",
+   "title": "The Beginner's Guide to Python Turtle",
+   "link": "https://realpython.com/beginners-guide-python-turtle/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Master pytest with this hands-on tutorial. Learn fixtures, parametrize, marks, and plugins to write fast, effective Python test suites."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn the basics of Python programming as you draw shapes and build a race game with the interactive, beginner-friendly Python turtle library."
   },
   {
-   "title": "NiceGUI: A Browser Frontend for Your Python Code",
-   "link": "https://realpython.com/nicegui/",
+   "title": "Using the len() Function in Python",
+   "link": "https://realpython.com/len-python-function/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn how to use len() in Python with strings, lists, NumPy arrays, and pandas DataFrames, and how to support len() in your own classes."
   },
   {
-   "title": "How to Launch an HTTP Server in One Line of Python Code",
-   "link": "https://realpython.com/python-http-server/",
+   "title": "Reverse Strings in Python: reversed(), Slicing, and More",
+   "link": "https://realpython.com/reverse-string-python/",
    "source": "Real Python",
-   "date": "2026-12-20T14:00:00+00:00",
-   "summary": "Launch a Python HTTP server with one command, then extend it to serve dynamic content, run CGI scripts, and encrypt traffic over HTTPS."
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Learn how to reverse strings in Python with slicing, reversed(), and .join(), and how to build reversed strings by hand with loops and recursion."
   },
   {
-   "title": "Quiz: Asynchronous Tasks With Django and Celery",
-   "link": "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
+   "title": "Quiz: Using Python datetime to Work With Dates and Times",
+   "link": "https://realpython.com/quizzes/python-datetime/",
    "source": "Real Python",
-   "date": "2026-12-20T12:00:00+00:00",
-   "summary": "Test your understanding of Celery in Django. Offload slow work to a task queue, use Redis as a message broker, and send tasks with .delay()."
+   "date": "2026-12-21T12:00:00+00:00",
+   "summary": "Practice working with dates and times in Python, from parsing strings and handling time zones to date arithmetic with timedelta and relativedelta."
+  },
+  {
+   "title": "Quiz: AI Red Teaming in Python: Attack Your LLM Agent With PyRIT",
+   "link": "https://realpython.com/quizzes/ai-red-teaming/",
+   "source": "Real Python",
+   "date": "2026-12-21T12:00:00+00:00",
+   "summary": "Test your understanding of AI red teaming in Python with PyRIT, from prompt injection probes to scoring replies and verifying fixes."
+  },
+  {
+   "title": "Django Weblog: 2026 Code of Conduct Transparency Report",
+   "link": "https://www.djangoproject.com/weblog/2026/dec/21/2026-coc-transparency-report/",
+   "source": "Planet Python",
+   "date": "2026-12-21T08:05:30+00:00",
+   "summary": "The Code of Conduct Working Group received 4 reports and met 11 times in 2026. This transparency report is a brief account of how those reports were handled, along with..."
+  },
+  {
+   "title": "scikit-learn: scikit-learn release 1.10: categorical trees, sparse GLMs, faster fits",
+   "link": "https://blog.scikit-learn.org/updates/release-1-10/",
+   "source": "Planet Python",
+   "date": "2026-12-21T00:00:00+00:00",
+   "summary": "Author: Dea María Léon Decision trees and random forests now speak categories Tabular data is full of categories: countries, product types, payment methods, colors..."
+  },
+  {
+   "title": "HoloViz: Panel 1.12.0 Release",
+   "link": "https://blog.holoviz.org/posts/panel_release_1.12/",
+   "source": "Planet Python",
+   "date": "2026-12-21T00:00:00+00:00",
+   "summary": ""
   },
   {
    "title": "Mike C. Fletcher: Wayland Direct to Hardware Encoding",
@@ -84,6 +112,13 @@
    "source": "Planet Python",
    "date": "2026-12-20T07:34:58+00:00",
    "summary": "So I created a little spike test that creates a captive Wayland desktop that lets you capture the output from another application directly into a GPU buffer. It builds..."
+  },
+  {
+   "title": "LernerPython blog, from Reuven Lerner: Python dateparser: Returning timezone-aware datetimes",
+   "link": "https://lernerpython.com/2026/12/20/python-dateparser-returning-timezone-aware-datetimes/",
+   "source": "Planet Python",
+   "date": "2026-12-20T07:00:00+00:00",
+   "summary": "Using “dateparser” in Python, and want a timezone-aware value returned? Use the setting: parse('2 days ago') # returns naive parse('2 days ago'..."
   },
   {
    "title": "Seth Michael Larson: How does your timezone affect CVE dwell times?",
@@ -98,13 +133,6 @@
    "source": "Planet Python",
    "date": "2026-12-19T20:08:14+00:00",
    "summary": "This past week, I reviewed how our coding agents were set up in Stark, our operations app. Many of our team rules were not in the repo. They lived in my user-level..."
-  },
-  {
-   "title": "Quiz: Continuous Integration With Python: An Introduction",
-   "link": "https://realpython.com/quizzes/python-continuous-integration/",
-   "source": "Real Python",
-   "date": "2026-12-19T12:00:00+00:00",
-   "summary": "Test your understanding of continuous integration in Python, from automated builds and unit tests to staging environments and deployable artifacts."
   },
   {
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -170,13 +198,6 @@
    "summary": "The Python Steering Council 2027 election results are in and congratulations to the new Python Steering Council! Dino Viehland Emma Smith Savannah Ostrowski Thomas..."
   },
   {
-   "title": "PyCon: Apply for Free Booth Space on Startup Row at PyCon US 2027 in Long Beach!",
-   "link": "https://pycon.blogspot.com/2026/12/apply-for-free-booth-space-on-startup.html",
-   "source": "Planet Python",
-   "date": "2026-12-17T15:34:09+00:00",
-   "summary": "Calling all startup founders and aspiring entrepreneurs: did you know that PyCon US has been giving away free booth space to early-stage tech companies since 2011? Did..."
-  },
-  {
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "source": "Hugging Face",
@@ -196,27 +217,6 @@
    "source": "Python Software Foundation",
    "date": "2026-12-16T16:52:32.138000+00:00",
    "summary": "We are excited to share the results of the ninth official annual Python Developers Survey . This survey is done yearly as a collaborative effort between the Python..."
-  },
-  {
-   "title": "The Python Coding Stack: The Productivity Dividend",
-   "link": "https://notes.the-near-future.com/p/the-productivity-dividend",
-   "source": "Planet Python",
-   "date": "2026-12-16T16:30:44+00:00",
-   "summary": "Subscribe now stephengruppetta.com"
-  },
-  {
-   "title": "PyCharm: The State of Python 2026: Key Takeaways and Ecosystem Trends",
-   "link": "https://blog.jetbrains.com/pycharm/2026/12/the-state-of-python-2026-key-takeaways-and-ecosystem-trends/",
-   "source": "Planet Python",
-   "date": "2026-12-16T16:19:40+00:00",
-   "summary": "The results of the Python Developers Survey 2026 are now available! Conducted annually by the Python Software Foundation in collaboration with the JetBrains PyCharm..."
-  },
-  {
-   "title": "Django Weblog: Hitting the Home Stretch: Help Us Reach the Django Software Foundation's 2026 Goal!",
-   "link": "https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising/",
-   "source": "Planet Python",
-   "date": "2026-12-16T14:00:00+00:00",
-   "summary": "As 2026 comes to a close, we want to share an update and say thank you. At the start of the year, we raised our fundraising goal from $300,000 to $500,000. Thanks to our..."
   },
   {
    "title": "Hugging Face Memo Series",
