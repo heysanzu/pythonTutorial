@@ -1,139 +1,90 @@
 ![Thumbnail](cover.gif)
 
-## Download "Sanzu" 
-This android app combines comprehensive Python notes with a built‑in compiler, so you can study and practice anywhere, without an internet connection (Offline).
+# Python Tutorial: Zero to Hero
 
-**How to Use:**
-- `Download` the appropriate version for your device.
-- `Install` the app (on Android, allow installation from `unknown sources` if needed).
-- `Open` the app and start exploring `Python notes` or use the `compiler`.
+Learn Python from your first `print()` to machine learning. Every topic is one folder with an explanation (`README.md`) and runnable code (`main.py`). Read it on GitHub, or use the website, which has an online Python IDE, diagrams and a news feed.
+
+[![Website](https://img.shields.io/badge/Website-heysanzu.github.io%2FpythonTutorial-111111?style=for-the-badge)](https://heysanzu.github.io/pythonTutorial/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-777777?style=for-the-badge)](https://www.python.org/)
+[![Author](https://img.shields.io/badge/Author-%40heysanzu-333333?style=for-the-badge)](https://github.com/heysanzu)
+
+---
+
+## What is inside
+
+| Folder | What you learn |
+|--------|----------------|
+| [`01-basics`](01-basics) | print, variables, input, operators, strings, conditions, loops |
+| [`02-data-structures`](02-data-structures) | lists, tuples, sets, dictionaries, comprehensions, collections |
+| [`03-functions`](03-functions) | functions, lambda, scope, closures, recursion |
+| [`04-oop`](04-oop) | classes, inheritance, dunder methods, dataclasses |
+| [`05-intermediate`](05-intermediate) | files, exceptions, modules, generators, decorators, regex, JSON, CSV, SQLite, logging |
+| [`06-advanced`](06-advanced) | context managers, type hints, threads, asyncio, multiprocessing, testing, patterns, profiling |
+| [`07-data-science`](07-data-science) | NumPy, Pandas, Matplotlib, data cleaning |
+| [`08-machine-learning`](08-machine-learning) | regression, classification, clustering, evaluation, neural network, NLP, PCA, saving models |
+| [`09-projects`](09-projects) | to-do app, guessing game, password generator, tic-tac-toe, expense tracker, quiz |
+| [`10-algorithms`](10-algorithms) | binary search, linked list, stack and queue, graphs, dynamic programming, backtracking |
+| [`11-practice`](11-practice) | practice programs, 10 new ones published every day |
+| [`12-interview-questions`](12-interview-questions) | interview questions with answers and coding round problems |
+| [`13-viva-questions`](13-viva-questions) | short viva questions for each part of the course |
+| [`14-flowcharts`](14-flowcharts) | flowcharts with algorithm steps and code |
+| [`15-design`](15-design) | UML, ER and sequence diagrams, SOLID, design patterns, system design |
+
+The full list of topics is in [`COURSE.md`](COURSE.md), generated automatically.
+
+## Website features
+
+- **Python IDE** that runs in your browser, with syntax colours, input support and plots
+- **Download** any code as a `.py` file or as an image card with the `@heysanzu` watermark
+- **Diagrams** drawn from text, light and dark theme
+- **News** from Python and machine learning sites, refreshed every few hours
+- Fully responsive for mobile, tablet and desktop
+
+## Run it yourself
+
+```bash
+git clone https://github.com/heysanzu/pythonTutorial.git
+cd pythonTutorial
+python -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+cd 01-basics/01-hello-world
+python main.py
+```
+
+Go in order. Read the README, run the code, change it, break it, fix it. Data science and machine learning topics need the libraries in `requirements.txt`.
+
+## How the repository works
+
+```text
+01-basics ... 15-design   course content, one folder per topic
+queue/                    programs waiting to be published
+scripts/                  build_manifest.py, release.py, fetch_news.py
+docs/                     the website (HTML, CSS, JavaScript)
+.github/workflows/        deploy, daily release and news updates
+```
+
+- **Daily programs:** every day at 03:30 UTC a workflow moves the next 10 folders from `queue/` into `11-practice/` and redeploys the site.
+- **News:** a workflow refreshes `docs/news.json` every 6 hours.
+- **Add your own program:** create `queue/NNN-name/` with a `README.md` (first line is the title) and a `main.py`. Details are in [`queue/README.md`](queue/README.md).
+
+---
+
+## Also by me: Sanzu
+
+Sanzu is an Android app that combines Python notes with a built-in compiler, so you can study and practise offline.
+
+**How to use:**
+- `Download` the app and `Install` it (on Android, allow installation from `unknown sources` if needed).
+- `Open` it and explore the `Python notes`, or use the `compiler`.
 - Write your code in the editor, tap `Run`, and see the `output` instantly.
 
 <p align="left">
   <img src="https://github.com/heysanzu/sanzu/raw/main/sanzu.gif" alt="Sanzu - Python notes & IDE for Android" width="100">
 </p>
 
-[![Download](https://img.shields.io/badge/⬇_Download-grey?style=for-the-badge)](https://heysanzu.github.io/sanzu/)
+[![Download Sanzu](https://img.shields.io/badge/Download-Sanzu-grey?style=for-the-badge)](https://heysanzu.github.io/sanzu/)
 
 ---
 
-## 1. Hello! Python
-Print 'Hello, World!' to console.
-```python
-print("Hello, World!")
-print("I'm Sanzu")
-```
-**Run the program:**
-```bash
-python hello.py
-```
-**Output:**
-```
-Hello, World!
-I'm Sanzu
-```
----
-## 2. Circle
-A simple Python program that calculates the area and circumference of a circle.
-- Area: π × r²
-- Circumference: 2 × π × r
-```python
-area = 3.14 * radius * radius
-circumference = 2 * 3.14 * radius
-```
-**Run the program:**
-```bash
-python areaCircle.py
-```
-**Enter the radius when prompted:**
-```bash
-Enter radius: 5
-Area of Circle: 78.5
-Circumference of Circle: 31.4
-```
----
-## 3. Pyramid
-Prints a star pyramid pattern based on user input.
-```   
-    *
-   ***
-  *****
- *******
-*********
-```
-
-**How it works:**
-
-1. Loop through each row from 1 to `rows`
-2. Calculate spaces: `rows - i` (decreases each row)
-3. Calculate stars: `2 * i - 1` (odd numbers: 1, 3, 5, 7...)
-4. Print spaces and stars using string multiplication
-
-**Run the program:**
-```python
-python pyramid.py
-```
-**Example trace for 5 rows:**
-```
-Row 1: spaces=4, stars=1  →     *
-Row 2: spaces=3, stars=3  →    ***
-Row 3: spaces=2, stars=5  →   *****
-Row 4: spaces=1, stars=7  →  *******
-Row 5: spaces=0, stars=9  → *********
-```
----
-## 4. Triangle
-A simple Python program that calculates the area of a triangle based on user input.
-
-**Run the program:**
-```bash
-python areaTriangle.py
-```
-Enter the base and height when prompted:
-```
-Enter height: 10
-Enter base: 5
--------------------------
-Area of Triangle: 25.0
-```
-**Requirements:**
-- Python 3.x
-
-**Formula:**
-The program uses the standard triangle area formula.
-```bash
-Area = ½ × base × height
-```
----
-## 5. Power Calculator
-A simple Python program that calculates the power of a number. This program takes two inputs from the user (base and exponent) and calculates the result of base raised to the power of exponent using Python's exponentiation operator (`**`).
-
-Enter the base and exponent when prompted:
-```
-Enter the base number: 2
-Enter the exponent: 8
--------------------------
-
-2^8 = 256
-```
-
-**Requirements:**
-- Python 3.x
-
-**Run the program:**
-```python
-python exponentPower.py
-```
-**How It Works:**
-1. Prompts user for a `base` number
-2. Prompts user for an `exponent`
-3. Calculates `base^exponent`
-4. Displays the result in a formatted output
-
----
-
-```bash
-git clone https://github.com/heysanzu/python.git
-cd python
-```
-Maintained by [@heysanzu](https://github.com/heysanzu)
+Made by [@heysanzu](https://github.com/heysanzu)
