@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pyramid Pattern - Practice Programs | Python Tutorial</title>
+<meta name="description" content="Pyramid Pattern: Print a centered pyramid and a diamond. Includes the approach and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/11-practice/017-pyramid-pattern/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Pyramid Pattern - Practice Programs | Python Tutorial">
+<meta property="og:description" content="Pyramid Pattern: Print a centered pyramid and a diamond. Includes the approach and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/11-practice/017-pyramid-pattern/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pyramid Pattern - Practice Programs | Python Tutorial">
+<meta name="twitter:description" content="Pyramid Pattern: Print a centered pyramid and a diamond. Includes the approach and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Programs", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Pyramid Pattern", "item": "https://heysanzu.github.io/pythonTutorial/learn/11-practice/017-pyramid-pattern/"}]}, {"@type": "TechArticle", "headline": "Pyramid Pattern", "description": "Pyramid Pattern: Print a centered pyramid and a diamond. Includes the approach and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/11-practice/017-pyramid-pattern/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Practice Programs</nav>
+<article class="prose">
+<h1>Pyramid Pattern</h1>
+<p><strong>Problem:</strong> Print a centered pyramid and a diamond.</p>
+<p><strong>Idea:</strong> Row i has <code>2i - 1</code> stars with <code>rows - i</code> spaces before them. <code>str.center()</code> does the padding for you.</p>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">rows = 5</span><span class="ln"></span><span class="ln">for i in range(1, rows + 1):</span><span class="ln">    print(" " * (rows - i) + "*" * (2 * i - 1))</span><span class="ln"></span><span class="ln">print()</span><span class="ln">width = 2 * rows - 1</span><span class="ln">for i in list(range(1, rows + 1)) + list(range(rows - 1, 0, -1)):</span><span class="ln">    print(("*" * (2 * i - 1)).center(width))</span></pre>
+<p class="runline"><span>cd 11-practice/017-pyramid-pattern &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/11-practice/017-pyramid-pattern">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/11-practice/016-right-triangle-pattern/"><small>Previous</small><span>Right Triangle Pattern</span></a><a class="next" href="../../../learn/11-practice/018-swap-two-numbers/"><small>Next</small><span>Swap Two Numbers</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

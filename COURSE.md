@@ -134,6 +134,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 8. [GCD and LCM](11-practice/008-gcd-and-lcm)
 9. [Leap Year](11-practice/009-leap-year)
 10. [Temperature Converter](11-practice/010-temperature-converter)
+11. [Simple Calculator](11-practice/011-simple-calculator)
+12. [Sum of Digits](11-practice/012-sum-of-digits)
+13. [Count Vowels](11-practice/013-count-vowels)
+14. [Largest of Three Numbers](11-practice/014-largest-of-three)
+15. [Multiplication Table](11-practice/015-multiplication-table)
+16. [Right Triangle Pattern](11-practice/016-right-triangle-pattern)
+17. [Pyramid Pattern](11-practice/017-pyramid-pattern)
+18. [Swap Two Numbers](11-practice/018-swap-two-numbers)
+19. [Anagram Check](11-practice/019-anagram-check)
+20. [Remove Duplicates](11-practice/020-remove-duplicates)
 
 ### 12 Interview Questions
 

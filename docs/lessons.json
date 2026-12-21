@@ -576,6 +576,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "011-simple-calculator",
+        "title": "Simple Calculator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-sum-of-digits",
+        "title": "Sum of Digits",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-count-vowels",
+        "title": "Count Vowels",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-largest-of-three",
+        "title": "Largest of Three Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-multiplication-table",
+        "title": "Multiplication Table",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-right-triangle-pattern",
+        "title": "Right Triangle Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-pyramid-pattern",
+        "title": "Pyramid Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-swap-two-numbers",
+        "title": "Swap Two Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-anagram-check",
+        "title": "Anagram Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-remove-duplicates",
+        "title": "Remove Duplicates",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
