@@ -90,14 +90,21 @@ function renderHome() {
   const first = state.flat[0];
 
   const cards = state.sections
-    .map(
-      (s, i) => `
+    .map((s, i) => {
+      const files = s.topics
+        .slice(0, 3)
+        .map((t) => `<li>${ICONS.file}<span>${t.title}</span></li>`)
+        .join("");
+      const more = s.topics.length > 3 ? `<li><span>and ${s.topics.length - 3} more</span></li>` : "";
+
+      return `
       <a class="card" href="#/${s.id}/${s.topics[0].id}">
-        <div class="num">Part ${String(i + 1).padStart(2, "0")}</div>
+        <span class="card-tab">${ICONS.folder}Part ${String(i + 1).padStart(2, "0")}</span>
         <h3>${s.title}</h3>
-        <p>${s.topics.length} topics: ${s.topics.slice(0, 3).map((t) => t.title).join(", ")}${s.topics.length > 3 ? " and more" : ""}</p>
-      </a>`
-    )
+        <ul class="card-files">${files}${more}</ul>
+        <div class="card-foot"><span>${s.topics.length} topics</span>${ICONS.right}</div>
+      </a>`;
+    })
     .join("");
 
   els.content.innerHTML = `

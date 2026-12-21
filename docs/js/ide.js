@@ -32,7 +32,7 @@ function mountIde(root, seed) {
 
       <div class="ide-bar">
         <span class="name" id="ideName"></span>
-        <button type="button" class="btn small" id="ideRun">${ICONS.play}<span>Run</span></button>
+        <button type="button" class="bar-btn primary" id="ideRun">${ICONS.play}<span>Run</span></button>
         <button type="button" class="bar-btn" id="ideStop" disabled>Stop</button>
         <button type="button" class="bar-btn" id="ideReset">Reset</button>
         <button type="button" class="bar-btn" id="ideDownload">${ICONS.download}<span>Download</span></button>
