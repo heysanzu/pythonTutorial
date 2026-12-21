@@ -19,5 +19,6 @@ const ICONS = {
   external: svg('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
   download: svg('<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>'),
   image: svg('<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M21 16l-5-5-8 9"/>'),
+  news: svg('<path d="M4 5h13a1 1 0 0 1 1 1v13H6a2 2 0 0 1-2-2z"/><path d="M18 9h2v8a2 2 0 0 1-2 2M8 9h6M8 13h6M8 16h3"/>'),
   play: svg('<path d="M7 4l13 8-13 8z"/>')
 };

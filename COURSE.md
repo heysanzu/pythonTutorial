@@ -135,6 +135,81 @@ This list is generated automatically by `scripts/build_manifest.py`.
 9. [Leap Year](11-practice/009-leap-year)
 10. [Temperature Converter](11-practice/010-temperature-converter)
 
+### 12 Interview Questions
+
+1. [Python Basics Interview Questions](12-interview-questions/01-python-basics)
+2. [Data Types and Structures Interview Questions](12-interview-questions/02-data-types-and-structures)
+3. [Functions and Scope Interview Questions](12-interview-questions/03-functions-and-scope)
+4. [OOP Interview Questions](12-interview-questions/04-oop)
+5. [Exceptions and File Handling Interview Questions](12-interview-questions/05-exceptions-and-files)
+6. [Iterators, Generators and Decorators Interview Questions](12-interview-questions/06-iterators-generators-decorators)
+7. [Memory, GIL and Performance Interview Questions](12-interview-questions/07-memory-gil-and-performance)
+8. [Coding Round Problems with Solutions](12-interview-questions/08-coding-round-problems)
+9. [NumPy and Pandas Interview Questions](12-interview-questions/09-numpy-and-pandas)
+10. [Machine Learning Interview Questions](12-interview-questions/10-machine-learning)
+11. [SQL and Database Basics Interview Questions](12-interview-questions/11-sql-and-database-basics)
+12. [HR and Behavioural Questions for Freshers](12-interview-questions/12-hr-and-behavioural-questions)
+
+### 13 Viva Questions
+
+1. [Viva: Introduction to Python](13-viva-questions/01-python-introduction)
+2. [Viva: Variables, Data Types and Operators](13-viva-questions/02-variables-and-operators)
+3. [Viva: Conditionals and Loops](13-viva-questions/03-control-flow-and-loops)
+4. [Viva: Strings, Lists, Tuples, Sets and Dictionaries](13-viva-questions/04-strings-and-collections)
+5. [Viva: Functions and Modules](13-viva-questions/05-functions-and-modules)
+6. [Viva: Object Oriented Programming](13-viva-questions/06-oop-viva)
+7. [Viva: File Handling and Exceptions](13-viva-questions/07-files-and-exceptions)
+8. [Viva: NumPy, Pandas and Matplotlib](13-viva-questions/08-numpy-pandas-matplotlib)
+9. [Viva: Machine Learning](13-viva-questions/09-machine-learning-viva)
+10. [Viva: Explaining Your Project](13-viva-questions/10-project-viva)
+
+### 14 Flowcharts
+
+1. [Flowchart Symbols](14-flowcharts/01-flowchart-symbols)
+2. [If-Else Structure](14-flowcharts/02-if-else-structure)
+3. [Loop Structures](14-flowcharts/03-loop-structures)
+4. [Even or Odd](14-flowcharts/04-even-or-odd)
+5. [Largest of Three Numbers](14-flowcharts/05-largest-of-three)
+6. [Factorial of a Number](14-flowcharts/06-factorial)
+7. [Fibonacci Series](14-flowcharts/07-fibonacci-series)
+8. [Prime Number Check](14-flowcharts/08-prime-number)
+9. [Palindrome Check](14-flowcharts/09-palindrome)
+10. [Leap Year](14-flowcharts/10-leap-year)
+11. [Grade Calculator](14-flowcharts/11-grade-calculator)
+12. [ATM Withdrawal](14-flowcharts/12-atm-withdrawal)
+13. [Login System with Three Attempts](14-flowcharts/13-login-system)
+14. [Number Guessing Game](14-flowcharts/14-number-guessing-game)
+15. [Binary Search](14-flowcharts/15-binary-search)
+16. [Linear Search](14-flowcharts/16-linear-search)
+17. [Bubble Sort](14-flowcharts/17-bubble-sort)
+18. [Simple Calculator](14-flowcharts/18-simple-calculator)
+19. [Temperature Converter](14-flowcharts/19-temperature-converter)
+20. [Sum of Digits](14-flowcharts/20-sum-of-digits)
+21. [GCD (Euclid's Algorithm)](14-flowcharts/21-gcd)
+22. [Armstrong Number](14-flowcharts/22-armstrong-number)
+23. [FizzBuzz](14-flowcharts/23-fizzbuzz)
+24. [Password Validator](14-flowcharts/24-password-validator)
+25. [Student Result System](14-flowcharts/25-student-result-system)
+
+### 15 Software Design
+
+1. [UML Class Diagrams](15-design/01-uml-class-diagrams)
+2. [Sequence Diagrams](15-design/02-sequence-diagrams)
+3. [ER Diagrams and Database Design](15-design/03-er-diagrams-and-database-design)
+4. [Use Cases and Requirements](15-design/04-use-cases-and-requirements)
+5. [SOLID Principles](15-design/05-solid-principles)
+6. [DRY, KISS and YAGNI](15-design/06-dry-kiss-yagni)
+7. [Creational Patterns: Builder and Prototype](15-design/07-creational-patterns)
+8. [Structural Patterns: Adapter, Facade and Proxy](15-design/08-structural-patterns)
+9. [Behavioural Patterns: Command and State](15-design/09-behavioural-patterns)
+10. [State Machines](15-design/10-state-machines)
+11. [Clean Code and Naming](15-design/11-clean-code-and-naming)
+12. [Project Structure](15-design/12-project-structure)
+13. [REST API Design](15-design/13-rest-api-design)
+14. [System Design Basics](15-design/14-system-design-basics)
+15. [Data Flow Diagrams (DFD)](15-design/15-data-flow-diagrams)
+16. [MVC Architecture](15-design/16-mvc-architecture)
+
 ## Requirements
 
 Python 3.10 or newer. Data science and machine learning topics need the libraries in `requirements.txt`.

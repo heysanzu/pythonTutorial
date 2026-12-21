@@ -662,3 +662,44 @@ pre.hl .ln { display: block; height: var(--lh); }
 .editor .hl .tok-b { color: var(--c-builtin); font-style: normal; }
 .editor .hl .tok-m { color: var(--c-const); font-weight: 400; }
 .editor .hl .tok-v { color: var(--c-self); }
+
+.side-links { display: flex; gap: 10px; margin-bottom: 14px; }
+.side-links .ide-link { flex: 1; margin-bottom: 0; justify-content: center; }
+.tabs-gap { height: 14px; }
+
+.diagram {
+  margin: 0 0 20px;
+  padding: 18px 12px;
+  overflow-x: auto;
+  text-align: center;
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 var(--shadow);
+}
+
+.diagram pre.mermaid { margin: 0; background: none; border: 0; font-family: inherit; }
+.diagram svg { max-width: 100%; height: auto; }
+.diagram-fallback { text-align: left; }
+
+.news { max-width: 860px; }
+.news h1 { margin: 0 0 6px; font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 400; }
+.news-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+.news-filters .chip { font-family: inherit; font-size: 0.85rem; padding: 4px 12px; }
+
+.news-card {
+  display: block;
+  margin: 0 0 16px;
+  padding: 14px 18px;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 var(--shadow);
+  text-decoration: none;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.news-card:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--shadow); }
+.news-card h3 { margin: 4px 0 6px; font-size: 1.1rem; font-weight: 400; line-height: 1.4; }
+.news-card p { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+.news-meta { display: flex; justify-content: space-between; gap: 12px; font-size: 0.8rem; color: var(--muted); }
+.news-updated { color: var(--muted); font-size: 0.85rem; }

@@ -75,3 +75,10 @@ function highlightPython(code) {
     })
     .join("");
 }
+
+function plainLines(code) {
+  return code
+    .split("\n")
+    .map((line) => `<span class="ln">${escapeHtml(line)}</span>`)
+    .join("");
+}

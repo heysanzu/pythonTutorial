@@ -578,5 +578,416 @@
         ]
       }
     ]
+  },
+  {
+    "id": "12-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "01-python-basics",
+        "title": "Python Basics Interview Questions",
+        "files": []
+      },
+      {
+        "id": "02-data-types-and-structures",
+        "title": "Data Types and Structures Interview Questions",
+        "files": []
+      },
+      {
+        "id": "03-functions-and-scope",
+        "title": "Functions and Scope Interview Questions",
+        "files": []
+      },
+      {
+        "id": "04-oop",
+        "title": "OOP Interview Questions",
+        "files": []
+      },
+      {
+        "id": "05-exceptions-and-files",
+        "title": "Exceptions and File Handling Interview Questions",
+        "files": []
+      },
+      {
+        "id": "06-iterators-generators-decorators",
+        "title": "Iterators, Generators and Decorators Interview Questions",
+        "files": []
+      },
+      {
+        "id": "07-memory-gil-and-performance",
+        "title": "Memory, GIL and Performance Interview Questions",
+        "files": []
+      },
+      {
+        "id": "08-coding-round-problems",
+        "title": "Coding Round Problems with Solutions",
+        "files": []
+      },
+      {
+        "id": "09-numpy-and-pandas",
+        "title": "NumPy and Pandas Interview Questions",
+        "files": []
+      },
+      {
+        "id": "10-machine-learning",
+        "title": "Machine Learning Interview Questions",
+        "files": []
+      },
+      {
+        "id": "11-sql-and-database-basics",
+        "title": "SQL and Database Basics Interview Questions",
+        "files": []
+      },
+      {
+        "id": "12-hr-and-behavioural-questions",
+        "title": "HR and Behavioural Questions for Freshers",
+        "files": []
+      }
+    ]
+  },
+  {
+    "id": "13-viva-questions",
+    "title": "Viva Questions",
+    "topics": [
+      {
+        "id": "01-python-introduction",
+        "title": "Viva: Introduction to Python",
+        "files": []
+      },
+      {
+        "id": "02-variables-and-operators",
+        "title": "Viva: Variables, Data Types and Operators",
+        "files": []
+      },
+      {
+        "id": "03-control-flow-and-loops",
+        "title": "Viva: Conditionals and Loops",
+        "files": []
+      },
+      {
+        "id": "04-strings-and-collections",
+        "title": "Viva: Strings, Lists, Tuples, Sets and Dictionaries",
+        "files": []
+      },
+      {
+        "id": "05-functions-and-modules",
+        "title": "Viva: Functions and Modules",
+        "files": []
+      },
+      {
+        "id": "06-oop-viva",
+        "title": "Viva: Object Oriented Programming",
+        "files": []
+      },
+      {
+        "id": "07-files-and-exceptions",
+        "title": "Viva: File Handling and Exceptions",
+        "files": []
+      },
+      {
+        "id": "08-numpy-pandas-matplotlib",
+        "title": "Viva: NumPy, Pandas and Matplotlib",
+        "files": []
+      },
+      {
+        "id": "09-machine-learning-viva",
+        "title": "Viva: Machine Learning",
+        "files": []
+      },
+      {
+        "id": "10-project-viva",
+        "title": "Viva: Explaining Your Project",
+        "files": []
+      }
+    ]
+  },
+  {
+    "id": "14-flowcharts",
+    "title": "Flowcharts",
+    "topics": [
+      {
+        "id": "01-flowchart-symbols",
+        "title": "Flowchart Symbols",
+        "files": []
+      },
+      {
+        "id": "02-if-else-structure",
+        "title": "If-Else Structure",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-loop-structures",
+        "title": "Loop Structures",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-even-or-odd",
+        "title": "Even or Odd",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-largest-of-three",
+        "title": "Largest of Three Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-factorial",
+        "title": "Factorial of a Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "07-fibonacci-series",
+        "title": "Fibonacci Series",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "08-prime-number",
+        "title": "Prime Number Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "09-palindrome",
+        "title": "Palindrome Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "10-leap-year",
+        "title": "Leap Year",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "11-grade-calculator",
+        "title": "Grade Calculator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "12-atm-withdrawal",
+        "title": "ATM Withdrawal",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "13-login-system",
+        "title": "Login System with Three Attempts",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "14-number-guessing-game",
+        "title": "Number Guessing Game",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "15-binary-search",
+        "title": "Binary Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "16-linear-search",
+        "title": "Linear Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "17-bubble-sort",
+        "title": "Bubble Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "18-simple-calculator",
+        "title": "Simple Calculator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "19-temperature-converter",
+        "title": "Temperature Converter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "20-sum-of-digits",
+        "title": "Sum of Digits",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "21-gcd",
+        "title": "GCD (Euclid's Algorithm)",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "22-armstrong-number",
+        "title": "Armstrong Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "23-fizzbuzz",
+        "title": "FizzBuzz",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "24-password-validator",
+        "title": "Password Validator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "25-student-result-system",
+        "title": "Student Result System",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "15-design",
+    "title": "Software Design",
+    "topics": [
+      {
+        "id": "01-uml-class-diagrams",
+        "title": "UML Class Diagrams",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "02-sequence-diagrams",
+        "title": "Sequence Diagrams",
+        "files": []
+      },
+      {
+        "id": "03-er-diagrams-and-database-design",
+        "title": "ER Diagrams and Database Design",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-use-cases-and-requirements",
+        "title": "Use Cases and Requirements",
+        "files": []
+      },
+      {
+        "id": "05-solid-principles",
+        "title": "SOLID Principles",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-dry-kiss-yagni",
+        "title": "DRY, KISS and YAGNI",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "07-creational-patterns",
+        "title": "Creational Patterns: Builder and Prototype",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "08-structural-patterns",
+        "title": "Structural Patterns: Adapter, Facade and Proxy",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "09-behavioural-patterns",
+        "title": "Behavioural Patterns: Command and State",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "10-state-machines",
+        "title": "State Machines",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "11-clean-code-and-naming",
+        "title": "Clean Code and Naming",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "12-project-structure",
+        "title": "Project Structure",
+        "files": []
+      },
+      {
+        "id": "13-rest-api-design",
+        "title": "REST API Design",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "14-system-design-basics",
+        "title": "System Design Basics",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "15-data-flow-diagrams",
+        "title": "Data Flow Diagrams (DFD)",
+        "files": []
+      },
+      {
+        "id": "16-mvc-architecture",
+        "title": "MVC Architecture",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
   }
 ]

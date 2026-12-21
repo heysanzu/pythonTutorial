@@ -17,7 +17,8 @@ function initIcons() {
   els.menuBtn.innerHTML = ICONS.menu;
   document.getElementById("githubLink").innerHTML = ICONS.github;
   document.getElementById("ideNavLink").innerHTML = ICONS.terminal;
-  document.getElementById("ideSideLink").innerHTML = `${ICONS.terminal}<span>Python IDE</span>`;
+  document.getElementById("ideSideLink").innerHTML = `${ICONS.terminal}<span>IDE</span>`;
+  document.getElementById("newsSideLink").innerHTML = `${ICONS.news}<span>News</span>`;
   document.getElementById("searchIcon").innerHTML = ICONS.search;
   applyTheme(localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
 }
@@ -147,14 +148,20 @@ async function renderTopic(sectionId, topicId, tab) {
   const topic = state.flat[index];
   const prev = state.flat[index - 1];
   const next = state.flat[index + 1];
+  const hasCode = topic.files.length > 0;
   const run = topic.files[0] || "main.py";
+  if (!hasCode) tab = "learn";
+
+  const tabs = hasCode
+    ? `<div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="learn" aria-selected="${tab === "learn"}">${ICONS.book}<span>Tutorial</span></button>
+      <button class="tab" role="tab" data-tab="code" aria-selected="${tab === "code"}">${ICONS.code}<span>Code</span></button>
+    </div>`
+    : '<div class="tabs-gap"></div>';
 
   els.content.innerHTML = `
     <div class="crumbs"><a href="#/">Home</a> / ${topic.sectionTitle}</div>
-    <div class="tabs" role="tablist">
-      <button class="tab" role="tab" data-tab="learn" aria-selected="${tab === "learn"}">${ICONS.book}<span>Tutorial</span></button>
-      <button class="tab" role="tab" data-tab="code" aria-selected="${tab === "code"}">${ICONS.code}<span>Code</span></button>
-    </div>
+    ${tabs}
     <div id="panel"><p>Loading...</p></div>
     <nav class="pager" aria-label="Previous and next topic">
       ${prev ? `<a class="prev" href="#/${prev.path}"><small>${ICONS.left}Previous</small><span>${prev.title}</span></a>` : '<span class="gap"></span>'}
@@ -166,8 +173,11 @@ async function renderTopic(sectionId, topicId, tab) {
   try {
     if (tab === "learn") {
       const md = await loadText(`${topic.path}/README.md`);
-      panel.innerHTML = `<article class="prose">${renderMarkdown(md)}
-        <p class="runline">${ICONS.terminal}<span>cd ${topic.path} &amp;&amp; python ${run}</span></p></article>`;
+      const runLine = hasCode
+        ? `<p class="runline">${ICONS.terminal}<span>cd ${topic.path} &amp;&amp; python ${run}</span></p>`
+        : "";
+      panel.innerHTML = `<article class="prose">${renderMarkdown(md)}${runLine}</article>`;
+      renderDiagrams(panel);
     } else {
       const file = topic.activeFile && topic.files.includes(topic.activeFile) ? topic.activeFile : run;
       const text = await loadText(`${topic.path}/${file}`);
@@ -223,9 +233,14 @@ function renderMissing() {
 function route() {
   const [sectionId, topicId, tab] = location.hash.replace(/^#\/?/, "").split("/");
   const onIde = sectionId === "ide";
+  const onNews = sectionId === "news";
   document.getElementById("ideSideLink").classList.toggle("active", onIde);
+  document.getElementById("newsSideLink").classList.toggle("active", onNews);
 
-  if (onIde) {
+  if (onNews) {
+    mountNews(els.content);
+    document.title = "News - Python Tutorial";
+  } else if (onIde) {
     mountIde(els.content, state.ideSeed);
     state.ideSeed = null;
     document.title = "Python IDE - Python Tutorial";
@@ -242,9 +257,10 @@ function bindEvents() {
   els.search.addEventListener("input", () => buildNav(els.search.value));
   els.menuBtn.addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
   els.scrim.addEventListener("click", () => setMenu(false));
-  els.themeBtn.addEventListener("click", () =>
-    applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark")
-  );
+  els.themeBtn.addEventListener("click", () => {
+    applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+    if (document.querySelector(".diagram")) route();
+  });
   document.addEventListener("keydown", (e) => e.key === "Escape" && setMenu(false));
 
   els.nav.addEventListener("click", (e) => {

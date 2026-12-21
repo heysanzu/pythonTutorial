@@ -28,11 +28,20 @@ function renderMarkdown(source) {
     const line = lines[i];
 
     if (line.startsWith("```")) {
+      const lang = line.slice(3).trim().toLowerCase();
       const code = [];
       i++;
       while (i < lines.length && !lines[i].startsWith("```")) code.push(lines[i++]);
       i++;
-      html.push(`<pre class="code">${highlightPython(code.join("\n"))}</pre>`);
+      const source = code.join("\n");
+
+      if (lang === "mermaid") {
+        html.push(`<div class="diagram"><pre class="mermaid">${escapeHtml(source)}</pre></div>`);
+      } else if (lang === "" || lang === "python" || lang === "py") {
+        html.push(`<pre class="code">${highlightPython(source)}</pre>`);
+      } else {
+        html.push(`<pre class="code">${plainLines(source)}</pre>`);
+      }
       continue;
     }
 
