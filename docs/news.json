@@ -1,1 +1,446 @@
-{"updated": null, "items": []}
+{
+ "updated": "2026-12-21T03:06:34+00:00",
+ "items": [
+  {
+   "title": "Python's deque: Implement Efficient Queues and Stacks",
+   "link": "https://realpython.com/python-deque/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Use a Python deque to efficiently append and pop elements from both ends of a sequence, build queues and stacks, and set maxlen for history buffers."
+  },
+  {
+   "title": "Exploring HTTPS With Python",
+   "link": "https://realpython.com/python-https/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority."
+  },
+  {
+   "title": "Python's sum(): The Pythonic Way to Sum Values",
+   "link": "https://realpython.com/python-sum-function/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Learn how to use Python's sum() to add numeric values, concatenate lists and tuples, and pick better alternatives when sum() falls short."
+  },
+  {
+   "title": "Invalid Syntax in Python: What It Means and How to Fix It",
+   "link": "https://realpython.com/invalid-syntax-python/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Learn what SyntaxError: invalid syntax means in Python and how to fix it. See common causes like missing quotes, brackets, and misspelled keywords."
+  },
+  {
+   "title": "Build an LLM RAG Chatbot With LangChain",
+   "link": "https://realpython.com/build-llm-rag-chatbot-with-langchain/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Build an LLM RAG chatbot in Python with LangChain and Neo4j. Retrieve structured and unstructured data and serve it through a FastAPI app."
+  },
+  {
+   "title": "Getting Started With Testing in Python",
+   "link": "https://realpython.com/python-testing/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Learn Python testing by writing unit and integration tests, measuring performance, and uncovering security issues. Find bugs before your users do!"
+  },
+  {
+   "title": "Hugging Face Transformers: Leverage Open-Source AI in Python",
+   "link": "https://realpython.com/huggingface-transformers/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Get hands-on with Hugging Face Transformers in Python. Download, run, and inspect pretrained open-source AI models, and speed up inference on GPUs."
+  },
+  {
+   "title": "pytest Tutorial: Effective Python Testing",
+   "link": "https://realpython.com/pytest-python-testing/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Master pytest with this hands-on tutorial. Learn fixtures, parametrize, marks, and plugins to write fast, effective Python test suites."
+  },
+  {
+   "title": "NiceGUI: A Browser Frontend for Your Python Code",
+   "link": "https://realpython.com/nicegui/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts."
+  },
+  {
+   "title": "How to Launch an HTTP Server in One Line of Python Code",
+   "link": "https://realpython.com/python-http-server/",
+   "source": "Real Python",
+   "date": "2026-12-20T14:00:00+00:00",
+   "summary": "Launch a Python HTTP server with one command, then extend it to serve dynamic content, run CGI scripts, and encrypt traffic over HTTPS."
+  },
+  {
+   "title": "Quiz: Asynchronous Tasks With Django and Celery",
+   "link": "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery/",
+   "source": "Real Python",
+   "date": "2026-12-20T12:00:00+00:00",
+   "summary": "Test your understanding of Celery in Django. Offload slow work to a task queue, use Redis as a message broker, and send tasks with .delay()."
+  },
+  {
+   "title": "Mike C. Fletcher: Wayland Direct to Hardware Encoding",
+   "link": "http://blog.vrplumber.com/b/2026/12/20/wayland-direct-to-hardware-encoding/",
+   "source": "Planet Python",
+   "date": "2026-12-20T07:34:58+00:00",
+   "summary": "So I created a little spike test that creates a captive Wayland desktop that lets you capture the output from another application directly into a GPU buffer. It builds..."
+  },
+  {
+   "title": "Seth Michael Larson: How does your timezone affect CVE dwell times?",
+   "link": "https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times?utm_campaign=rss",
+   "source": "Planet Python",
+   "date": "2026-12-20T00:00:00+00:00",
+   "summary": "I just returned from South Korea and Japan to present about open source security and vulnerabilities to local Python communities. “Agent swarms” exploiting..."
+  },
+  {
+   "title": "Patrick Altman: How We Build Software with Coding Agents",
+   "link": "https://wedgworth.dev/how-we-build-software-with-coding-agents/",
+   "source": "Planet Python",
+   "date": "2026-12-19T20:08:14+00:00",
+   "summary": "This past week, I reviewed how our coding agents were set up in Stark, our operations app. Many of our team rules were not in the repo. They lived in my user-level..."
+  },
+  {
+   "title": "Quiz: Continuous Integration With Python: An Introduction",
+   "link": "https://realpython.com/quizzes/python-continuous-integration/",
+   "source": "Real Python",
+   "date": "2026-12-19T12:00:00+00:00",
+   "summary": "Test your understanding of continuous integration in Python, from automated builds and unit tests to staging environments and deployable artifacts."
+  },
+  {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "source": "Hugging Face",
+   "date": "2026-12-18T05:00:13+00:00",
+   "summary": ""
+  },
+  {
+   "title": "HoloViz: HoloViz Skills: building on what we learned",
+   "link": "https://blog.holoviz.org/posts/holoviz_skills_followup/",
+   "source": "Planet Python",
+   "date": "2026-12-18T00:00:00+00:00",
+   "summary": ""
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face",
+   "date": "2026-12-18T00:00:00+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Talk Python to Me: #573: Polars 2.0 and the Nanook Release",
+   "link": "https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release",
+   "source": "Planet Python",
+   "date": "2026-12-17T21:15:29+00:00",
+   "summary": "What happens when your data is bigger than your RAM? With pandas, you crash. Or you rewrite everything for a different framework. Ritchie Vink is back on the show. He..."
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face",
+   "date": "2026-12-17T19:24:18+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "Hugging Face",
+   "date": "2026-12-17T17:52:43+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Jaime Buelta: Python Automation Cookbook 3rd edition: now with AI recipes.",
+   "link": "https://wrongsideofmemphis.com/2026/07/31/python-automation-cookbook-3rd-edition-now-with-ai-recipes/",
+   "source": "Planet Python",
+   "date": "2026-12-17T16:35:28+00:00",
+   "summary": "Exciting news! The third edition of the Python Automation Cookbook is out, featuring a vibrant new cover and over 100 pages of fresh AI content. Aimed at Python..."
+  },
+  {
+   "title": "Jaime Buelta: Jev webinar video",
+   "link": "https://wrongsideofmemphis.com/2026/10/21/jev-webinar-video/",
+   "source": "Planet Python",
+   "date": "2026-12-17T16:32:18+00:00",
+   "summary": "I hosted a webinar on the 20th talking about the Jev model, which is a new AI decision model that works well in responding quickly to simple questions to a particular..."
+  },
+  {
+   "title": "Hugo van Kemenade: Steering Council results",
+   "link": "https://hugovk.dev/blog/2026/steering-council-results/",
+   "source": "Planet Python",
+   "date": "2026-12-17T15:40:00+00:00",
+   "summary": "The Python Steering Council 2027 election results are in and congratulations to the new Python Steering Council! Dino Viehland Emma Smith Savannah Ostrowski Thomas..."
+  },
+  {
+   "title": "PyCon: Apply for Free Booth Space on Startup Row at PyCon US 2027 in Long Beach!",
+   "link": "https://pycon.blogspot.com/2026/12/apply-for-free-booth-space-on-startup.html",
+   "source": "Planet Python",
+   "date": "2026-12-17T15:34:09+00:00",
+   "summary": "Calling all startup founders and aspiring entrepreneurs: did you know that PyCon US has been giving away free booth space to early-stage tech companies since 2011? Did..."
+  },
+  {
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "Hugging Face",
+   "date": "2026-12-17T00:00:00+00:00",
+   "summary": ""
+  },
+  {
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "source": "Hugging Face",
+   "date": "2026-12-17T00:00:00+00:00",
+   "summary": ""
+  },
+  {
+   "title": "The 2026 Python Developer Survey Results are here!",
+   "link": "https://pyfound.blogspot.com/2026/12/the-2026-python-developer-survey.html",
+   "source": "Python Software Foundation",
+   "date": "2026-12-16T16:52:32.138000+00:00",
+   "summary": "We are excited to share the results of the ninth official annual Python Developers Survey . This survey is done yearly as a collaborative effort between the Python..."
+  },
+  {
+   "title": "The Python Coding Stack: The Productivity Dividend",
+   "link": "https://notes.the-near-future.com/p/the-productivity-dividend",
+   "source": "Planet Python",
+   "date": "2026-12-16T16:30:44+00:00",
+   "summary": "Subscribe now stephengruppetta.com"
+  },
+  {
+   "title": "PyCharm: The State of Python 2026: Key Takeaways and Ecosystem Trends",
+   "link": "https://blog.jetbrains.com/pycharm/2026/12/the-state-of-python-2026-key-takeaways-and-ecosystem-trends/",
+   "source": "Planet Python",
+   "date": "2026-12-16T16:19:40+00:00",
+   "summary": "The results of the Python Developers Survey 2026 are now available! Conducted annually by the Python Software Foundation in collaboration with the JetBrains PyCharm..."
+  },
+  {
+   "title": "Django Weblog: Hitting the Home Stretch: Help Us Reach the Django Software Foundation's 2026 Goal!",
+   "link": "https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising/",
+   "source": "Planet Python",
+   "date": "2026-12-16T14:00:00+00:00",
+   "summary": "As 2026 comes to a close, we want to share an update and say thank you. At the start of the year, we raised our fundraising goal from $300,000 to $500,000. Thanks to our..."
+  },
+  {
+   "title": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face",
+   "date": "2026-12-16T12:20:44+00:00",
+   "summary": ""
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "link": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face",
+   "date": "2026-12-16T00:00:00+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Issue #765: Refactoring, PyNNDescent, Recursion, and More (2026-12-15)",
+   "link": "https://pycoders.com/issues/765",
+   "source": "PyCoder's Weekly",
+   "date": "2026-12-15T19:30:00+00:00",
+   "summary": "#765 – DECEMBER 15, 2026 View in Browser » Refactoring Python Applications for Simplicity Learn how Python refactoring makes your code simpler and easier to maintain..."
+  },
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "Hugging Face",
+   "date": "2026-12-15T15:47:52+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "source": "Hugging Face",
+   "date": "2026-12-15T15:13:08+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Python 3.16.0 alpha 3 is now available",
+   "link": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+   "source": "Python Insider",
+   "date": "2026-12-15T00:00:00+00:00",
+   "summary": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None."
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "link": "https://huggingface.co/blog/diffusersjs",
+   "source": "Hugging Face",
+   "date": "2026-12-15T00:00:00+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "link": "https://huggingface.co/blog/phonon-small",
+   "source": "Hugging Face",
+   "date": "2026-12-15T00:00:00+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Stable ABI for Free-Threaded Builds",
+   "link": "https://blog.python.org/2026/12/abi3t/",
+   "source": "Python Insider",
+   "date": "2026-12-14T00:00:00+00:00",
+   "summary": ""
+  },
+  {
+   "title": "Issue #764: abi3t, Generating Tests With AI, and More (2026-12-08)",
+   "link": "https://pycoders.com/issues/764",
+   "source": "PyCoder's Weekly",
+   "date": "2026-12-08T19:30:00+00:00",
+   "summary": "#764 – DECEMBER 8, 2026 View in Browser » Python abi3t : What Is It? Learn what the abi3t and the limited C API are and what that means for Python users. RODRIGO GIRÃO..."
+  },
+  {
+   "title": "Python 3.15.3 and 3.14.11 are out",
+   "link": "https://blog.python.org/2026/12/python-3153-31411/",
+   "source": "Python Insider",
+   "date": "2026-12-08T00:00:00+00:00",
+   "summary": "Get yer bug fixes"
+  },
+  {
+   "title": "Issue #763: K-Means Clustering, Advent of Code Prep, TypedDict, and More (2026-12-01)",
+   "link": "https://pycoders.com/issues/763",
+   "source": "PyCoder's Weekly",
+   "date": "2026-12-01T19:30:00+00:00",
+   "summary": "#763 – DECEMBER 1, 2026 View in Browser » K-Means Clustering in Python: A Practical Guide Learn how to perform k-means clustering in Python with scikit-learn, choose the..."
+  },
+  {
+   "title": "PSF Grants Program Funding Round: May 1 - September 30, 2027",
+   "link": "https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html",
+   "source": "Python Software Foundation",
+   "date": "2026-12-01T13:57:25.971000+00:00",
+   "summary": "As we announced in our last post about grants , the Python Software Foundation (PSF) is reopening the PSF Grants Program with a restructured schedule of two funding..."
+  },
+  {
+   "title": "Python is for Everyone: Grab PyCharm Pro for 30% off!",
+   "link": "https://pyfound.blogspot.com/2026/12/python-is-for-everyone-grab-pycharm-pro.html",
+   "source": "Python Software Foundation",
+   "date": "2026-12-01T11:44:02.159000+00:00",
+   "summary": "Today, the Python Software Foundation (PSF) is excited to share another way for you to participate in our 2026 end-of-year fundraiser AND get awesome benefits from..."
+  },
+  {
+   "title": "Announcing the PSF Security Roadmap for Python and PyPI",
+   "link": "https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html",
+   "source": "Python Software Foundation",
+   "date": "2026-11-30T20:03:07.029000+00:00",
+   "summary": "The PSF Strategic Plan was announced in September this year , and among the top program goals for the next five years are “ Securing Python's Software Supply Chain and..."
+  },
+  {
+   "title": "Reopening the PSF Grants Program with Twice-Yearly Funding Rounds",
+   "link": "https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html",
+   "source": "Python Software Foundation",
+   "date": "2026-11-24T14:48:29.530000+00:00",
+   "summary": "The Python Software Foundation (PSF) is excited to announce that the PSF Grants Program is reopening with a restructured schedule of two funding rounds per year. After..."
+  },
+  {
+   "title": "De-fanging dangerous triggers in GitHub Actions across an organization",
+   "link": "https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html",
+   "source": "Python Software Foundation",
+   "date": "2026-11-18T17:46:23.020000+00:00",
+   "summary": "Authors: Mike Fiedler, Seth Larson On December 2, 2026, GitHub will start blocking the pull_request_target trigger by default in public repositories. If that sentence..."
+  },
+  {
+   "title": "XTM Transifex sponsors Python’s documentation translations",
+   "link": "https://blog.python.org/2026/11/transifex-sponsors-python-docs/",
+   "source": "Python Insider",
+   "date": "2026-11-16T00:00:00+00:00",
+   "summary": "XTM Transifex is supporting Python’s documentation translation teams with a year of free access to its Growth plan."
+  },
+  {
+   "title": "Python is for everyone: Join in the PSF year-end fundraiser & membership drive!",
+   "link": "https://pyfound.blogspot.com/2026/11/python-is-for-everyone-join-in-psf-year.html",
+   "source": "Python Software Foundation",
+   "date": "2026-11-13T13:40:42.303000+00:00",
+   "summary": "The Python Software Foundation (PSF) is the charitable organization behind Python, dedicated to advancing, supporting, and protecting the Python programming language and..."
+  },
+  {
+   "title": "Python 3.16.0 alpha 2 is now available",
+   "link": "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/",
+   "source": "Python Insider",
+   "date": "2026-11-10T00:00:00+00:00",
+   "summary": "The second developer preview of Python 3.16 is ready for testing."
+  },
+  {
+   "title": "How the Python ecosystem responded to the eMudhra intermediate compromise",
+   "link": "https://pyfound.blogspot.com/2026/11/how-python-ecosystem-responded-to.html",
+   "source": "Python Software Foundation",
+   "date": "2026-11-05T14:05:46.437000+00:00",
+   "summary": "The news of the eMudhra Intermediate CA compromise was published on October 20th, 2026. Responding to an incident like a Certificate Authority (CA) compromise at an..."
+  },
+  {
+   "title": "Joshua Mcshannon Joins the PSF as Infrastructure Engineer",
+   "link": "https://pyfound.blogspot.com/2026/11/joshua-mcshannon-joins-psf-as.html",
+   "source": "Python Software Foundation",
+   "date": "2026-11-04T13:59:48.025000+00:00",
+   "summary": "The Python Software Foundation (PSF) is excited to announce our newest staff member and Infrastructure Engineer, Joshua Mcshannon , reporting to Director of Engineering..."
+  },
+  {
+   "title": "Announcing new Security Developer at the PSF",
+   "link": "https://pyfound.blogspot.com/2026/10/announcing-new-security-developer-2026.html",
+   "source": "Python Software Foundation",
+   "date": "2026-11-03T13:29:30.829000+00:00",
+   "summary": "We’re excited to announce that Brett Smith is joining the Python Software Foundation as a Security Developer. Brett will be working closely with Seth Larson, Security..."
+  },
+  {
+   "title": "Announcing PSF Community Service Award Recipients!",
+   "link": "https://pyfound.blogspot.com/2026/10/announcing-psf-community-service-award.html",
+   "source": "Python Software Foundation",
+   "date": "2026-10-29T13:46:04.899000+00:00",
+   "summary": "The PSF Community Service Awards (CSAs) are a formal way for the PSF Board of Directors to offer recognition of work which, in its opinion, significantly improves the..."
+  },
+  {
+   "title": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out",
+   "link": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
+   "source": "Python Insider",
+   "date": "2026-10-26T00:00:00+00:00",
+   "summary": "Five expedited security releases to distrust the compromised eMudhra intermediate CA keys."
+  },
+  {
+   "title": "Mark Your Calendars! PSF Board Office Hours for the Year Ahead",
+   "link": "https://pyfound.blogspot.com/2026/10/mark-your-calendars-psf-board-office.html",
+   "source": "Python Software Foundation",
+   "date": "2026-10-22T12:02:44.795000+00:00",
+   "summary": "Greetings, Pythonistas- thank you so much for supporting the work of the PSF and the Python community! The newest PSF Board has decided to continue investing in..."
+  },
+  {
+   "title": "Python 3.15.1, 3.14.9 and 3.13.17 are out",
+   "link": "https://blog.python.org/2026/10/python-3151-3149-31317/",
+   "source": "Python Insider",
+   "date": "2026-10-21T00:00:00+00:00",
+   "summary": "Three certified security releases for 3.15, 3.14 and 3.13."
+  },
+  {
+   "title": "Python 3.16.0 alpha 1 is now available",
+   "link": "https://blog.python.org/2026/10/python-3160-alpha-1-is-now-available/",
+   "source": "Python Insider",
+   "date": "2026-10-13T00:00:00+00:00",
+   "summary": "The first developer preview of Python 3.16 is ready for testing."
+  },
+  {
+   "title": "Python 3.15.0 (final) is here!",
+   "link": "https://blog.python.org/2026/10/python-3150-final-is-here/",
+   "source": "Python Insider",
+   "date": "2026-10-09T00:00:00+00:00",
+   "summary": "Lazy imports, frozendict, Tachyon profiler, abi3t, extra colour, and much more!"
+  },
+  {
+   "title": "Python 3.15.0 candidate 3 is here!",
+   "link": "https://blog.python.org/2026/10/python-3150-rc3/",
+   "source": "Python Insider",
+   "date": "2026-10-02T00:00:00+00:00",
+   "summary": "Following tradition, a surprise rc3!"
+  },
+  {
+   "title": "Python 3.10.22, 3.11.17, 3.12.15, 3.13.16 and 3.14.8 are now available!",
+   "link": "https://blog.python.org/2026/10/python-31022-31117/",
+   "source": "Python Insider",
+   "date": "2026-10-01T00:00:00+00:00",
+   "summary": "Security updates across Python 3.10–3.14, the final maintenance release of 3.13, and a farewell to Python 3.10."
+  },
+  {
+   "title": "Python Language Summit 2026",
+   "link": "https://blog.python.org/2026/09/language-summit-2026/",
+   "source": "Python Insider",
+   "date": "2026-09-30T12:00:11+00:00",
+   "summary": "The 2026 Python Language Summit was hosted in Kraków, Poland as part of EuroPython 2026. There were 15 talks covering free-threading, Rust, garbage collection, type..."
+  }
+ ]
+}
