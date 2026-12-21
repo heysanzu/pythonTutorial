@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Structure - Software Design | Python Tutorial</title>
+<meta name="description" content="Project Structure explained with diagrams and Python code examples. A clear folder layout helps everyone find things.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/15-design/12-project-structure/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Project Structure - Software Design | Python Tutorial">
+<meta property="og:description" content="Project Structure explained with diagrams and Python code examples. A clear folder layout helps everyone find things.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/15-design/12-project-structure/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Project Structure - Software Design | Python Tutorial">
+<meta name="twitter:description" content="Project Structure explained with diagrams and Python code examples. A clear folder layout helps everyone find things.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Software Design", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Project Structure", "item": "https://heysanzu.github.io/pythonTutorial/learn/15-design/12-project-structure/"}]}, {"@type": "TechArticle", "headline": "Project Structure", "description": "Project Structure explained with diagrams and Python code examples. A clear folder layout helps everyone find things.", "url": "https://heysanzu.github.io/pythonTutorial/learn/15-design/12-project-structure/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Software Design</nav>
+<article class="prose">
+<h1>Project Structure</h1>
+<p>A clear folder layout helps everyone find things.</p>
+<pre class="code" data-lang="text"><span class="ln">my_project/</span><span class="ln">    README.md            what it is and how to run it</span><span class="ln">    requirements.txt     libraries to install</span><span class="ln">    .gitignore           files git should ignore</span><span class="ln">    src/</span><span class="ln">        my_project/</span><span class="ln">            __init__.py</span><span class="ln">            main.py      entry point</span><span class="ln">            models.py    data classes</span><span class="ln">            utils.py     helper functions</span><span class="ln">    tests/</span><span class="ln">        test_utils.py</span><span class="ln">    data/                sample data, never secrets</span><span class="ln">    docs/                diagrams and notes</span></pre>
+<h2>Good habits</h2>
+<ol><li>One purpose per module.</li><li>Put secrets in environment variables, never in git.</li><li>Use a virtual environment for each project.</li><li>Write a README with install and run steps.</li><li>Keep tests next to the code they test, or in <code>tests/</code>.</li><li>Commit small and often with clear messages.</li></ol>
+<p class="actions"><a class="btn" href="../../../#/15-design/12-project-structure">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/15-design/11-clean-code-and-naming/"><small>Previous</small><span>Clean Code and Naming</span></a><a class="next" href="../../../learn/15-design/13-rest-api-design/"><small>Next</small><span>REST API Design</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

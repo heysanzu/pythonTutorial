@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="../">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Python IDE: Run Python in Your Browser | Python Tutorial</title>
+  <meta name="description" content="Free online Python IDE and compiler. Write and run Python in your browser with syntax colours, input, plots, NumPy, Pandas and scikit-learn. Download code as .py or an image.">
+  <link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/ide/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="@heysanzu">
+  <meta name="theme-color" id="themeColor" content="#ffffff">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Python Tutorial">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Python Tutorial">
+  <meta property="og:title" content="Online Python IDE: Run Python in Your Browser | Python Tutorial">
+  <meta property="og:description" content="Free online Python IDE and compiler. Write and run Python in your browser with syntax colours, input, plots, NumPy, Pandas and scikit-learn. Download code as .py or an image.">
+  <meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/ide/">
+  <meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Online Python IDE: Run Python in Your Browser | Python Tutorial">
+  <meta name="twitter:description" content="Free online Python IDE and compiler. Write and run Python in your browser with syntax colours, input, plots, NumPy, Pandas and scikit-learn. Download code as .py or an image.">
+  <meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Online Python IDE", "url": "https://heysanzu.github.io/pythonTutorial/ide/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}}</script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"></button>
+    <a class="brand" href="#/">
+      <img src="assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" id="ideNavLink" href="#/ide" aria-label="Python IDE"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app"></button>
+      <a class="icon-btn" id="githubLink" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu"></a>
+      <button class="icon-btn" id="themeBtn" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-links">
+        <a class="ide-link" id="ideSideLink" href="#/ide"></a>
+        <a class="ide-link" id="newsSideLink" href="#/news"></a>
+      </div>
+      <label class="search">
+        <span id="searchIcon"></span>
+        <input type="search" id="search" placeholder="Search topics" autocomplete="off">
+      </label>
+      <nav id="nav" aria-label="Lessons"></nav>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <main class="content" id="content" tabindex="-1">
+      <noscript><h1>Online Python IDE</h1><p>Run Python in your browser. JavaScript is required for the editor. <a href="learn/">Browse all lessons</a>.</p></noscript>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="learn/">All lessons</a>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+
+  <script>if (!location.hash) location.hash = "#/ide";</script>
+  <script src="js/icons.js"></script>
+  <script src="js/markdown.js"></script>
+  <script src="js/highlight.js"></script>
+  <script src="js/diagrams.js"></script>
+  <script src="js/news.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/ide.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>

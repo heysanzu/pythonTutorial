@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprehensions - Data Structures | Python Tutorial</title>
+<meta name="description" content="Comprehensions: A short, readable way to build collections. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/05-comprehensions/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Comprehensions - Data Structures | Python Tutorial">
+<meta property="og:description" content="Comprehensions: A short, readable way to build collections. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/05-comprehensions/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Comprehensions - Data Structures | Python Tutorial">
+<meta name="twitter:description" content="Comprehensions: A short, readable way to build collections. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Data Structures", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Comprehensions", "item": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/05-comprehensions/"}]}, {"@type": "TechArticle", "headline": "Comprehensions", "description": "Comprehensions: A short, readable way to build collections. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/05-comprehensions/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Data Structures</nav>
+<article class="prose">
+<h1>Comprehensions</h1>
+<p>A short, readable way to build collections.</p>
+<pre class="code" data-lang="python"><span class="ln">[expr for item in iterable if condition]</span><span class="ln">{k: v for ...}</span><span class="ln">{x for ...}</span><span class="ln">(x for ...)   # generator expression</span></pre>
+<p>Keep them simple; if it needs more than one condition and a nested loop, use a normal loop.</p>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">squares = [n * n for n in range(1, 8)]</span><span class="ln">print(squares)</span><span class="ln"></span><span class="ln">evens = [n for n in range(20) if n % 2 == 0]</span><span class="ln">print(evens)</span><span class="ln"></span><span class="ln">words = ["python", "java", "go"]</span><span class="ln">lengths = {w: len(w) for w in words}</span><span class="ln">print(lengths)</span><span class="ln"></span><span class="ln">unique_lengths = {len(w) for w in words}</span><span class="ln">print(unique_lengths)</span><span class="ln"></span><span class="ln">pairs = [(x, y) for x in range(3) for y in range(3) if x != y]</span><span class="ln">print(pairs)</span><span class="ln"></span><span class="ln">total = sum(n for n in range(1_000_000))</span><span class="ln">print(total)</span></pre>
+<p class="runline"><span>cd 02-data-structures/05-comprehensions &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/02-data-structures/05-comprehensions">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/02-data-structures/04-dictionaries/"><small>Previous</small><span>Dictionaries</span></a><a class="next" href="../../../learn/02-data-structures/06-collections-module/"><small>Next</small><span>The collections Module</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

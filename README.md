@@ -38,6 +38,8 @@ The full list of topics is in [`COURSE.md`](COURSE.md), generated automatically.
 - **Download** any code as a `.py` file or as an image card with the `@heysanzu` watermark
 - **Diagrams** drawn from text, light and dark theme
 - **News** from Python and machine learning sites, refreshed every few hours
+- **Install as an app** on your phone or computer, with offline reading of lessons you have opened
+- **Search friendly:** every lesson also has its own page, listed in a sitemap
 - Fully responsive for mobile, tablet and desktop
 
 ## Run it yourself
@@ -59,7 +61,7 @@ Go in order. Read the README, run the code, change it, break it, fix it. Data sc
 ```text
 01-basics ... 15-design   course content, one folder per topic
 queue/                    programs waiting to be published
-scripts/                  build_manifest.py, release.py, fetch_news.py
+scripts/                  build_manifest.py, build_seo.py, release.py, fetch_news.py, make_icons.py
 docs/                     the website (HTML, CSS, JavaScript)
 .github/workflows/        deploy, daily release and news updates
 ```

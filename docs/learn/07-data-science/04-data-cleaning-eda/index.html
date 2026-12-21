@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Cleaning and EDA - Data Science | Python Tutorial</title>
+<meta name="description" content="Real data is messy. Exploratory Data Analysis (EDA) means looking before modelling.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/07-data-science/04-data-cleaning-eda/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Data Cleaning and EDA - Data Science | Python Tutorial">
+<meta property="og:description" content="Real data is messy. Exploratory Data Analysis (EDA) means looking before modelling.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/07-data-science/04-data-cleaning-eda/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Data Cleaning and EDA - Data Science | Python Tutorial">
+<meta name="twitter:description" content="Real data is messy. Exploratory Data Analysis (EDA) means looking before modelling.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Data Science", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Data Cleaning and EDA", "item": "https://heysanzu.github.io/pythonTutorial/learn/07-data-science/04-data-cleaning-eda/"}]}, {"@type": "TechArticle", "headline": "Data Cleaning and EDA", "description": "Real data is messy. Exploratory Data Analysis (EDA) means looking before modelling.", "url": "https://heysanzu.github.io/pythonTutorial/learn/07-data-science/04-data-cleaning-eda/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Data Science</nav>
+<article class="prose">
+<h1>Data Cleaning and EDA</h1>
+<p>Real data is messy. Exploratory Data Analysis (EDA) means looking before modelling.</p>
+<h2>Checklist</h2>
+<ol><li><code>df.info()</code> and <code>df.describe()</code> for shape and types</li><li><code>df.isna().sum()</code> for missing values</li><li>Fix types, duplicates and inconsistent text</li><li>Handle outliers (IQR rule is a simple start)</li><li>Check correlations and group summaries</li></ol>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">import numpy as np</span><span class="ln">import pandas as pd</span><span class="ln"></span><span class="ln">df = pd.DataFrame({</span><span class="ln">    "city": ["Patna", "patna ", "Delhi", "Delhi", None, "Mumbai", "Mumbai"],</span><span class="ln">    "price": ["250", "250", "310", "310", "275", "9999", "290"],</span><span class="ln">    "rooms": [2, 2, 3, 3, 2, 4, np.nan],</span><span class="ln">})</span><span class="ln"></span><span class="ln">print(df.isna().sum())</span><span class="ln"></span><span class="ln">df["city"] = df["city"].str.strip().str.title()</span><span class="ln">df["price"] = pd.to_numeric(df["price"])</span><span class="ln">df = df.drop_duplicates()</span><span class="ln">df["rooms"] = df["rooms"].fillna(df["rooms"].median())</span><span class="ln">df = df.dropna(subset=["city"])</span><span class="ln"></span><span class="ln">q1, q3 = df["price"].quantile([0.25, 0.75])</span><span class="ln">iqr = q3 - q1</span><span class="ln">clean = df[df["price"].between(q1 - 1.5 * iqr, q3 + 1.5 * iqr)]</span><span class="ln"></span><span class="ln">print(clean)</span><span class="ln">print(clean.groupby("city")["price"].mean())</span><span class="ln">print(clean[["price", "rooms"]].corr().round(2))</span></pre>
+<p class="runline"><span>cd 07-data-science/04-data-cleaning-eda &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/07-data-science/04-data-cleaning-eda">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/07-data-science/03-matplotlib/"><small>Previous</small><span>Matplotlib</span></a><a class="next" href="../../../learn/08-machine-learning/01-ml-intro/"><small>Next</small><span>Introduction to Machine Learning</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

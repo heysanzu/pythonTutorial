@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introduction to Machine Learning | Python Tutorial</title>
+<meta name="description" content="Machine learning lets a program learn patterns from data instead of following hand-written rules.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/01-ml-intro/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Introduction to Machine Learning | Python Tutorial">
+<meta property="og:description" content="Machine learning lets a program learn patterns from data instead of following hand-written rules.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/01-ml-intro/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Introduction to Machine Learning | Python Tutorial">
+<meta name="twitter:description" content="Machine learning lets a program learn patterns from data instead of following hand-written rules.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Machine Learning", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Introduction to Machine Learning", "item": "https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/01-ml-intro/"}]}, {"@type": "TechArticle", "headline": "Introduction to Machine Learning", "description": "Machine learning lets a program learn patterns from data instead of following hand-written rules.", "url": "https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/01-ml-intro/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Machine Learning</nav>
+<article class="prose">
+<h1>Introduction to Machine Learning</h1>
+<p>Machine learning lets a program learn patterns from data instead of following hand-written rules.</p>
+<h2>Types</h2>
+<ul><li><strong>Supervised</strong>: learn from labeled data (regression, classification)</li><li><strong>Unsupervised</strong>: find structure without labels (clustering)</li><li><strong>Reinforcement</strong>: learn by reward and penalty</li></ul>
+<h2>Standard workflow</h2>
+<ol><li>Collect and clean data</li><li>Split into train and test sets</li><li>Choose a model and fit it on training data</li><li>Evaluate on test data</li><li>Improve and deploy</li></ol>
+<h2>Key words</h2>
+<p>Features (inputs), target (output), overfitting (memorizes training data), underfitting (too simple).</p>
+<p>Install everything for this section:</p>
+<pre class="code" data-lang="python"><span class="ln">pip install scikit-learn numpy pandas matplotlib</span></pre>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">from sklearn.datasets import load_iris</span><span class="ln">from sklearn.model_selection import train_test_split</span><span class="ln">from sklearn.neighbors import KNeighborsClassifier</span><span class="ln"></span><span class="ln">data = load_iris()</span><span class="ln">X, y = data.data, data.target</span><span class="ln">print("features:", data.feature_names)</span><span class="ln">print("classes:", list(data.target_names))</span><span class="ln"></span><span class="ln">X_train, X_test, y_train, y_test = train_test_split(</span><span class="ln">    X, y, test_size=0.2, random_state=42</span><span class="ln">)</span><span class="ln"></span><span class="ln">model = KNeighborsClassifier(n_neighbors=3)</span><span class="ln">model.fit(X_train, y_train)</span><span class="ln"></span><span class="ln">print("accuracy:", model.score(X_test, y_test))</span><span class="ln">print("prediction:", data.target_names[model.predict([[5.1, 3.5, 1.4, 0.2]])[0]])</span></pre>
+<p class="runline"><span>cd 08-machine-learning/01-ml-intro &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/08-machine-learning/01-ml-intro">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/07-data-science/04-data-cleaning-eda/"><small>Previous</small><span>Data Cleaning and EDA</span></a><a class="next" href="../../../learn/08-machine-learning/02-linear-regression/"><small>Next</small><span>Linear Regression</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

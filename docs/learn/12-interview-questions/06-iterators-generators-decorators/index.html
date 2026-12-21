@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iterators, Generators and Decorators Interview Questions | Python Tutorial</title>
+<meta name="description" content="Iterators, Generators and Decorators Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/06-iterators-generators-decorators/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Iterators, Generators and Decorators Interview Questions | Python Tutorial">
+<meta property="og:description" content="Iterators, Generators and Decorators Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/06-iterators-generators-decorators/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Iterators, Generators and Decorators Interview Questions | Python Tutorial">
+<meta name="twitter:description" content="Iterators, Generators and Decorators Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Iterators, Generators and Decorators Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/06-iterators-generators-decorators/"}]}, {"@type": "TechArticle", "headline": "Iterators, Generators and Decorators Interview Questions", "description": "Iterators, Generators and Decorators Interview Questions with clear answers and code examples, to prepare for Python interviews.", "url": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/06-iterators-generators-decorators/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Interview Questions</nav>
+<article class="prose">
+<h1>Iterators, Generators and Decorators Interview Questions</h1>
+<h3>Q1. What is an iterable and an iterator?</h3>
+<p>An iterable can produce an iterator (<code>__iter__</code>). An iterator has <code>__next__</code> and raises <code>StopIteration</code> when finished. Lists are iterable, not iterators.</p>
+<h3>Q2. What is a generator?</h3>
+<p>A function with <code>yield</code>. It returns values one at a time and remembers its state, so it uses almost no memory.</p>
+<pre class="code" data-lang="python"><span class="ln">def squares(n):</span><span class="ln">    for i in range(n):</span><span class="ln">        yield i * i</span><span class="ln"></span><span class="ln">print(list(squares(5)))</span></pre>
+<h3>Q3. Generator expression vs list comprehension?</h3>
+<p><code>(x for x in data)</code> is lazy and uses constant memory. <code>[x for x in data]</code> builds the whole list at once.</p>
+<h3>Q4. What does <code>yield from</code> do?</h3>
+<p>Delegates to another iterable or generator, yielding each of its values.</p>
+<h3>Q5. What is a decorator?</h3>
+<p>A function that takes a function and returns a new function that wraps it, adding behaviour without changing the original code.</p>
+<h3>Q6. Why use <code>functools.wraps</code>?</h3>
+<p>It copies the original function's name and docstring onto the wrapper so introspection and debugging still work.</p>
+<h3>Q7. Write a timing decorator.</h3>
+<pre class="code" data-lang="python"><span class="ln">import time</span><span class="ln">from functools import wraps</span><span class="ln"></span><span class="ln">def timer(func):</span><span class="ln">    @wraps(func)</span><span class="ln">    def wrapper(*args, **kwargs):</span><span class="ln">        start = time.perf_counter()</span><span class="ln">        result = func(*args, **kwargs)</span><span class="ln">        print(f"{func.__name__}: {time.perf_counter() - start:.4f}s")</span><span class="ln">        return result</span><span class="ln">    return wrapper</span></pre>
+<h3>Q8. How do decorators with arguments work?</h3>
+<p>Add one more level: a function that takes the arguments and returns the actual decorator.</p>
+<h3>Q9. What is a context manager?</h3>
+<p>An object used with <code>with</code> that defines <code>__enter__</code> and <code>__exit__</code>, or a generator decorated with <code>@contextmanager</code>, to guarantee setup and cleanup.</p>
+<h3>Q10. Can a generator be reused?</h3>
+<p>No. Once exhausted it yields nothing; create a new one.</p>
+<h3>Q11. What are <code>send()</code> and <code>close()</code> on generators?</h3>
+<p><code>send(value)</code> pushes a value into a paused generator. <code>close()</code> stops it by raising <code>GeneratorExit</code> inside.</p>
+<p class="actions"><a class="btn" href="../../../#/12-interview-questions/06-iterators-generators-decorators">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/12-interview-questions/05-exceptions-and-files/"><small>Previous</small><span>Exceptions and File Handling Interview Questions</span></a><a class="next" href="../../../learn/12-interview-questions/07-memory-gil-and-performance/"><small>Next</small><span>Memory, GIL and Performance Interview Questions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

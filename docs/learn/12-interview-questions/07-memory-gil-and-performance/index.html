@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory, GIL and Performance Interview Questions | Python Tutorial</title>
+<meta name="description" content="Memory, GIL and Performance Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/07-memory-gil-and-performance/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Memory, GIL and Performance Interview Questions | Python Tutorial">
+<meta property="og:description" content="Memory, GIL and Performance Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/07-memory-gil-and-performance/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Memory, GIL and Performance Interview Questions | Python Tutorial">
+<meta name="twitter:description" content="Memory, GIL and Performance Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Memory, GIL and Performance Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/07-memory-gil-and-performance/"}]}, {"@type": "TechArticle", "headline": "Memory, GIL and Performance Interview Questions", "description": "Memory, GIL and Performance Interview Questions with clear answers and code examples, to prepare for Python interviews.", "url": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/07-memory-gil-and-performance/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Interview Questions</nav>
+<article class="prose">
+<h1>Memory, GIL and Performance Interview Questions</h1>
+<h3>Q1. How does Python manage memory?</h3>
+<p>A private heap managed by the interpreter. Objects are freed by <strong>reference counting</strong>, and a <strong>cyclic garbage collector</strong> cleans reference cycles.</p>
+<h3>Q2. What is the GIL?</h3>
+<p>The Global Interpreter Lock lets only one thread run Python bytecode at a time in CPython. It simplifies memory management but stops CPU-bound threads from running in parallel.</p>
+<h3>Q3. How do you get real parallelism despite the GIL?</h3>
+<p>Use <code>multiprocessing</code> or <code>ProcessPoolExecutor</code> for CPU work, or native extensions like NumPy that release the GIL. Threads and <code>asyncio</code> are fine for I/O-bound work.</p>
+<h3>Q4. Threading vs multiprocessing vs asyncio?</h3>
+<p>Threads: simple concurrency for I/O. Processes: parallel CPU work, more memory. Asyncio: thousands of I/O tasks in one thread with <code>async</code>/<code>await</code>.</p>
+<h3>Q5. What is <code>__slots__</code>?</h3>
+<p>A class attribute that fixes the allowed attributes and removes the per-instance <code>__dict__</code>, saving memory for many small objects.</p>
+<h3>Q6. Why is <code>x in some_list</code> slow for big data?</h3>
+<p>It scans the list, O(n). A set or dict does it in O(1) on average.</p>
+<h3>Q7. How do you profile Python code?</h3>
+<p><code>time.perf_counter()</code> for quick checks, <code>timeit</code> for micro benchmarks and <code>cProfile</code> to find slow functions.</p>
+<h3>Q8. What is string interning and why does <code>a is b</code> sometimes work for small ints?</h3>
+<p>CPython caches small integers (-5 to 256) and some strings, so identical values can share one object. Never rely on this, use <code>==</code>.</p>
+<h3>Q9. How can you reduce memory use for large data?</h3>
+<p>Generators, <code>array</code> or NumPy arrays, reading files in chunks, pandas <code>dtype</code> choices, <code>__slots__</code>.</p>
+<h3>Q10. What is the difference between <code>copy</code> and <code>deepcopy</code>?</h3>
+<p>See the data structures questions: shallow copies share inner objects, deep copies do not.</p>
+<h3>Q11. What makes string concatenation in a loop slow?</h3>
+<p>Strings are immutable, so each <code>+=</code> can create a new string. Collect parts in a list and use <code>"".join(parts)</code>.</p>
+<p class="actions"><a class="btn" href="../../../#/12-interview-questions/07-memory-gil-and-performance">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/12-interview-questions/06-iterators-generators-decorators/"><small>Previous</small><span>Iterators, Generators and Decorators Interview Questions</span></a><a class="next" href="../../../learn/12-interview-questions/08-coding-round-problems/"><small>Next</small><span>Coding Round Problems with Solutions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

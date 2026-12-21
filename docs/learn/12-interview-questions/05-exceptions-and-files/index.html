@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exceptions and File Handling Interview Questions | Python Tutorial</title>
+<meta name="description" content="Exceptions and File Handling Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/05-exceptions-and-files/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Exceptions and File Handling Interview Questions | Python Tutorial">
+<meta property="og:description" content="Exceptions and File Handling Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/05-exceptions-and-files/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Exceptions and File Handling Interview Questions | Python Tutorial">
+<meta name="twitter:description" content="Exceptions and File Handling Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Exceptions and File Handling Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/05-exceptions-and-files/"}]}, {"@type": "TechArticle", "headline": "Exceptions and File Handling Interview Questions", "description": "Exceptions and File Handling Interview Questions with clear answers and code examples, to prepare for Python interviews.", "url": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/05-exceptions-and-files/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Interview Questions</nav>
+<article class="prose">
+<h1>Exceptions and File Handling Interview Questions</h1>
+<h3>Q1. How does <code>try / except / else / finally</code> work?</h3>
+<p><code>try</code> holds risky code. <code>except</code> handles errors. <code>else</code> runs if no error happened. <code>finally</code> always runs, even after <code>return</code>.</p>
+<h3>Q2. Why not use a bare <code>except:</code>?</h3>
+<p>It also catches <code>KeyboardInterrupt</code> and <code>SystemExit</code> and hides bugs. Catch specific exceptions.</p>
+<h3>Q3. How do you create a custom exception?</h3>
+<pre class="code" data-lang="python"><span class="ln">class InvalidAgeError(Exception):</span><span class="ln">    pass</span><span class="ln"></span><span class="ln">raise InvalidAgeError("age must be 0-120")</span></pre>
+<h3>Q4. What is the difference between <code>raise</code> and <code>assert</code>?</h3>
+<p><code>raise</code> triggers an exception you choose. <code>assert</code> checks a condition during development and can be disabled with <code>python -O</code>, so do not use it for input validation.</p>
+<h3>Q5. What is exception chaining?</h3>
+<p><code>raise NewError(...) from original</code> keeps the original error as the cause.</p>
+<h3>Q6. Why use <code>with open(...)</code>?</h3>
+<p>It guarantees the file is closed even if an error occurs.</p>
+<h3>Q7. What are the file modes?</h3>
+<p><code>r</code> read, <code>w</code> write (truncates), <code>a</code> append, <code>x</code> create (fails if exists), <code>b</code> binary, <code>+</code> read and write.</p>
+<h3>Q8. How do you read a large file safely?</h3>
+<p>Iterate over the file object line by line instead of calling <code>read()</code>.</p>
+<pre class="code" data-lang="python"><span class="ln">with open("big.log", encoding="utf-8") as f:</span><span class="ln">    for line in f:</span><span class="ln">        pass</span></pre>
+<h3>Q9. <code>read()</code>, <code>readline()</code>, <code>readlines()</code>?</h3>
+<p><code>read()</code> returns the whole content. <code>readline()</code> returns one line. <code>readlines()</code> returns a list of all lines.</p>
+<h3>Q10. What is <code>pathlib</code> and why prefer it to <code>os.path</code>?</h3>
+<p>An object oriented path API: <code>Path("a") / "b.txt"</code>, <code>.exists()</code>, <code>.read_text()</code>. It is more readable and portable.</p>
+<h3>Q11. How do you work with JSON?</h3>
+<p><code>json.loads</code> and <code>json.dumps</code> for strings, <code>json.load</code> and <code>json.dump</code> for files.</p>
+<h3>Q12. What is <code>FileNotFoundError</code> and how do you handle it?</h3>
+<p>Raised when the path does not exist. Catch it, or check <code>Path.exists()</code> first.</p>
+<p class="actions"><a class="btn" href="../../../#/12-interview-questions/05-exceptions-and-files">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/12-interview-questions/04-oop/"><small>Previous</small><span>OOP Interview Questions</span></a><a class="next" href="../../../learn/12-interview-questions/06-iterators-generators-decorators/"><small>Next</small><span>Iterators, Generators and Decorators Interview Questions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

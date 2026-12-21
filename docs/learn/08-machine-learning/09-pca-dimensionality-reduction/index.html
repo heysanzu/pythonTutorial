@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCA: Dimensionality Reduction | Python Tutorial</title>
+<meta name="description" content="PCA finds new axes (principal components) that keep as much variance as possible, so many features can be squeezed into a few.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/09-pca-dimensionality-reduction/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="PCA: Dimensionality Reduction | Python Tutorial">
+<meta property="og:description" content="PCA finds new axes (principal components) that keep as much variance as possible, so many features can be squeezed into a few.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/09-pca-dimensionality-reduction/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PCA: Dimensionality Reduction | Python Tutorial">
+<meta name="twitter:description" content="PCA finds new axes (principal components) that keep as much variance as possible, so many features can be squeezed into a few.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Machine Learning", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "PCA: Dimensionality Reduction", "item": "https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/09-pca-dimensionality-reduction/"}]}, {"@type": "TechArticle", "headline": "PCA: Dimensionality Reduction", "description": "PCA finds new axes (principal components) that keep as much variance as possible, so many features can be squeezed into a few.", "url": "https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/09-pca-dimensionality-reduction/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Machine Learning</nav>
+<article class="prose">
+<h1>PCA: Dimensionality Reduction</h1>
+<p>PCA finds new axes (principal components) that keep as much variance as possible, so many features can be squeezed into a few.</p>
+<ul><li>Scale the data first.</li><li><code>explained_variance_ratio_</code> shows how much each component keeps.</li><li>Use it for visualization, speed, or to remove noise.</li><li>Components are mixtures of the original features, so they are harder to interpret.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">import numpy as np</span><span class="ln">from sklearn.datasets import load_digits</span><span class="ln">from sklearn.decomposition import PCA</span><span class="ln">from sklearn.linear_model import LogisticRegression</span><span class="ln">from sklearn.model_selection import train_test_split</span><span class="ln">from sklearn.preprocessing import StandardScaler</span><span class="ln"></span><span class="ln">X, y = load_digits(return_X_y=True)</span><span class="ln">print("original features:", X.shape[1])</span><span class="ln"></span><span class="ln">X = StandardScaler().fit_transform(X)</span><span class="ln">pca = PCA(n_components=0.90).fit(X)</span><span class="ln">print("components for 90% variance:", pca.n_components_)</span><span class="ln">print("first three ratios:", np.round(pca.explained_variance_ratio_[:3], 3))</span><span class="ln"></span><span class="ln">X_small = pca.transform(X)</span><span class="ln">for name, data in (("all features", X), ("PCA", X_small)):</span><span class="ln">    X_train, X_test, y_train, y_test = train_test_split(data, y, random_state=0)</span><span class="ln">    model = LogisticRegression(max_iter=2000).fit(X_train, y_train)</span><span class="ln">    print(f"{name:&gt;12}: {model.score(X_test, y_test):.3f}")</span></pre>
+<p class="runline"><span>cd 08-machine-learning/09-pca-dimensionality-reduction &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/08-machine-learning/09-pca-dimensionality-reduction">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/08-machine-learning/08-text-classification/"><small>Previous</small><span>Text Classification (NLP Basics)</span></a><a class="next" href="../../../learn/08-machine-learning/10-saving-models/"><small>Next</small><span>Saving and Loading Models</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DRY, KISS and YAGNI - Software Design | Python Tutorial</title>
+<meta name="description" content="DRY, KISS and YAGNI explained with diagrams and Python code examples. The first version repeats itself. The second removes the repetition without becoming...">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/15-design/06-dry-kiss-yagni/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="DRY, KISS and YAGNI - Software Design | Python Tutorial">
+<meta property="og:description" content="DRY, KISS and YAGNI explained with diagrams and Python code examples. The first version repeats itself. The second removes the repetition without becoming...">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/15-design/06-dry-kiss-yagni/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DRY, KISS and YAGNI - Software Design | Python Tutorial">
+<meta name="twitter:description" content="DRY, KISS and YAGNI explained with diagrams and Python code examples. The first version repeats itself. The second removes the repetition without becoming...">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Software Design", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "DRY, KISS and YAGNI", "item": "https://heysanzu.github.io/pythonTutorial/learn/15-design/06-dry-kiss-yagni/"}]}, {"@type": "TechArticle", "headline": "DRY, KISS and YAGNI", "description": "DRY, KISS and YAGNI explained with diagrams and Python code examples. The first version repeats itself. The second removes the repetition without becoming...", "url": "https://heysanzu.github.io/pythonTutorial/learn/15-design/06-dry-kiss-yagni/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Software Design</nav>
+<article class="prose">
+<h1>DRY, KISS and YAGNI</h1>
+<ul><li><strong>DRY</strong>: Don't Repeat Yourself. Each piece of knowledge lives in one place.</li><li><strong>KISS</strong>: Keep It Simple. Prefer the plain solution that anyone can read.</li><li><strong>YAGNI</strong>: You Aren't Gonna Need It. Do not build features before they are needed.</li></ul>
+<h2>Before and after</h2>
+<p>The first version repeats itself. The second removes the repetition without becoming clever.</p>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">def price_before(kind, amount):</span><span class="ln">    if kind == "student":</span><span class="ln">        return amount - amount * 0.20</span><span class="ln">    if kind == "senior":</span><span class="ln">        return amount - amount * 0.30</span><span class="ln">    if kind == "member":</span><span class="ln">        return amount - amount * 0.10</span><span class="ln">    return amount</span><span class="ln"></span><span class="ln">DISCOUNTS = {"student": 0.20, "senior": 0.30, "member": 0.10}</span><span class="ln"></span><span class="ln">def price_after(kind, amount):</span><span class="ln">    return amount * (1 - DISCOUNTS.get(kind, 0))</span><span class="ln"></span><span class="ln">for kind in ("student", "senior", "member", "guest"):</span><span class="ln">    print(kind, price_before(kind, 500), price_after(kind, 500))</span></pre>
+<p class="runline"><span>cd 15-design/06-dry-kiss-yagni &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/15-design/06-dry-kiss-yagni">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/15-design/05-solid-principles/"><small>Previous</small><span>SOLID Principles</span></a><a class="next" href="../../../learn/15-design/07-creational-patterns/"><small>Next</small><span>Creational Patterns: Builder and Prototype</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clustering (Unsupervised Learning) | Python Tutorial</title>
+<meta name="description" content="Clustering (Unsupervised Learning): Groups similar data points when there are no labels. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/04-clustering/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Clustering (Unsupervised Learning) | Python Tutorial">
+<meta property="og:description" content="Clustering (Unsupervised Learning): Groups similar data points when there are no labels. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/04-clustering/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clustering (Unsupervised Learning) | Python Tutorial">
+<meta name="twitter:description" content="Clustering (Unsupervised Learning): Groups similar data points when there are no labels. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Machine Learning", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Clustering (Unsupervised Learning)", "item": "https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/04-clustering/"}]}, {"@type": "TechArticle", "headline": "Clustering (Unsupervised Learning)", "description": "Clustering (Unsupervised Learning): Groups similar data points when there are no labels. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/04-clustering/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Machine Learning</nav>
+<article class="prose">
+<h1>Clustering (Unsupervised Learning)</h1>
+<p>Groups similar data points when there are no labels.</p>
+<ul><li><strong>K-Means</strong>: you pick <code>k</code>; points are assigned to the nearest center.</li><li>Choose <code>k</code> with the elbow method or the silhouette score.</li><li><strong>PCA</strong> reduces many features to a few for visualization.</li><li>Scale data first, since clustering depends on distance.</li></ul>
+<p>Uses: customer segments, image compression, anomaly detection.</p>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">from sklearn.cluster import KMeans</span><span class="ln">from sklearn.datasets import make_blobs</span><span class="ln">from sklearn.decomposition import PCA</span><span class="ln">from sklearn.metrics import silhouette_score</span><span class="ln">from sklearn.preprocessing import StandardScaler</span><span class="ln"></span><span class="ln">X, _ = make_blobs(n_samples=300, centers=4, n_features=5, random_state=7)</span><span class="ln">X = StandardScaler().fit_transform(X)</span><span class="ln"></span><span class="ln">for k in range(2, 7):</span><span class="ln">    labels = KMeans(n_clusters=k, n_init=10, random_state=7).fit_predict(X)</span><span class="ln">    print(f"k={k} silhouette={silhouette_score(X, labels):.3f}")</span><span class="ln"></span><span class="ln">best = KMeans(n_clusters=4, n_init=10, random_state=7).fit(X)</span><span class="ln">print("cluster sizes:", [int((best.labels_ == i).sum()) for i in range(4)])</span><span class="ln"></span><span class="ln">X_2d = PCA(n_components=2).fit_transform(X)</span><span class="ln">print("2D shape:", X_2d.shape)</span></pre>
+<p class="runline"><span>cd 08-machine-learning/04-clustering &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/08-machine-learning/04-clustering">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/08-machine-learning/03-classification/"><small>Previous</small><span>Classification</span></a><a class="next" href="../../../learn/08-machine-learning/05-model-evaluation/"><small>Next</small><span>Model Evaluation</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

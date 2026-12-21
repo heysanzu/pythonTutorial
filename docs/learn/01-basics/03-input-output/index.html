@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input and Output - Basics | Python Tutorial</title>
+<meta name="description" content="input() reads a line typed by the user and always returns a string. Convert it if you need a number.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/01-basics/03-input-output/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Input and Output - Basics | Python Tutorial">
+<meta property="og:description" content="input() reads a line typed by the user and always returns a string. Convert it if you need a number.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/01-basics/03-input-output/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Input and Output - Basics | Python Tutorial">
+<meta name="twitter:description" content="input() reads a line typed by the user and always returns a string. Convert it if you need a number.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Basics", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Input and Output", "item": "https://heysanzu.github.io/pythonTutorial/learn/01-basics/03-input-output/"}]}, {"@type": "TechArticle", "headline": "Input and Output", "description": "input() reads a line typed by the user and always returns a string. Convert it if you need a number.", "url": "https://heysanzu.github.io/pythonTutorial/learn/01-basics/03-input-output/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Basics</nav>
+<article class="prose">
+<h1>Input and Output</h1>
+<p><code>input()</code> reads a line typed by the user and always returns a <strong>string</strong>. Convert it if you need a number.</p>
+<h2>Formatting output</h2>
+<ul><li>f-strings: <code>f"Hello {name}"</code> (recommended)</li><li><code>format()</code>: <code>"{} is {}".format(a, b)</code></li><li>Number formatting: <code>f"{value:.2f}"</code> keeps 2 decimals.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">name = input("Your name: ")</span><span class="ln">year = int(input("Year of birth: "))</span><span class="ln"></span><span class="ln">age = 2026 - year</span><span class="ln">print(f"Hello {name}, you are about {age} years old.")</span><span class="ln"></span><span class="ln">price = 199.5</span><span class="ln">print(f"Price: {price:.2f}")</span><span class="ln">print(f"Padded: {age:05d}")</span></pre>
+<p class="runline"><span>cd 01-basics/03-input-output &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/01-basics/03-input-output">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/01-basics/02-variables-data-types/"><small>Previous</small><span>Variables and Data Types</span></a><a class="next" href="../../../learn/01-basics/04-operators/"><small>Next</small><span>Operators</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

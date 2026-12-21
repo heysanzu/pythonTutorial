@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Result System - Flowcharts | Python Tutorial</title>
+<meta name="description" content="Flowchart, algorithm and Python code for student result system. Combines input, a loop, calculation and a decision. Typical for college practicals.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/14-flowcharts/25-student-result-system/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Student Result System - Flowcharts | Python Tutorial">
+<meta property="og:description" content="Flowchart, algorithm and Python code for student result system. Combines input, a loop, calculation and a decision. Typical for college practicals.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/14-flowcharts/25-student-result-system/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Student Result System - Flowcharts | Python Tutorial">
+<meta name="twitter:description" content="Flowchart, algorithm and Python code for student result system. Combines input, a loop, calculation and a decision. Typical for college practicals.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Flowcharts", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Student Result System", "item": "https://heysanzu.github.io/pythonTutorial/learn/14-flowcharts/25-student-result-system/"}]}, {"@type": "TechArticle", "headline": "Student Result System", "description": "Flowchart, algorithm and Python code for student result system. Combines input, a loop, calculation and a decision. Typical for college practicals.", "url": "https://heysanzu.github.io/pythonTutorial/learn/14-flowcharts/25-student-result-system/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Flowcharts</nav>
+<article class="prose">
+<h1>Student Result System</h1>
+<p>Combines input, a loop, calculation and a decision. Typical for college practicals.</p>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["Start"]) --&gt; B["total = 0, i = 1"]
+    B --&gt; C{"i &lt;= 5?"}
+    C --&gt;|Yes| D[/"Read marks of subject i"/]
+    D --&gt; E["total = total + marks"]
+    E --&gt; F["i = i + 1"]
+    F --&gt; C
+    C --&gt;|No| G["percentage = total / 5"]
+    G --&gt; H{"percentage &gt;= 40?"}
+    H --&gt;|Yes| I[/"Print Pass with percentage"/]
+    H --&gt;|No| J[/"Print Fail with percentage"/]
+    I --&gt; Z(["End"])
+    J --&gt; Z</pre></div>
+<h2>Algorithm</h2>
+<ol><li>Repeat five times: read marks and add to the total</li><li>Compute the percentage</li><li>Pass when it is 40 or more</li></ol>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">def result(marks):</span><span class="ln">    total = 0</span><span class="ln">    i = 0</span><span class="ln">    while i &lt; 5:</span><span class="ln">        total += marks[i]</span><span class="ln">        i += 1</span><span class="ln">    percentage = total / 5</span><span class="ln">    status = "Pass" if percentage &gt;= 40 else "Fail"</span><span class="ln">    return f"{status} ({percentage:.1f}%)"</span><span class="ln"></span><span class="ln">print(result([78, 85, 62, 90, 71]))</span><span class="ln">print(result([30, 35, 28, 45, 20]))</span></pre>
+<p class="runline"><span>cd 14-flowcharts/25-student-result-system &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/14-flowcharts/25-student-result-system">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/14-flowcharts/24-password-validator/"><small>Previous</small><span>Password Validator</span></a><a class="next" href="../../../learn/15-design/01-uml-class-diagrams/"><small>Next</small><span>UML Class Diagrams</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

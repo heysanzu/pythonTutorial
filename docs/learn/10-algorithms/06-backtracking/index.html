@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backtracking - Algorithms | Python Tutorial</title>
+<meta name="description" content="Build a solution step by step. When a step leads nowhere, undo it and try the next option.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/10-algorithms/06-backtracking/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Backtracking - Algorithms | Python Tutorial">
+<meta property="og:description" content="Build a solution step by step. When a step leads nowhere, undo it and try the next option.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/10-algorithms/06-backtracking/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Backtracking - Algorithms | Python Tutorial">
+<meta name="twitter:description" content="Build a solution step by step. When a step leads nowhere, undo it and try the next option.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Algorithms", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Backtracking", "item": "https://heysanzu.github.io/pythonTutorial/learn/10-algorithms/06-backtracking/"}]}, {"@type": "TechArticle", "headline": "Backtracking", "description": "Build a solution step by step. When a step leads nowhere, undo it and try the next option.", "url": "https://heysanzu.github.io/pythonTutorial/learn/10-algorithms/06-backtracking/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Algorithms</nav>
+<article class="prose">
+<h1>Backtracking</h1>
+<p>Build a solution step by step. When a step leads nowhere, undo it and try the next option.</p>
+<p>Pattern: <strong>choose, explore, un-choose</strong>.</p>
+<p>Used for permutations, subsets, Sudoku and N-Queens.</p>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">def permutations(items):</span><span class="ln">    result = []</span><span class="ln"></span><span class="ln">    def build(current, remaining):</span><span class="ln">        if not remaining:</span><span class="ln">            result.append(current[:])</span><span class="ln">            return</span><span class="ln">        for i, item in enumerate(remaining):</span><span class="ln">            current.append(item)</span><span class="ln">            build(current, remaining[:i] + remaining[i + 1:])</span><span class="ln">            current.pop()</span><span class="ln"></span><span class="ln">    build([], list(items))</span><span class="ln">    return result</span><span class="ln"></span><span class="ln">def subsets(items):</span><span class="ln">    result = []</span><span class="ln"></span><span class="ln">    def build(start, current):</span><span class="ln">        result.append(current[:])</span><span class="ln">        for i in range(start, len(items)):</span><span class="ln">            current.append(items[i])</span><span class="ln">            build(i + 1, current)</span><span class="ln">            current.pop()</span><span class="ln"></span><span class="ln">    build(0, [])</span><span class="ln">    return result</span><span class="ln"></span><span class="ln">def n_queens(n):</span><span class="ln">    solutions = []</span><span class="ln"></span><span class="ln">    def place(row, cols):</span><span class="ln">        if row == n:</span><span class="ln">            solutions.append(cols[:])</span><span class="ln">            return</span><span class="ln">        for col in range(n):</span><span class="ln">            if all(col != c and abs(col - c) != row - r for r, c in enumerate(cols)):</span><span class="ln">                cols.append(col)</span><span class="ln">                place(row + 1, cols)</span><span class="ln">                cols.pop()</span><span class="ln"></span><span class="ln">    place(0, [])</span><span class="ln">    return solutions</span><span class="ln"></span><span class="ln">print(permutations("abc"))</span><span class="ln">print(subsets([1, 2, 3]))</span><span class="ln">print(len(n_queens(6)), n_queens(6)[0])</span></pre>
+<p class="runline"><span>cd 10-algorithms/06-backtracking &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/10-algorithms/06-backtracking">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/10-algorithms/05-dynamic-programming/"><small>Previous</small><span>Dynamic Programming</span></a><a class="next" href="../../../learn/11-practice/001-even-or-odd/"><small>Next</small><span>Even or Odd</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

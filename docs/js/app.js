@@ -17,6 +17,7 @@ function initIcons() {
   els.menuBtn.innerHTML = ICONS.menu;
   document.getElementById("githubLink").innerHTML = ICONS.github;
   document.getElementById("ideNavLink").innerHTML = ICONS.terminal;
+  document.getElementById("installBtn").innerHTML = ICONS.download;
   document.getElementById("ideSideLink").innerHTML = `${ICONS.terminal}<span>IDE</span>`;
   document.getElementById("newsSideLink").innerHTML = `${ICONS.news}<span>News</span>`;
   document.getElementById("searchIcon").innerHTML = ICONS.search;
@@ -26,6 +27,8 @@ function initIcons() {
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
   els.themeBtn.innerHTML = theme === "dark" ? ICONS.sun : ICONS.moon;
+  const themeColor = document.getElementById("themeColor");
+  if (themeColor) themeColor.content = theme === "dark" ? "#0b0b0b" : "#ffffff";
   els.themeBtn.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
   try {
     localStorage.setItem("theme", theme);
@@ -122,7 +125,7 @@ function renderHome() {
       <a class="btn ghost" href="https://github.com/${REPO}" target="_blank" rel="noopener">${ICONS.github}<span>View on GitHub</span></a>
     </section>
     <section class="cards">${cards}</section>`;
-  document.title = "Python Tutorial - Zero to Hero";
+  document.title = "Python Tutorial: Zero to Hero | Basics to Machine Learning, Online Python IDE";
 }
 
 function codeBox(topic, file, text) {
@@ -174,7 +177,7 @@ async function renderTopic(sectionId, topicId, tab) {
       ${prev ? `<a class="prev" href="#/${prev.path}"><small>${ICONS.left}Previous</small><span>${prev.title}</span></a>` : '<span class="gap"></span>'}
       ${next ? `<a class="next" href="#/${next.path}"><small>Next${ICONS.right}</small><span>${next.title}</span></a>` : '<span class="gap"></span>'}
     </nav>`;
-  document.title = `${topic.title} - Python Tutorial`;
+  document.title = `${topic.title} | Python Tutorial`;
 
   const panel = document.getElementById("panel");
   try {
@@ -246,11 +249,11 @@ function route() {
 
   if (onNews) {
     mountNews(els.content);
-    document.title = "News - Python Tutorial";
+    document.title = "Python and Machine Learning News | Python Tutorial";
   } else if (onIde) {
     mountIde(els.content, state.ideSeed);
     state.ideSeed = null;
-    document.title = "Python IDE - Python Tutorial";
+    document.title = "Online Python IDE: Run Python in Your Browser | Python Tutorial";
   } else if (sectionId && topicId) renderTopic(sectionId, topicId, tab === "code" ? "code" : "learn");
   else renderHome();
 

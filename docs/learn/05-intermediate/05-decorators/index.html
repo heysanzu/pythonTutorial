@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decorators - Intermediate | Python Tutorial</title>
+<meta name="description" content="Decorators: A decorator wraps a function to add behaviour without editing it. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/05-intermediate/05-decorators/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Decorators - Intermediate | Python Tutorial">
+<meta property="og:description" content="Decorators: A decorator wraps a function to add behaviour without editing it. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/05-intermediate/05-decorators/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Decorators - Intermediate | Python Tutorial">
+<meta name="twitter:description" content="Decorators: A decorator wraps a function to add behaviour without editing it. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Intermediate", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Decorators", "item": "https://heysanzu.github.io/pythonTutorial/learn/05-intermediate/05-decorators/"}]}, {"@type": "TechArticle", "headline": "Decorators", "description": "Decorators: A decorator wraps a function to add behaviour without editing it. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/05-intermediate/05-decorators/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Intermediate</nav>
+<article class="prose">
+<h1>Decorators</h1>
+<p>A decorator wraps a function to add behaviour without editing it.</p>
+<pre class="code" data-lang="python"><span class="ln">@decorator</span><span class="ln">def func(): ...</span><span class="ln"># same as: func = decorator(func)</span></pre>
+<ul><li>Use <code>functools.wraps</code> to keep the original name and docstring.</li><li>Decorators with arguments need one more level of nesting.</li><li>Common uses: timing, logging, caching, access control.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">import time</span><span class="ln">from functools import wraps</span><span class="ln"></span><span class="ln">def timer(func):</span><span class="ln">    @wraps(func)</span><span class="ln">    def wrapper(*args, **kwargs):</span><span class="ln">        start = time.perf_counter()</span><span class="ln">        result = func(*args, **kwargs)</span><span class="ln">        print(f"{func.__name__} took {time.perf_counter() - start:.4f}s")</span><span class="ln">        return result</span><span class="ln">    return wrapper</span><span class="ln"></span><span class="ln">def repeat(times):</span><span class="ln">    def decorator(func):</span><span class="ln">        @wraps(func)</span><span class="ln">        def wrapper(*args, **kwargs):</span><span class="ln">            for _ in range(times):</span><span class="ln">                result = func(*args, **kwargs)</span><span class="ln">            return result</span><span class="ln">        return wrapper</span><span class="ln">    return decorator</span><span class="ln"></span><span class="ln">@timer</span><span class="ln">def slow_sum(n):</span><span class="ln">    return sum(range(n))</span><span class="ln"></span><span class="ln">@repeat(3)</span><span class="ln">def hello():</span><span class="ln">    print("hello")</span><span class="ln"></span><span class="ln">print(slow_sum(2_000_000))</span><span class="ln">hello()</span></pre>
+<p class="runline"><span>cd 05-intermediate/05-decorators &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/05-intermediate/05-decorators">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/05-intermediate/04-iterators-generators/"><small>Previous</small><span>Iterators and Generators</span></a><a class="next" href="../../../learn/05-intermediate/06-regex/"><small>Next</small><span>Regular Expressions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

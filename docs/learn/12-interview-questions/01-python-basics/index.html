@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Basics Interview Questions | Python Tutorial</title>
+<meta name="description" content="Python Basics Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/01-python-basics/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Python Basics Interview Questions | Python Tutorial">
+<meta property="og:description" content="Python Basics Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/01-python-basics/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Python Basics Interview Questions | Python Tutorial">
+<meta name="twitter:description" content="Python Basics Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Python Basics Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/01-python-basics/"}]}, {"@type": "TechArticle", "headline": "Python Basics Interview Questions", "description": "Python Basics Interview Questions with clear answers and code examples, to prepare for Python interviews.", "url": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/01-python-basics/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Interview Questions</nav>
+<article class="prose">
+<h1>Python Basics Interview Questions</h1>
+<h3>Q1. What is Python and why is it popular?</h3>
+<p>Python is a high level, interpreted, dynamically typed language. It is popular because the syntax is close to plain English, the standard library is large, and it has strong libraries for web, automation, data science and AI.</p>
+<h3>Q2. Is Python compiled or interpreted?</h3>
+<p>Both, in a way. Source code is compiled to bytecode (<code>.pyc</code>) and the Python Virtual Machine runs that bytecode. People call it interpreted because there is no separate manual compile step.</p>
+<h3>Q3. What does dynamically typed mean?</h3>
+<p>You do not declare a type. The type belongs to the value, and a name can point to different types over time.</p>
+<pre class="code" data-lang="python"><span class="ln">x = 10</span><span class="ln">x = "ten"</span><span class="ln">print(type(x))</span></pre>
+<h3>Q4. What is the difference between <code>==</code> and <code>is</code>?</h3>
+<p><code>==</code> compares values. <code>is</code> checks whether both names point to the same object in memory.</p>
+<pre class="code" data-lang="python"><span class="ln">a = [1, 2]</span><span class="ln">b = [1, 2]</span><span class="ln">print(a == b, a is b)</span></pre>
+<h3>Q5. What are mutable and immutable types?</h3>
+<p>Mutable objects can change after creation: list, dict, set. Immutable ones cannot: int, float, str, tuple, frozenset, bytes.</p>
+<h3>Q6. What is PEP 8?</h3>
+<p>The official style guide: 4 spaces for indentation, <code>snake_case</code> for functions and variables, <code>CamelCase</code> for classes, lines under about 79 characters.</p>
+<h3>Q7. How does Python handle indentation?</h3>
+<p>Indentation defines blocks. It is part of the syntax, so inconsistent indentation raises <code>IndentationError</code>.</p>
+<h3>Q8. What is the difference between a list and an array?</h3>
+<p>A list holds any mix of types. The <code>array</code> module and NumPy arrays hold one type, which uses less memory and allows fast math.</p>
+<h3>Q9. What are <code>*args</code> and <code>**kwargs</code>?</h3>
+<p><code>*args</code> collects extra positional arguments into a tuple. <code>**kwargs</code> collects extra keyword arguments into a dict.</p>
+<h3>Q10. What is the difference between <code>break</code>, <code>continue</code> and <code>pass</code>?</h3>
+<p><code>break</code> leaves the loop. <code>continue</code> skips to the next iteration. <code>pass</code> does nothing and only fills an empty block.</p>
+<h3>Q11. What are f-strings?</h3>
+<p>Strings prefixed with <code>f</code> that evaluate expressions inside braces: <code>f"{name} is {age + 1} next year"</code>. They are faster and more readable than <code>%</code> or <code>.format()</code>.</p>
+<h3>Q12. What is the walrus operator?</h3>
+<p><code>:=</code> assigns and returns a value in one expression (Python 3.8+).</p>
+<pre class="code" data-lang="python"><span class="ln">if (n := len("python")) &gt; 5:</span><span class="ln">    print(n)</span></pre>
+<h3>Q13. How do you swap two variables?</h3>
+<p><code>a, b = b, a</code></p>
+<h3>Q14. What is <code>__name__ == "__main__"</code> for?</h3>
+<p>It runs code only when the file is executed directly, not when it is imported.</p>
+<p class="actions"><a class="btn" href="../../../#/12-interview-questions/01-python-basics">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/11-practice/010-temperature-converter/"><small>Previous</small><span>Temperature Converter</span></a><a class="next" href="../../../learn/12-interview-questions/02-data-types-and-structures/"><small>Next</small><span>Data Types and Structures Interview Questions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

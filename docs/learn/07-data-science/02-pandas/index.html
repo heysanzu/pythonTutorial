@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pandas - Data Science | Python Tutorial</title>
+<meta name="description" content="Pandas: Tables of data with labeled rows and columns. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/07-data-science/02-pandas/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Pandas - Data Science | Python Tutorial">
+<meta property="og:description" content="Pandas: Tables of data with labeled rows and columns. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/07-data-science/02-pandas/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pandas - Data Science | Python Tutorial">
+<meta name="twitter:description" content="Pandas: Tables of data with labeled rows and columns. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Data Science", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Pandas", "item": "https://heysanzu.github.io/pythonTutorial/learn/07-data-science/02-pandas/"}]}, {"@type": "TechArticle", "headline": "Pandas", "description": "Pandas: Tables of data with labeled rows and columns. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/07-data-science/02-pandas/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Data Science</nav>
+<article class="prose">
+<h1>Pandas</h1>
+<p>Tables of data with labeled rows and columns.</p>
+<pre class="code" data-lang="python"><span class="ln">pip install pandas</span></pre>
+<ul><li><code>Series</code> is one column, <code>DataFrame</code> is a table.</li><li>Read data: <code>pd.read_csv</code>, <code>pd.read_excel</code>, <code>pd.read_json</code>.</li><li>Select: <code>df["col"]</code>, <code>df.loc[...]</code>, <code>df.iloc[...]</code>.</li><li>Clean: <code>dropna</code>, <code>fillna</code>, <code>drop_duplicates</code>, <code>astype</code>.</li><li>Analyse: <code>groupby</code>, <code>merge</code>, <code>pivot_table</code>, <code>describe</code>.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">import pandas as pd</span><span class="ln"></span><span class="ln">df = pd.DataFrame({</span><span class="ln">    "name": ["Ana", "Raj", "Lee", "Mia", "Sam"],</span><span class="ln">    "dept": ["IT", "HR", "IT", "HR", "IT"],</span><span class="ln">    "salary": [50000, 42000, 61000, None, 55000],</span><span class="ln">    "age": [28, 35, 31, 40, 26],</span><span class="ln">})</span><span class="ln"></span><span class="ln">print(df.head())</span><span class="ln">print(df.describe())</span><span class="ln"></span><span class="ln">df["salary"] = df["salary"].fillna(df["salary"].mean())</span><span class="ln">print(df[df["age"] &gt; 30])</span><span class="ln"></span><span class="ln">print(df.groupby("dept")["salary"].agg(["mean", "max"]))</span><span class="ln"></span><span class="ln">df["grade"] = pd.cut(df["salary"], [0, 45000, 55000, 1e9], labels=["low", "mid", "high"])</span><span class="ln">print(df.sort_values("salary", ascending=False))</span></pre>
+<p class="runline"><span>cd 07-data-science/02-pandas &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/07-data-science/02-pandas">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/07-data-science/01-numpy/"><small>Previous</small><span>NumPy</span></a><a class="next" href="../../../learn/07-data-science/03-matplotlib/"><small>Next</small><span>Matplotlib</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

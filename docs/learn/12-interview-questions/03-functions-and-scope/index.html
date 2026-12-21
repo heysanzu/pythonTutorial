@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Functions and Scope Interview Questions | Python Tutorial</title>
+<meta name="description" content="Functions and Scope Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/03-functions-and-scope/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Functions and Scope Interview Questions | Python Tutorial">
+<meta property="og:description" content="Functions and Scope Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/03-functions-and-scope/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Functions and Scope Interview Questions | Python Tutorial">
+<meta name="twitter:description" content="Functions and Scope Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Functions and Scope Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/03-functions-and-scope/"}]}, {"@type": "TechArticle", "headline": "Functions and Scope Interview Questions", "description": "Functions and Scope Interview Questions with clear answers and code examples, to prepare for Python interviews.", "url": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/03-functions-and-scope/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Interview Questions</nav>
+<article class="prose">
+<h1>Functions and Scope Interview Questions</h1>
+<h3>Q1. What is the difference between a function and a method?</h3>
+<p>A method is a function that belongs to a class or object and receives <code>self</code> (or <code>cls</code>) as the first argument.</p>
+<h3>Q2. What is the LEGB rule?</h3>
+<p>Name lookup order: Local, Enclosing, Global, Built-in.</p>
+<h3>Q3. What are default arguments and what is the common trap?</h3>
+<p>Defaults are evaluated once, when the function is defined. A mutable default is shared between calls.</p>
+<pre class="code" data-lang="python"><span class="ln">def add(item, bucket=[]):</span><span class="ln">    bucket.append(item)</span><span class="ln">    return bucket</span><span class="ln"></span><span class="ln">print(add(1), add(2))</span></pre>
+<p>Fix: use <code>None</code> and create the list inside.</p>
+<h3>Q4. What is a lambda?</h3>
+<p>A small anonymous function limited to one expression: <code>lambda x: x * 2</code>.</p>
+<h3>Q5. What is a closure?</h3>
+<p>An inner function that remembers variables from the enclosing function even after that function has finished.</p>
+<pre class="code" data-lang="python"><span class="ln">def multiplier(n):</span><span class="ln">    return lambda x: x * n</span><span class="ln"></span><span class="ln">double = multiplier(2)</span><span class="ln">print(double(8))</span></pre>
+<h3>Q6. <code>global</code> vs <code>nonlocal</code>?</h3>
+<p><code>global</code> rebinds a module level name inside a function. <code>nonlocal</code> rebinds a name in the nearest enclosing function.</p>
+<h3>Q7. Are arguments passed by value or by reference?</h3>
+<p>By object reference ("pass by assignment"). A function receives a reference to the same object, so mutating a list inside is visible outside, but rebinding the name is not.</p>
+<h3>Q8. What are <code>map</code>, <code>filter</code> and <code>reduce</code>?</h3>
+<p><code>map</code> transforms each item, <code>filter</code> keeps items that pass a test, <code>reduce</code> (from <code>functools</code>) folds a sequence into one value.</p>
+<h3>Q9. What is recursion and what is its limit?</h3>
+<p>A function that calls itself. Python limits depth to about 1000 by default (<code>sys.getrecursionlimit()</code>), so deep recursion should be a loop.</p>
+<h3>Q10. What is <code>functools.lru_cache</code>?</h3>
+<p>A decorator that caches results by arguments, turning repeated recursive work like Fibonacci into fast lookups.</p>
+<h3>Q11. What are keyword-only and positional-only parameters?</h3>
+<pre class="code" data-lang="python"><span class="ln">def f(a, /, b, *, c):</span><span class="ln">    return a + b + c</span><span class="ln"></span><span class="ln">print(f(1, 2, c=3))</span></pre>
+<p><code>a</code> must be positional, <code>c</code> must be passed by keyword.</p>
+<p class="actions"><a class="btn" href="../../../#/12-interview-questions/03-functions-and-scope">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/12-interview-questions/02-data-types-and-structures/"><small>Previous</small><span>Data Types and Structures Interview Questions</span></a><a class="next" href="../../../learn/12-interview-questions/04-oop/"><small>Next</small><span>OOP Interview Questions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

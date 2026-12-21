@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type Hints - Advanced | Python Tutorial</title>
+<meta name="description" content="Annotations describe what types a function expects. Python does not enforce them at runtime, but editors and tools like mypy use them to catch bugs.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/06-advanced/02-type-hints/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Type Hints - Advanced | Python Tutorial">
+<meta property="og:description" content="Annotations describe what types a function expects. Python does not enforce them at runtime, but editors and tools like mypy use them to catch bugs.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/06-advanced/02-type-hints/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Type Hints - Advanced | Python Tutorial">
+<meta name="twitter:description" content="Annotations describe what types a function expects. Python does not enforce them at runtime, but editors and tools like mypy use them to catch bugs.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Advanced", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Type Hints", "item": "https://heysanzu.github.io/pythonTutorial/learn/06-advanced/02-type-hints/"}]}, {"@type": "TechArticle", "headline": "Type Hints", "description": "Annotations describe what types a function expects. Python does not enforce them at runtime, but editors and tools like mypy use them to catch bugs.", "url": "https://heysanzu.github.io/pythonTutorial/learn/06-advanced/02-type-hints/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Advanced</nav>
+<article class="prose">
+<h1>Type Hints</h1>
+<p>Annotations describe what types a function expects. Python does not enforce them at runtime, but editors and tools like <code>mypy</code> use them to catch bugs.</p>
+<ul><li><code>def f(x: int) -&gt; str:</code></li><li><code>list[int]</code>, <code>dict[str, float]</code>, <code>tuple[int, ...]</code></li><li><code>int | None</code> for optional values (3.10+)</li><li><code>TypedDict</code>, <code>Protocol</code>, <code>Callable</code> for advanced cases</li></ul>
+<p>Check with: <code>pip install mypy</code> then <code>mypy main.py</code>.</p>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">from typing import Callable, TypedDict</span><span class="ln"></span><span class="ln">class User(TypedDict):</span><span class="ln">    name: str</span><span class="ln">    age: int</span><span class="ln"></span><span class="ln">def average(values: list[float]) -&gt; float:</span><span class="ln">    return sum(values) / len(values)</span><span class="ln"></span><span class="ln">def find_user(users: list[User], name: str) -&gt; User | None:</span><span class="ln">    for user in users:</span><span class="ln">        if user["name"] == name:</span><span class="ln">            return user</span><span class="ln">    return None</span><span class="ln"></span><span class="ln">def apply(func: Callable[[int], int], value: int) -&gt; int:</span><span class="ln">    return func(value)</span><span class="ln"></span><span class="ln">users: list[User] = [{"name": "Sam", "age": 21}]</span><span class="ln">print(average([1.5, 2.5, 3.5]))</span><span class="ln">print(find_user(users, "Sam"))</span><span class="ln">print(apply(lambda n: n * 10, 4))</span></pre>
+<p class="runline"><span>cd 06-advanced/02-type-hints &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/06-advanced/02-type-hints">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/06-advanced/01-context-managers/"><small>Previous</small><span>Context Managers</span></a><a class="next" href="../../../learn/06-advanced/03-threading-asyncio/"><small>Next</small><span>Concurrency: Threads and Asyncio</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

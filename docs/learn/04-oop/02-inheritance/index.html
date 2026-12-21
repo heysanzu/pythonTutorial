@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inheritance and Polymorphism - OOP | Python Tutorial</title>
+<meta name="description" content="Inheritance and Polymorphism: A child class reuses and extends a parent class. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/04-oop/02-inheritance/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Inheritance and Polymorphism - OOP | Python Tutorial">
+<meta property="og:description" content="Inheritance and Polymorphism: A child class reuses and extends a parent class. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/04-oop/02-inheritance/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inheritance and Polymorphism - OOP | Python Tutorial">
+<meta name="twitter:description" content="Inheritance and Polymorphism: A child class reuses and extends a parent class. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "OOP", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Inheritance and Polymorphism", "item": "https://heysanzu.github.io/pythonTutorial/learn/04-oop/02-inheritance/"}]}, {"@type": "TechArticle", "headline": "Inheritance and Polymorphism", "description": "Inheritance and Polymorphism: A child class reuses and extends a parent class. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/04-oop/02-inheritance/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / OOP</nav>
+<article class="prose">
+<h1>Inheritance and Polymorphism</h1>
+<p>A child class reuses and extends a parent class.</p>
+<ul><li><code>super()</code> calls the parent's method.</li><li><strong>Polymorphism</strong>: different classes share the same method name.</li><li><strong>Abstract classes</strong> (<code>abc</code>) force subclasses to implement methods.</li><li>Prefer composition ("has a") when "is a" does not fit.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">from abc import ABC, abstractmethod</span><span class="ln"></span><span class="ln">class Shape(ABC):</span><span class="ln">    @abstractmethod</span><span class="ln">    def area(self):</span><span class="ln">        ...</span><span class="ln"></span><span class="ln">class Rectangle(Shape):</span><span class="ln">    def __init__(self, w, h):</span><span class="ln">        self.w, self.h = w, h</span><span class="ln"></span><span class="ln">    def area(self):</span><span class="ln">        return self.w * self.h</span><span class="ln"></span><span class="ln">class Circle(Shape):</span><span class="ln">    def __init__(self, r):</span><span class="ln">        self.r = r</span><span class="ln"></span><span class="ln">    def area(self):</span><span class="ln">        return 3.14159 * self.r ** 2</span><span class="ln"></span><span class="ln">for shape in (Rectangle(3, 4), Circle(2)):</span><span class="ln">    print(type(shape).__name__, round(shape.area(), 2))</span><span class="ln"></span><span class="ln">class Animal:</span><span class="ln">    def __init__(self, name):</span><span class="ln">        self.name = name</span><span class="ln"></span><span class="ln">class Dog(Animal):</span><span class="ln">    def __init__(self, name, breed):</span><span class="ln">        super().__init__(name)</span><span class="ln">        self.breed = breed</span><span class="ln"></span><span class="ln">d = Dog("Rex", "Labrador")</span><span class="ln">print(d.name, d.breed, isinstance(d, Animal))</span></pre>
+<p class="runline"><span>cd 04-oop/02-inheritance &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/04-oop/02-inheritance">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/04-oop/01-classes-objects/"><small>Previous</small><span>Classes and Objects</span></a><a class="next" href="../../../learn/04-oop/03-dunder-methods/"><small>Next</small><span>Dunder (Magic) Methods</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

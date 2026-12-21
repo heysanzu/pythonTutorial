@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OOP Interview Questions | Python Tutorial</title>
+<meta name="description" content="OOP Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/04-oop/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="OOP Interview Questions | Python Tutorial">
+<meta property="og:description" content="OOP Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/04-oop/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OOP Interview Questions | Python Tutorial">
+<meta name="twitter:description" content="OOP Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "OOP Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/04-oop/"}]}, {"@type": "TechArticle", "headline": "OOP Interview Questions", "description": "OOP Interview Questions with clear answers and code examples, to prepare for Python interviews.", "url": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/04-oop/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Interview Questions</nav>
+<article class="prose">
+<h1>OOP Interview Questions</h1>
+<h3>Q1. What are the four pillars of OOP?</h3>
+<p>Encapsulation, abstraction, inheritance, polymorphism.</p>
+<h3>Q2. What is the difference between a class and an object?</h3>
+<p>A class is the blueprint. An object is one instance built from it.</p>
+<h3>Q3. What is <code>self</code>?</h3>
+<p>The reference to the current instance, passed automatically as the first parameter of instance methods.</p>
+<h3>Q4. <code>__init__</code> vs <code>__new__</code>?</h3>
+<p><code>__new__</code> creates the object, <code>__init__</code> initialises it. You rarely override <code>__new__</code> (singletons and immutable types are the main cases).</p>
+<h3>Q5. Class attribute vs instance attribute?</h3>
+<p>A class attribute is shared by all instances. An instance attribute belongs to one object and is set on <code>self</code>.</p>
+<h3>Q6. Explain <code>@staticmethod</code>, <code>@classmethod</code> and instance methods.</h3>
+<p>Instance methods get <code>self</code>. Class methods get <code>cls</code> and often work as alternative constructors. Static methods get neither and are just functions grouped in the class.</p>
+<h3>Q7. How does Python do encapsulation?</h3>
+<p>By convention: <code>_name</code> means internal, <code>__name</code> triggers name mangling. Nothing is truly private. Use <code>@property</code> for controlled access.</p>
+<h3>Q8. What is method resolution order (MRO)?</h3>
+<p>The order Python searches classes for a method, computed with C3 linearisation. Inspect it with <code>ClassName.__mro__</code>.</p>
+<h3>Q9. What is multiple inheritance and the diamond problem?</h3>
+<p>A class can inherit from several parents. When two parents share a base, MRO decides which method runs, and <code>super()</code> follows it.</p>
+<h3>Q10. What is polymorphism?</h3>
+<p>Different classes respond to the same method name in their own way, so one piece of code works with many types (duck typing).</p>
+<h3>Q11. What is an abstract class?</h3>
+<p>A class using <code>ABC</code> with <code>@abstractmethod</code> that cannot be instantiated until subclasses implement those methods.</p>
+<h3>Q12. What are dunder methods?</h3>
+<p>Special methods like <code>__str__</code>, <code>__len__</code>, <code>__add__</code>, <code>__eq__</code> that let objects work with built-in functions and operators.</p>
+<h3>Q13. What is the difference between <code>__str__</code> and <code>__repr__</code>?</h3>
+<p><code>__str__</code> is readable output for users. <code>__repr__</code> is for developers and ideally shows how to rebuild the object.</p>
+<h3>Q14. Composition vs inheritance?</h3>
+<p>Inheritance models "is a". Composition models "has a" and is more flexible. Prefer composition when the relationship is not truly "is a".</p>
+<p class="actions"><a class="btn" href="../../../#/12-interview-questions/04-oop">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/12-interview-questions/03-functions-and-scope/"><small>Previous</small><span>Functions and Scope Interview Questions</span></a><a class="next" href="../../../learn/12-interview-questions/05-exceptions-and-files/"><small>Next</small><span>Exceptions and File Handling Interview Questions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

@@ -38,6 +38,9 @@ def build():
     out = ROOT / "docs" / "lessons.json"
     out.write_text(json.dumps(sections, indent=2) + "\n", encoding="utf-8")
     write_course_map(sections)
+
+    from build_seo import build as build_pages
+    build_pages()
     return sum(len(s["topics"]) for s in sections)
 
 

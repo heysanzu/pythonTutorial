@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logging - Intermediate | Python Tutorial</title>
+<meta name="description" content="print is for users, logging is for developers. It adds levels, timestamps and can write to files.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/05-intermediate/09-logging/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Logging - Intermediate | Python Tutorial">
+<meta property="og:description" content="print is for users, logging is for developers. It adds levels, timestamps and can write to files.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/05-intermediate/09-logging/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Logging - Intermediate | Python Tutorial">
+<meta name="twitter:description" content="print is for users, logging is for developers. It adds levels, timestamps and can write to files.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Intermediate", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Logging", "item": "https://heysanzu.github.io/pythonTutorial/learn/05-intermediate/09-logging/"}]}, {"@type": "TechArticle", "headline": "Logging", "description": "print is for users, logging is for developers. It adds levels, timestamps and can write to files.", "url": "https://heysanzu.github.io/pythonTutorial/learn/05-intermediate/09-logging/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Intermediate</nav>
+<article class="prose">
+<h1>Logging</h1>
+<p><code>print</code> is for users, <code>logging</code> is for developers. It adds levels, timestamps and can write to files.</p>
+<p>Levels from least to most serious: <code>DEBUG</code>, <code>INFO</code>, <code>WARNING</code>, <code>ERROR</code>, <code>CRITICAL</code>.</p>
+<ul><li><code>basicConfig</code> sets the format and minimum level.</li><li>Use <code>logging.getLogger(__name__)</code> inside modules.</li><li><code>logger.exception()</code> records a full traceback inside an <code>except</code> block.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">import logging</span><span class="ln"></span><span class="ln">logging.basicConfig(</span><span class="ln">    level=logging.DEBUG,</span><span class="ln">    format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",</span><span class="ln">    datefmt="%H:%M:%S",</span><span class="ln">)</span><span class="ln"></span><span class="ln">log = logging.getLogger("shop")</span><span class="ln"></span><span class="ln">def checkout(price, quantity):</span><span class="ln">    log.debug("checkout called with price=%s quantity=%s", price, quantity)</span><span class="ln">    if quantity &lt;= 0:</span><span class="ln">        log.warning("quantity must be positive, got %s", quantity)</span><span class="ln">        return 0</span><span class="ln">    total = price * quantity</span><span class="ln">    log.info("total is %s", total)</span><span class="ln">    return total</span><span class="ln"></span><span class="ln">checkout(250, 3)</span><span class="ln">checkout(250, 0)</span><span class="ln"></span><span class="ln">try:</span><span class="ln">    1 / 0</span><span class="ln">except ZeroDivisionError:</span><span class="ln">    log.exception("something went wrong")</span></pre>
+<p class="runline"><span>cd 05-intermediate/09-logging &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/05-intermediate/09-logging">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/05-intermediate/08-os-sys-argparse/"><small>Previous</small><span>os, sys and argparse</span></a><a class="next" href="../../../learn/05-intermediate/10-csv-files/"><small>Next</small><span>CSV Files</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

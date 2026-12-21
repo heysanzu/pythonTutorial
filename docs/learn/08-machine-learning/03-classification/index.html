@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classification - Machine Learning | Python Tutorial</title>
+<meta name="description" content="Classification: Predicts a category (spam or not, digit 0-9, disease or healthy). Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/03-classification/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Classification - Machine Learning | Python Tutorial">
+<meta property="og:description" content="Classification: Predicts a category (spam or not, digit 0-9, disease or healthy). Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/03-classification/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Classification - Machine Learning | Python Tutorial">
+<meta name="twitter:description" content="Classification: Predicts a category (spam or not, digit 0-9, disease or healthy). Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Machine Learning", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Classification", "item": "https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/03-classification/"}]}, {"@type": "TechArticle", "headline": "Classification", "description": "Classification: Predicts a category (spam or not, digit 0-9, disease or healthy). Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/08-machine-learning/03-classification/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Machine Learning</nav>
+<article class="prose">
+<h1>Classification</h1>
+<p>Predicts a category (spam or not, digit 0-9, disease or healthy).</p>
+<h2>Popular models</h2>
+<ul><li>Logistic Regression: simple and fast baseline</li><li>Decision Tree: easy to read, can overfit</li><li>Random Forest: many trees voting, strong default</li><li>KNN, SVM, Naive Bayes</li></ul>
+<h2>Tips</h2>
+<ul><li>Scale features for KNN, SVM and logistic regression.</li><li>Use a <code>Pipeline</code> so preprocessing is applied the same way to train and test.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">from sklearn.datasets import load_breast_cancer</span><span class="ln">from sklearn.ensemble import RandomForestClassifier</span><span class="ln">from sklearn.linear_model import LogisticRegression</span><span class="ln">from sklearn.model_selection import train_test_split</span><span class="ln">from sklearn.pipeline import make_pipeline</span><span class="ln">from sklearn.preprocessing import StandardScaler</span><span class="ln"></span><span class="ln">X, y = load_breast_cancer(return_X_y=True)</span><span class="ln">X_train, X_test, y_train, y_test = train_test_split(</span><span class="ln">    X, y, test_size=0.25, random_state=42, stratify=y</span><span class="ln">)</span><span class="ln"></span><span class="ln">models = {</span><span class="ln">    "Logistic Regression": make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000)),</span><span class="ln">    "Random Forest": RandomForestClassifier(n_estimators=200, random_state=42),</span><span class="ln">}</span><span class="ln"></span><span class="ln">for name, model in models.items():</span><span class="ln">    model.fit(X_train, y_train)</span><span class="ln">    print(f"{name}: {model.score(X_test, y_test):.3f}")</span></pre>
+<p class="runline"><span>cd 08-machine-learning/03-classification &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/08-machine-learning/03-classification">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/08-machine-learning/02-linear-regression/"><small>Previous</small><span>Linear Regression</span></a><a class="next" href="../../../learn/08-machine-learning/04-clustering/"><small>Next</small><span>Clustering (Unsupervised Learning)</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

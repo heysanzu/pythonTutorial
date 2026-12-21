@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NumPy and Pandas Interview Questions | Python Tutorial</title>
+<meta name="description" content="NumPy and Pandas Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/09-numpy-and-pandas/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="NumPy and Pandas Interview Questions | Python Tutorial">
+<meta property="og:description" content="NumPy and Pandas Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/09-numpy-and-pandas/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NumPy and Pandas Interview Questions | Python Tutorial">
+<meta name="twitter:description" content="NumPy and Pandas Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "NumPy and Pandas Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/09-numpy-and-pandas/"}]}, {"@type": "TechArticle", "headline": "NumPy and Pandas Interview Questions", "description": "NumPy and Pandas Interview Questions with clear answers and code examples, to prepare for Python interviews.", "url": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/09-numpy-and-pandas/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Interview Questions</nav>
+<article class="prose">
+<h1>NumPy and Pandas Interview Questions</h1>
+<h3>Q1. Why is NumPy faster than lists?</h3>
+<p>Arrays store one type in contiguous memory and operations run in compiled C code, so there is no Python loop overhead (vectorisation).</p>
+<h3>Q2. What is broadcasting?</h3>
+<p>The rule that lets arrays of different shapes work together by stretching size 1 dimensions. Example: adding a row <code>(3,)</code> to a matrix <code>(2, 3)</code>.</p>
+<h3>Q3. Difference between <code>reshape</code>, <code>flatten</code> and <code>ravel</code>?</h3>
+<p><code>reshape</code> changes shape. <code>flatten</code> returns a flattened copy. <code>ravel</code> returns a flattened view when possible.</p>
+<h3>Q4. View vs copy in NumPy?</h3>
+<p>Slicing gives a view (shares memory), fancy indexing gives a copy. Use <code>.copy()</code> when you need independence.</p>
+<h3>Q5. What is a pandas Series and DataFrame?</h3>
+<p>A Series is one labelled column. A DataFrame is a table of Series sharing an index.</p>
+<h3>Q6. <code>loc</code> vs <code>iloc</code>?</h3>
+<p><code>loc</code> selects by label, <code>iloc</code> by integer position.</p>
+<h3>Q7. How do you handle missing values?</h3>
+<p><code>isna()</code>, <code>dropna()</code>, <code>fillna(value)</code> or an imputer in scikit-learn. Choose by how much is missing and why.</p>
+<h3>Q8. How do you merge DataFrames?</h3>
+<p><code>pd.merge(a, b, on="id", how="left")</code>. <code>how</code> can be <code>inner</code>, <code>left</code>, <code>right</code> or <code>outer</code>. <code>concat</code> stacks them.</p>
+<h3>Q9. Explain <code>groupby</code>.</h3>
+<p>Split data into groups, apply a function, combine the results: <code>df.groupby("city")["sales"].sum()</code>.</p>
+<h3>Q10. <code>apply</code> vs vectorised operations?</h3>
+<p>Vectorised operations (<code>df["a"] + df["b"]</code>) are much faster. Use <code>apply</code> only when no vectorised form exists.</p>
+<h3>Q11. How do you detect outliers?</h3>
+<p>IQR rule (below Q1 - 1.5 IQR or above Q3 + 1.5 IQR), z-score, or box plots.</p>
+<h3>Q12. What is <code>SettingWithCopyWarning</code>?</h3>
+<p>Pandas warns when you assign to something that may be a copy of a slice. Use <code>.loc[row, col] = value</code> on the original frame.</p>
+<p class="actions"><a class="btn" href="../../../#/12-interview-questions/09-numpy-and-pandas">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/12-interview-questions/08-coding-round-problems/"><small>Previous</small><span>Coding Round Problems with Solutions</span></a><a class="next" href="../../../learn/12-interview-questions/10-machine-learning/"><small>Next</small><span>Machine Learning Interview Questions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

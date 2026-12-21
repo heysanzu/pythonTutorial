@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamic Programming - Algorithms | Python Tutorial</title>
+<meta name="description" content="Solve a big problem by solving smaller overlapping problems once and remembering the answers.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/10-algorithms/05-dynamic-programming/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Dynamic Programming - Algorithms | Python Tutorial">
+<meta property="og:description" content="Solve a big problem by solving smaller overlapping problems once and remembering the answers.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/10-algorithms/05-dynamic-programming/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dynamic Programming - Algorithms | Python Tutorial">
+<meta name="twitter:description" content="Solve a big problem by solving smaller overlapping problems once and remembering the answers.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Algorithms", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Dynamic Programming", "item": "https://heysanzu.github.io/pythonTutorial/learn/10-algorithms/05-dynamic-programming/"}]}, {"@type": "TechArticle", "headline": "Dynamic Programming", "description": "Solve a big problem by solving smaller overlapping problems once and remembering the answers.", "url": "https://heysanzu.github.io/pythonTutorial/learn/10-algorithms/05-dynamic-programming/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Algorithms</nav>
+<article class="prose">
+<h1>Dynamic Programming</h1>
+<p>Solve a big problem by solving smaller overlapping problems once and remembering the answers.</p>
+<ol><li>Write the plain recursive solution.</li><li>Notice the same inputs repeating.</li><li>Cache results (<strong>memoization</strong>) or fill a table bottom up (<strong>tabulation</strong>).</li></ol>
+<p>Classic problems: Fibonacci, coin change, longest common subsequence, knapsack.</p>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">from functools import lru_cache</span><span class="ln"></span><span class="ln">@lru_cache(maxsize=None)</span><span class="ln">def fib(n):</span><span class="ln">    return n if n &lt; 2 else fib(n - 1) + fib(n - 2)</span><span class="ln"></span><span class="ln">def min_coins(coins, amount):</span><span class="ln">    best = [0] + [float("inf")] * amount</span><span class="ln">    for value in range(1, amount + 1):</span><span class="ln">        for coin in coins:</span><span class="ln">            if coin &lt;= value:</span><span class="ln">                best[value] = min(best[value], best[value - coin] + 1)</span><span class="ln">    return best[amount] if best[amount] != float("inf") else -1</span><span class="ln"></span><span class="ln">def lcs(a, b):</span><span class="ln">    table = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]</span><span class="ln">    for i in range(1, len(a) + 1):</span><span class="ln">        for j in range(1, len(b) + 1):</span><span class="ln">            if a[i - 1] == b[j - 1]:</span><span class="ln">                table[i][j] = table[i - 1][j - 1] + 1</span><span class="ln">            else:</span><span class="ln">                table[i][j] = max(table[i - 1][j], table[i][j - 1])</span><span class="ln">    return table[-1][-1]</span><span class="ln"></span><span class="ln">print(fib(90))</span><span class="ln">print(min_coins([1, 5, 10, 25], 63), min_coins([2], 3))</span><span class="ln">print(lcs("AGGTAB", "GXTXAYB"))</span></pre>
+<p class="runline"><span>cd 10-algorithms/05-dynamic-programming &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/10-algorithms/05-dynamic-programming">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/10-algorithms/04-graph-traversal/"><small>Previous</small><span>Graph Traversal: BFS and DFS</span></a><a class="next" href="../../../learn/10-algorithms/06-backtracking/"><small>Next</small><span>Backtracking</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

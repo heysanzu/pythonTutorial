@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Types and Structures Interview Questions | Python Tutorial</title>
+<meta name="description" content="Data Types and Structures Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/02-data-types-and-structures/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Data Types and Structures Interview Questions | Python Tutorial">
+<meta property="og:description" content="Data Types and Structures Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/02-data-types-and-structures/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Data Types and Structures Interview Questions | Python Tutorial">
+<meta name="twitter:description" content="Data Types and Structures Interview Questions with clear answers and code examples, to prepare for Python interviews.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Data Types and Structures Interview Questions", "item": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/02-data-types-and-structures/"}]}, {"@type": "TechArticle", "headline": "Data Types and Structures Interview Questions", "description": "Data Types and Structures Interview Questions with clear answers and code examples, to prepare for Python interviews.", "url": "https://heysanzu.github.io/pythonTutorial/learn/12-interview-questions/02-data-types-and-structures/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Interview Questions</nav>
+<article class="prose">
+<h1>Data Types and Structures Interview Questions</h1>
+<h3>Q1. List the built-in data types.</h3>
+<p>Numbers (<code>int</code>, <code>float</code>, <code>complex</code>), <code>bool</code>, <code>str</code>, <code>list</code>, <code>tuple</code>, <code>set</code>, <code>frozenset</code>, <code>dict</code>, <code>bytes</code>, <code>NoneType</code>.</p>
+<h3>Q2. Difference between list and tuple?</h3>
+<p>Lists are mutable, tuples are immutable. Tuples are slightly faster, can be dictionary keys and signal "this should not change".</p>
+<h3>Q3. When would you use a set?</h3>
+<p>To remove duplicates, test membership in O(1) average time, and do union, intersection and difference.</p>
+<h3>Q4. How does a dictionary work internally?</h3>
+<p>It is a hash table. The key is hashed to find where its value is stored, so lookups, inserts and deletes are O(1) on average. Keys must be hashable.</p>
+<h3>Q5. Are dictionaries ordered?</h3>
+<p>Yes, they keep insertion order since Python 3.7.</p>
+<h3>Q6. Shallow copy vs deep copy?</h3>
+<p>A shallow copy copies the outer container but shares inner objects. A deep copy copies everything recursively.</p>
+<pre class="code" data-lang="python"><span class="ln">import copy</span><span class="ln">a = [[1, 2], [3]]</span><span class="ln">shallow = copy.copy(a)</span><span class="ln">deep = copy.deepcopy(a)</span><span class="ln">a[0].append(99)</span><span class="ln">print(shallow[0], deep[0])</span></pre>
+<h3>Q7. What is a list comprehension and why use it?</h3>
+<p>A compact way to build a list: <code>[n * n for n in range(5) if n % 2 == 0]</code>. It is usually faster and clearer than a manual loop.</p>
+<h3>Q8. How do you remove duplicates but keep order?</h3>
+<pre class="code" data-lang="python"><span class="ln">items = [3, 1, 3, 2, 1]</span><span class="ln">print(list(dict.fromkeys(items)))</span></pre>
+<h3>Q9. How do you sort a list of dictionaries by a key?</h3>
+<pre class="code" data-lang="python"><span class="ln">people = [{"n": "Ana", "age": 30}, {"n": "Raj", "age": 22}]</span><span class="ln">print(sorted(people, key=lambda p: p["age"]))</span></pre>
+<h3>Q10. What is the difference between <code>append</code> and <code>extend</code>?</h3>
+<p><code>append(x)</code> adds <code>x</code> as one element. <code>extend(iterable)</code> adds every element of the iterable.</p>
+<h3>Q11. What does slicing <code>[::-1]</code> do?</h3>
+<p>It reverses a sequence by using a step of -1.</p>
+<h3>Q12. What is the time complexity of common list operations?</h3>
+<p>Index access O(1), append O(1) amortised, insert or delete at the start O(n), <code>in</code> search O(n), sort O(n log n).</p>
+<h3>Q13. What is a <code>defaultdict</code>?</h3>
+<p>A dictionary from <code>collections</code> that creates a default value for a missing key, such as <code>defaultdict(list)</code>.</p>
+<p class="actions"><a class="btn" href="../../../#/12-interview-questions/02-data-types-and-structures">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/12-interview-questions/01-python-basics/"><small>Previous</small><span>Python Basics Interview Questions</span></a><a class="next" href="../../../learn/12-interview-questions/03-functions-and-scope/"><small>Next</small><span>Functions and Scope Interview Questions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>
