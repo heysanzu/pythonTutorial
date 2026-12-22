@@ -144,6 +144,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 18. [Swap Two Numbers](11-practice/018-swap-two-numbers)
 19. [Anagram Check](11-practice/019-anagram-check)
 20. [Remove Duplicates](11-practice/020-remove-duplicates)
+21. [Second Largest Number](11-practice/021-second-largest)
+22. [Merge Two Sorted Lists](11-practice/022-merge-sorted-lists)
+23. [Matrix Addition](11-practice/023-matrix-addition)
+24. [Matrix Transpose](11-practice/024-matrix-transpose)
+25. [Word Frequency](11-practice/025-word-frequency)
+26. [Caesar Cipher](11-practice/026-caesar-cipher)
+27. [Binary to Decimal](11-practice/027-binary-to-decimal)
+28. [Decimal to Binary](11-practice/028-decimal-to-binary)
+29. [Perfect Number](11-practice/029-perfect-number)
+30. [Collatz Sequence](11-practice/030-collatz-sequence)
 
 ### 12 Interview Questions
 

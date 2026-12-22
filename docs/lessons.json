@@ -646,6 +646,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "021-second-largest",
+        "title": "Second Largest Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-merge-sorted-lists",
+        "title": "Merge Two Sorted Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-matrix-addition",
+        "title": "Matrix Addition",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-matrix-transpose",
+        "title": "Matrix Transpose",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-word-frequency",
+        "title": "Word Frequency",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-caesar-cipher",
+        "title": "Caesar Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-binary-to-decimal",
+        "title": "Binary to Decimal",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-decimal-to-binary",
+        "title": "Decimal to Binary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-perfect-number",
+        "title": "Perfect Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-collatz-sequence",
+        "title": "Collatz Sequence",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
