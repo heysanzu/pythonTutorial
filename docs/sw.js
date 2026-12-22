@@ -1,4 +1,4 @@
-const VERSION = "e905816533";
+const VERSION = "bb60e0b2bc";
 const SHELL_CACHE = `shell-${VERSION}`;
 const RUNTIME_CACHE = "runtime-v1";
 const RUNTIME_LIMIT = 500;
@@ -14,7 +14,10 @@ const SHELL = [
   "js/diagrams.js",
   "js/news.js",
   "js/export.js",
+  "js/runtime.js",
   "js/ide.js",
+  "js/visualizer.js",
+  "js/cheats.js",
   "js/app.js",
   "js/static-page.js",
   "js/pwa.js",

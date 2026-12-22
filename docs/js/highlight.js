@@ -65,14 +65,15 @@ function tokensToLines(tokens) {
   return lines;
 }
 
+function highlightLines(code) {
+  return tokensToLines(pythonTokens(code)).map((line) =>
+    line.map((t) => (t.cls ? `<span class="tok-${t.cls}">${escapeHtml(t.text)}</span>` : escapeHtml(t.text))).join("")
+  );
+}
+
 function highlightPython(code) {
-  return tokensToLines(pythonTokens(code))
-    .map((line) => {
-      const inner = line
-        .map((t) => (t.cls ? `<span class="tok-${t.cls}">${escapeHtml(t.text)}</span>` : escapeHtml(t.text)))
-        .join("");
-      return `<span class="ln">${inner}</span>`;
-    })
+  return highlightLines(code)
+    .map((inner) => `<span class="ln">${inner}</span>`)
     .join("");
 }
 

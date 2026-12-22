@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TITLES = {"oop": "OOP", "practice": "Practice Programs", "design": "Software Design"}
+TITLES = {"oop": "OOP", "practice": "Practice Programs", "design": "Software Design", "cheat-sheets": "Cheat Sheets"}
 
 
 def section_title(folder):

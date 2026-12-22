@@ -1129,5 +1129,96 @@
         ]
       }
     ]
+  },
+  {
+    "id": "16-cheat-sheets",
+    "title": "Cheat Sheets",
+    "topics": [
+      {
+        "id": "01-python-syntax",
+        "title": "Python Syntax Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "02-strings",
+        "title": "Python Strings Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "03-lists-and-tuples",
+        "title": "Lists and Tuples Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "04-dictionaries-and-sets",
+        "title": "Dictionaries and Sets Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "05-loops-and-comprehensions",
+        "title": "Loops and Comprehensions Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "06-functions-and-lambda",
+        "title": "Functions and Lambda Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "07-classes-and-oop",
+        "title": "Classes and OOP Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "08-files-and-exceptions",
+        "title": "Files and Exceptions Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "09-standard-library",
+        "title": "Standard Library Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "10-regex",
+        "title": "Regular Expressions Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "11-numpy",
+        "title": "NumPy Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "12-pandas",
+        "title": "Pandas Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "13-matplotlib",
+        "title": "Matplotlib Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "14-scikit-learn",
+        "title": "scikit-learn Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "15-git-and-terminal",
+        "title": "Git and Terminal Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "16-big-o-and-algorithms",
+        "title": "Big O and Algorithms Cheat Sheet",
+        "files": []
+      },
+      {
+        "id": "17-built-in-functions",
+        "title": "Built-in Functions Cheat Sheet",
+        "files": []
+      }
+    ]
   }
 ]

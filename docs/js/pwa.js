@@ -7,8 +7,9 @@
     });
   }
 
-  const button = document.getElementById("installBtn");
-  if (!button) return;
+  const buttons = [...document.querySelectorAll("[data-install]")];
+  if (!buttons.length) return;
+  const setHidden = (hidden) => buttons.forEach((b) => (b.hidden = hidden));
 
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   if (standalone) return;
@@ -39,17 +40,17 @@
   window.addEventListener("beforeinstallprompt", (event) => {
     event.preventDefault();
     promptEvent = event;
-    button.hidden = false;
+    setHidden(false);
   });
 
   window.addEventListener("appinstalled", () => {
     promptEvent = null;
-    button.hidden = true;
+    setHidden(true);
   });
 
-  if (isIos) button.hidden = false;
+  if (isIos) setHidden(false);
 
-  button.addEventListener("click", async () => {
+  const onClick = async () => {
     if (!promptEvent) {
       showIosHelp();
       return;
@@ -57,6 +58,8 @@
     promptEvent.prompt();
     await promptEvent.userChoice;
     promptEvent = null;
-    button.hidden = true;
-  });
+    setHidden(true);
+  };
+
+  buttons.forEach((b) => b.addEventListener("click", onClick));
 })();

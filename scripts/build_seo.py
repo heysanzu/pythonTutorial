@@ -29,6 +29,7 @@ BLURBS = {
     "viva-questions": "{title}: short questions and answers for Python viva voce exams.",
     "flowcharts": "Flowchart, algorithm and Python code for {lower}.",
     "design": "{title} explained with diagrams and Python code examples.",
+    "cheat-sheets": "{title} with examples you can copy.",
 }
 
 
@@ -240,7 +241,7 @@ def header(root):
       <a class="icon-btn" href="{root}learn/" aria-label="All lessons" data-icon="book"></a>
       <a class="icon-btn" href="{root}ide/" aria-label="Python IDE" data-icon="terminal"></a>
       <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
-      <button class="icon-btn" id="installBtn" type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
     </nav>
   </header>"""

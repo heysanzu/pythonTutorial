@@ -230,6 +230,26 @@ This list is generated automatically by `scripts/build_manifest.py`.
 15. [Data Flow Diagrams (DFD)](15-design/15-data-flow-diagrams)
 16. [MVC Architecture](15-design/16-mvc-architecture)
 
+### 16 Cheat Sheets
+
+1. [Python Syntax Cheat Sheet](16-cheat-sheets/01-python-syntax)
+2. [Python Strings Cheat Sheet](16-cheat-sheets/02-strings)
+3. [Lists and Tuples Cheat Sheet](16-cheat-sheets/03-lists-and-tuples)
+4. [Dictionaries and Sets Cheat Sheet](16-cheat-sheets/04-dictionaries-and-sets)
+5. [Loops and Comprehensions Cheat Sheet](16-cheat-sheets/05-loops-and-comprehensions)
+6. [Functions and Lambda Cheat Sheet](16-cheat-sheets/06-functions-and-lambda)
+7. [Classes and OOP Cheat Sheet](16-cheat-sheets/07-classes-and-oop)
+8. [Files and Exceptions Cheat Sheet](16-cheat-sheets/08-files-and-exceptions)
+9. [Standard Library Cheat Sheet](16-cheat-sheets/09-standard-library)
+10. [Regular Expressions Cheat Sheet](16-cheat-sheets/10-regex)
+11. [NumPy Cheat Sheet](16-cheat-sheets/11-numpy)
+12. [Pandas Cheat Sheet](16-cheat-sheets/12-pandas)
+13. [Matplotlib Cheat Sheet](16-cheat-sheets/13-matplotlib)
+14. [scikit-learn Cheat Sheet](16-cheat-sheets/14-scikit-learn)
+15. [Git and Terminal Cheat Sheet](16-cheat-sheets/15-git-and-terminal)
+16. [Big O and Algorithms Cheat Sheet](16-cheat-sheets/16-big-o-and-algorithms)
+17. [Built-in Functions Cheat Sheet](16-cheat-sheets/17-built-in-functions)
+
 ## Requirements
 
 Python 3.10 or newer. Data science and machine learning topics need the libraries in `requirements.txt`.

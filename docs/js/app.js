@@ -18,6 +18,8 @@ function initIcons() {
   document.getElementById("githubLink").innerHTML = ICONS.github;
   document.getElementById("ideNavLink").innerHTML = ICONS.terminal;
   document.getElementById("installBtn").innerHTML = ICONS.download;
+  document.getElementById("cheatSideLink").innerHTML = `${ICONS.cheat}<span>Cheats</span>`;
+  document.querySelectorAll("[data-nav-icon]").forEach((el) => (el.innerHTML = ICONS[el.dataset.navIcon]));
   document.getElementById("ideSideLink").innerHTML = `${ICONS.terminal}<span>IDE</span>`;
   document.getElementById("newsSideLink").innerHTML = `${ICONS.news}<span>News</span>`;
   document.getElementById("searchIcon").innerHTML = ICONS.search;
@@ -39,6 +41,8 @@ function applyTheme(theme) {
 
 function setMenu(open) {
   document.body.classList.toggle("menu-open", open);
+  const library = document.querySelector('[data-nav="library"]');
+  if (library) library.setAttribute("aria-expanded", String(open));
   els.menuBtn.setAttribute("aria-expanded", String(open));
   els.menuBtn.innerHTML = open ? ICONS.close : ICONS.menu;
   els.menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
@@ -118,6 +122,7 @@ function renderHome() {
         <span class="stat">${topicCount} topics</span>
         <span class="stat">${state.sections.length} parts</span>
         <span class="stat">Online Python IDE</span>
+        <span class="stat">Step by step visualizer</span>
         <span class="stat">Free and open source</span>
       </div>
       <a class="btn" href="#/${first.path}">${ICONS.play}<span>Start learning</span></a>
@@ -166,6 +171,7 @@ async function renderTopic(sectionId, topicId, tab) {
     ? `<div class="tabs" role="tablist">
       <button class="tab" role="tab" data-tab="learn" aria-selected="${tab === "learn"}">${ICONS.book}<span>Tutorial</span></button>
       <button class="tab" role="tab" data-tab="code" aria-selected="${tab === "code"}">${ICONS.code}<span>Code</span></button>
+      <button class="tab" role="tab" data-tab="visualize" aria-selected="${tab === "visualize"}">${ICONS.eye}<span>Visualize</span></button>
     </div>`
     : '<div class="tabs-gap"></div>';
 
@@ -188,6 +194,17 @@ async function renderTopic(sectionId, topicId, tab) {
         : "";
       panel.innerHTML = `<article class="prose">${renderMarkdown(md)}${runLine}</article>`;
       renderDiagrams(panel);
+    } else if (tab === "visualize") {
+      const file = topic.activeFile && topic.files.includes(topic.activeFile) ? topic.activeFile : run;
+      const text = await loadText(`${topic.path}/${file}`);
+      mountVisualizer(panel, {
+        code: text,
+        name: file.split("/").pop(),
+        onEdit: (seed) => {
+          state.ideSeed = seed;
+          location.hash = "#/ide";
+        }
+      });
     } else {
       const file = topic.activeFile && topic.files.includes(topic.activeFile) ? topic.activeFile : run;
       const text = await loadText(`${topic.path}/${file}`);
@@ -240,25 +257,71 @@ function renderMissing() {
   els.content.innerHTML = `<div class="notice"><h2>Page not found</h2><p>That topic does not exist. <a href="#/">Go back home</a>.</p></div>`;
 }
 
+const TITLES = {
+  news: "Python and Machine Learning News | Python Tutorial",
+  ide: "Online Python IDE: Run Python in Your Browser | Python Tutorial",
+  visualize: "Visualize Python Code Step by Step | Python Tutorial",
+  cheats: "Python Cheat Sheets | Python Tutorial"
+};
+
+function visualizeSeed() {
+  const seed = window.vizSeed;
+  if (seed) return { ...seed, standalone: true };
+  return { code: storeGet(IDE_STORE) || IDE_DEFAULT, name: "main.py", standalone: true };
+}
+
+function markNavigation(sectionId, topicId) {
+  const key = !sectionId
+    ? "home"
+    : ["ide", "visualize"].includes(sectionId)
+      ? "ide"
+      : ["cheats", "16-cheat-sheets"].includes(sectionId)
+        ? "cheats"
+        : sectionId === "news" || !topicId
+          ? "other"
+          : "library";
+
+  const menuOpen = document.body.classList.contains("menu-open");
+  document.querySelectorAll("[data-nav]").forEach((el) => {
+    const active = menuOpen ? el.dataset.nav === "library" : el.dataset.nav === key;
+    el.classList.toggle("active", active);
+    if (active) el.setAttribute("aria-current", "page");
+    else el.removeAttribute("aria-current");
+  });
+}
+
 function route() {
   const [sectionId, topicId, tab] = location.hash.replace(/^#\/?/, "").split("/");
-  const onIde = sectionId === "ide";
-  const onNews = sectionId === "news";
-  document.getElementById("ideSideLink").classList.toggle("active", onIde);
-  document.getElementById("newsSideLink").classList.toggle("active", onNews);
+  document.getElementById("ideSideLink").classList.toggle("active", sectionId === "ide");
+  document.getElementById("newsSideLink").classList.toggle("active", sectionId === "news");
+  document.getElementById("cheatSideLink").classList.toggle("active", sectionId === "cheats");
 
-  if (onNews) {
+  if (sectionId === "news") {
     mountNews(els.content);
-    document.title = "Python and Machine Learning News | Python Tutorial";
-  } else if (onIde) {
+  } else if (sectionId === "ide") {
     mountIde(els.content, state.ideSeed);
     state.ideSeed = null;
-    document.title = "Online Python IDE: Run Python in Your Browser | Python Tutorial";
-  } else if (sectionId && topicId) renderTopic(sectionId, topicId, tab === "code" ? "code" : "learn");
-  else renderHome();
+  } else if (sectionId === "visualize") {
+    mountVisualizer(els.content, {
+      ...visualizeSeed(),
+      onEdit: (seed) => {
+        state.ideSeed = seed;
+        location.hash = "#/ide";
+      }
+    });
+  } else if (sectionId === "cheats") {
+    mountCheats(els.content, state.sections, loadText);
+  } else if (sectionId && topicId) {
+    renderTopic(sectionId, topicId, ["code", "visualize"].includes(tab) ? tab : "learn");
+  } else {
+    renderHome();
+  }
+
+  if (TITLES[sectionId]) document.title = TITLES[sectionId];
 
   buildNav(els.search.value);
   setMenu(false);
+  markNavigation(sectionId, topicId);
   window.scrollTo(0, 0);
 }
 
@@ -273,6 +336,13 @@ function bindEvents() {
   });
   document.addEventListener("keydown", (e) => e.key === "Escape" && setMenu(false));
 
+  document.querySelector('[data-nav="library"]').addEventListener("click", () => {
+    const open = !document.body.classList.contains("menu-open");
+    setMenu(open);
+    const [sectionId, topicId] = location.hash.replace(/^#\/?/, "").split("/");
+    markNavigation(sectionId, topicId);
+  });
+
   els.nav.addEventListener("click", (e) => {
     const toggle = e.target.closest(".nav-section > button");
     if (!toggle) return;
@@ -285,7 +355,7 @@ function bindEvents() {
     const tab = e.target.closest(".tab");
     if (!tab) return;
     const base = location.hash.replace(/^#\/?/, "").split("/").slice(0, 2).join("/");
-    location.hash = tab.dataset.tab === "code" ? `#/${base}/code` : `#/${base}`;
+    location.hash = tab.dataset.tab === "learn" ? `#/${base}` : `#/${base}/${tab.dataset.tab}`;
   });
 }
 

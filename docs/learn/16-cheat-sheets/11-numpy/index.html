@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NumPy Cheat Sheet - Cheat Sheets | Python Tutorial</title>
+<meta name="description" content="NumPy Cheat Sheet with examples you can copy. Fast arrays and maths. Import it as import numpy as np.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/16-cheat-sheets/11-numpy/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="NumPy Cheat Sheet - Cheat Sheets | Python Tutorial">
+<meta property="og:description" content="NumPy Cheat Sheet with examples you can copy. Fast arrays and maths. Import it as import numpy as np.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/16-cheat-sheets/11-numpy/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NumPy Cheat Sheet - Cheat Sheets | Python Tutorial">
+<meta name="twitter:description" content="NumPy Cheat Sheet with examples you can copy. Fast arrays and maths. Import it as import numpy as np.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Cheat Sheets", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "NumPy Cheat Sheet", "item": "https://heysanzu.github.io/pythonTutorial/learn/16-cheat-sheets/11-numpy/"}]}, {"@type": "TechArticle", "headline": "NumPy Cheat Sheet", "description": "NumPy Cheat Sheet with examples you can copy. Fast arrays and maths. Import it as import numpy as np.", "url": "https://heysanzu.github.io/pythonTutorial/learn/16-cheat-sheets/11-numpy/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Cheat Sheets</nav>
+<article class="prose">
+<h1>NumPy Cheat Sheet</h1>
+<p>Fast arrays and maths. Import it as <code>import numpy as np</code>.</p>
+<h2>Create</h2>
+<div class="table-wrap"><table><thead><tr><th>Code</th><th>Result</th></tr></thead><tbody><tr><td><code>np.array([1, 2, 3])</code></td><td>from a list</td></tr><tr><td><code>np.zeros((2, 3))</code></td><td>2x3 of zeros</td></tr><tr><td><code>np.ones(4)</code></td><td>four ones</td></tr><tr><td><code>np.arange(0, 10, 2)</code></td><td>0, 2, 4, 6, 8</td></tr><tr><td><code>np.linspace(0, 1, 5)</code></td><td>5 evenly spaced numbers</td></tr><tr><td><code>np.eye(3)</code></td><td>identity matrix</td></tr><tr><td><code>np.random.default_rng(1).random(3)</code></td><td>random numbers</td></tr></tbody></table></div>
+<h2>Shape</h2>
+<div class="table-wrap"><table><thead><tr><th>Code</th><th>Meaning</th></tr></thead><tbody><tr><td><code>a.shape</code>, <code>a.ndim</code>, <code>a.size</code></td><td>dimensions</td></tr><tr><td><code>a.dtype</code></td><td>element type</td></tr><tr><td><code>a.reshape(2, 3)</code></td><td>new shape</td></tr><tr><td><code>a.T</code></td><td>transpose</td></tr><tr><td><code>a.flatten()</code></td><td>one dimension</td></tr><tr><td><code>np.concatenate([a, b])</code></td><td>join</td></tr></tbody></table></div>
+<h2>Maths</h2>
+<pre class="code" data-lang="python"><span class="ln">import numpy as np</span><span class="ln"></span><span class="ln">a = np.array([1, 2, 3, 4, 5, 6])</span><span class="ln">print(a * 2, a + 10, a ** 2)         # works on every item</span><span class="ln">print(a.sum(), a.mean(), a.std(), a.max())</span><span class="ln">m = a.reshape(2, 3)</span><span class="ln">print(m.sum(axis=0))                 # down each column</span><span class="ln">print(m.sum(axis=1))                 # across each row</span><span class="ln">print(m @ m.T)                       # matrix product</span></pre>
+<h2>Select</h2>
+<div class="table-wrap"><table><thead><tr><th>Code</th><th>Meaning</th></tr></thead><tbody><tr><td><code>a[2]</code>, <code>a[-1]</code></td><td>one item</td></tr><tr><td><code>a[1:4]</code></td><td>slice</td></tr><tr><td><code>m[1, 2]</code></td><td>row 1, column 2</td></tr><tr><td><code>m[:, 0]</code></td><td>first column</td></tr><tr><td><code>a[a &gt; 3]</code></td><td>items that pass a test</td></tr><tr><td><code>np.where(a &gt; 3, 1, 0)</code></td><td>choose by condition</td></tr></tbody></table></div>
+<h2>Handy functions</h2>
+<p><code>np.sort</code>, <code>np.argsort</code>, <code>np.unique</code>, <code>np.cumsum</code>, <code>np.dot</code>, <code>np.round</code>, <code>np.isnan</code>, <code>np.argmax</code>, <code>np.percentile</code>, <code>np.corrcoef</code>.</p>
+<p>Broadcasting lets a row of shape <code>(3,)</code> be added to a matrix of shape <code>(2, 3)</code> without a loop.</p>
+<p class="actions"><a class="btn" href="../../../#/16-cheat-sheets/11-numpy">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/16-cheat-sheets/10-regex/"><small>Previous</small><span>Regular Expressions Cheat Sheet</span></a><a class="next" href="../../../learn/16-cheat-sheets/12-pandas/"><small>Next</small><span>Pandas Cheat Sheet</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scikit-learn Cheat Sheet - Cheat Sheets | Python Tutorial</title>
+<meta name="description" content="scikit-learn Cheat Sheet with examples you can copy. The standard machine learning workflow.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/16-cheat-sheets/14-scikit-learn/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="scikit-learn Cheat Sheet - Cheat Sheets | Python Tutorial">
+<meta property="og:description" content="scikit-learn Cheat Sheet with examples you can copy. The standard machine learning workflow.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/16-cheat-sheets/14-scikit-learn/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="scikit-learn Cheat Sheet - Cheat Sheets | Python Tutorial">
+<meta name="twitter:description" content="scikit-learn Cheat Sheet with examples you can copy. The standard machine learning workflow.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Cheat Sheets", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "scikit-learn Cheat Sheet", "item": "https://heysanzu.github.io/pythonTutorial/learn/16-cheat-sheets/14-scikit-learn/"}]}, {"@type": "TechArticle", "headline": "scikit-learn Cheat Sheet", "description": "scikit-learn Cheat Sheet with examples you can copy. The standard machine learning workflow.", "url": "https://heysanzu.github.io/pythonTutorial/learn/16-cheat-sheets/14-scikit-learn/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Cheat Sheets</nav>
+<article class="prose">
+<h1>scikit-learn Cheat Sheet</h1>
+<p>The standard machine learning workflow.</p>
+<h2>The workflow</h2>
+<pre class="code" data-lang="python"><span class="ln">from sklearn.datasets import load_iris</span><span class="ln">from sklearn.model_selection import train_test_split</span><span class="ln">from sklearn.ensemble import RandomForestClassifier</span><span class="ln">from sklearn.metrics import accuracy_score</span><span class="ln"></span><span class="ln">X, y = load_iris(return_X_y=True)</span><span class="ln">X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)</span><span class="ln"></span><span class="ln">model = RandomForestClassifier(random_state=42)</span><span class="ln">model.fit(X_train, y_train)</span><span class="ln">predictions = model.predict(X_test)</span><span class="ln">print(accuracy_score(y_test, predictions))</span></pre>
+<p>Every model has <code>fit</code>, <code>predict</code> and <code>score</code>.</p>
+<h2>Models</h2>
+<div class="table-wrap"><table><thead><tr><th>Task</th><th>Models</th></tr></thead><tbody><tr><td>Regression</td><td><code>LinearRegression</code>, <code>Ridge</code>, <code>RandomForestRegressor</code></td></tr><tr><td>Classification</td><td><code>LogisticRegression</code>, <code>DecisionTreeClassifier</code>, <code>RandomForestClassifier</code>, <code>KNeighborsClassifier</code>, <code>SVC</code></td></tr><tr><td>Clustering</td><td><code>KMeans</code>, <code>DBSCAN</code></td></tr><tr><td>Reduce features</td><td><code>PCA</code></td></tr></tbody></table></div>
+<h2>Preprocessing</h2>
+<div class="table-wrap"><table><thead><tr><th>Class</th><th>Use</th></tr></thead><tbody><tr><td><code>StandardScaler</code></td><td>mean 0, spread 1</td></tr><tr><td><code>MinMaxScaler</code></td><td>scale to 0 to 1</td></tr><tr><td><code>OneHotEncoder</code></td><td>categories to columns</td></tr><tr><td><code>SimpleImputer</code></td><td>fill missing values</td></tr><tr><td><code>ColumnTransformer</code></td><td>different steps for different columns</td></tr><tr><td><code>Pipeline</code></td><td>chain steps safely</td></tr></tbody></table></div>
+<h2>Metrics</h2>
+<div class="table-wrap"><table><thead><tr><th>Task</th><th>Metrics</th></tr></thead><tbody><tr><td>Classification</td><td><code>accuracy_score</code>, <code>precision_score</code>, <code>recall_score</code>, <code>f1_score</code>, <code>confusion_matrix</code>, <code>classification_report</code></td></tr><tr><td>Regression</td><td><code>mean_absolute_error</code>, <code>mean_squared_error</code>, <code>r2_score</code></td></tr><tr><td>Clustering</td><td><code>silhouette_score</code></td></tr></tbody></table></div>
+<h2>Tuning and checking</h2>
+<pre class="code" data-lang="python"><span class="ln">from sklearn.model_selection import cross_val_score, GridSearchCV</span><span class="ln"></span><span class="ln">scores = cross_val_score(model, X, y, cv=5)</span><span class="ln">grid = GridSearchCV(model, {"n_estimators": [50, 100], "max_depth": [3, None]}, cv=3)</span><span class="ln">grid.fit(X_train, y_train)</span><span class="ln">print(grid.best_params_)</span></pre>
+<h2>Save a model</h2>
+<p><code>joblib.dump(model, "model.joblib")</code> and <code>joblib.load("model.joblib")</code>.</p>
+<h2>Avoid these mistakes</h2>
+<ul><li>Fit scalers and encoders on the training data only.</li><li>Keep a test set you never tune on.</li><li>Use <code>stratify=y</code> for imbalanced classes.</li></ul>
+<p class="actions"><a class="btn" href="../../../#/16-cheat-sheets/14-scikit-learn">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/16-cheat-sheets/13-matplotlib/"><small>Previous</small><span>Matplotlib Cheat Sheet</span></a><a class="next" href="../../../learn/16-cheat-sheets/15-git-and-terminal/"><small>Next</small><span>Git and Terminal Cheat Sheet</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

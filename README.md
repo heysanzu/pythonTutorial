@@ -29,12 +29,16 @@ Learn Python from your first `print()` to machine learning. Every topic is one f
 | [`13-viva-questions`](13-viva-questions) | short viva questions for each part of the course |
 | [`14-flowcharts`](14-flowcharts) | flowcharts with algorithm steps and code |
 | [`15-design`](15-design) | UML, ER and sequence diagrams, SOLID, design patterns, system design |
+| [`16-cheat-sheets`](16-cheat-sheets) | quick reference sheets: syntax, strings, collections, OOP, NumPy, pandas, scikit-learn, Git, Big O |
 
 The full list of topics is in [`COURSE.md`](COURSE.md), generated automatically.
 
 ## Website features
 
 - **Python IDE** that runs in your browser, with syntax colours, input support and plots
+- **Visualizer** that runs any program step by step: the current line, the call stack, variables, lists, dictionaries and sorting as moving bars
+- **Cheat sheets** with search across all of them
+- **App style navigation** on phones: a bottom bar with Home, Library, IDE and Cheats
 - **Download** any code as a `.py` file or as an image card with the `@heysanzu` watermark
 - **Diagrams** drawn from text, light and dark theme
 - **News** from Python and machine learning sites, refreshed every few hours

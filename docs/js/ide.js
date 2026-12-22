@@ -6,8 +6,6 @@ for i in range(1, 4):
     print(f"Hello, {name} {i}")
 `;
 
-let ideWorker = null;
-
 function storeGet(key) {
   try {
     return localStorage.getItem(key);
@@ -34,6 +32,7 @@ function mountIde(root, seed) {
         <span class="name" id="ideName"></span>
         <button type="button" class="bar-btn primary" id="ideRun">${ICONS.play}<span>Run</span></button>
         <button type="button" class="bar-btn" id="ideStop" disabled>Stop</button>
+        <button type="button" class="bar-btn" id="ideVisualize">${ICONS.eye}<span>Visualize</span></button>
         <button type="button" class="bar-btn" id="ideReset">Reset</button>
         <button type="button" class="bar-btn" id="ideDownload">${ICONS.download}<span>Download</span></button>
         <button type="button" class="bar-btn" id="ideImage">${ICONS.image}<span>Image</span></button>
@@ -99,9 +98,7 @@ function mountIde(root, seed) {
   }
 
   function stop() {
-    if (!ideWorker) return;
-    ideWorker.terminate();
-    ideWorker = null;
+    pythonRuntime.kill();
   }
 
   function run() {
@@ -109,19 +106,21 @@ function mountIde(root, seed) {
     out.textContent = "";
     images.innerHTML = "";
     setBusy(true);
-    status.textContent = ideWorker ? "Running..." : "Loading Python, the first run takes a few seconds...";
+    status.textContent = pythonRuntime.isLoaded() ? "Running..." : "Loading Python, the first run takes a few seconds...";
 
-    if (!ideWorker) ideWorker = new Worker("js/pyodide-worker.js");
+    const worker = pythonRuntime.get();
+    const id = pythonRuntime.nextId();
     const started = performance.now();
 
-    ideWorker.onerror = () => {
+    worker.onerror = () => {
       append("The Python runtime could not be loaded. Check your internet connection.\n", "err");
       status.textContent = "Failed";
       setBusy(false);
       stop();
     };
 
-    ideWorker.onmessage = ({ data }) => {
+    worker.onmessage = ({ data }) => {
+      if (data.id !== id) return;
       if (data.type === "ready") status.textContent = "Running...";
       else if (data.type === "status") status.textContent = data.text;
       else if (data.type === "out") append(data.text);
@@ -137,7 +136,7 @@ function mountIde(root, seed) {
       }
     };
 
-    ideWorker.postMessage({ type: "run", code: code.value, stdin: el("ideStdin").value });
+    worker.postMessage({ type: "run", id, code: code.value, stdin: el("ideStdin").value });
   }
 
   function insert(text) {
@@ -165,6 +164,10 @@ function mountIde(root, seed) {
   });
 
   runBtn.addEventListener("click", run);
+  el("ideVisualize").addEventListener("click", () => {
+    window.vizSeed = { code: code.value, name: exportName(), stdin: el("ideStdin").value };
+    location.hash = "#/visualize";
+  });
   stopBtn.addEventListener("click", () => {
     stop();
     append("\nStopped.\n", "err");
