@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T00:28:49+00:00",
+ "updated": "2026-12-22T13:54:09+00:00",
  "items": [
+  {
+   "title": "Quiz: Creating a Hash Table in Python Using TDD",
+   "link": "https://realpython.com/quizzes/creating-hash-table-python-tdd/",
+   "source": "Real Python",
+   "date": "2026-12-22T12:00:00+00:00",
+   "summary": "Test your understanding of hash tables in Python, from hash functions and test-driven development with pytest to collisions and resizing."
+  },
+  {
+   "title": "Quiz: HTTP Requests With Python's urllib.request",
+   "link": "https://realpython.com/quizzes/python-urllib-request/",
+   "source": "Real Python",
+   "date": "2026-12-22T12:00:00+00:00",
+   "summary": "Check your understanding of HTTP requests with Python's urllib.request, from reading headers to decoding response bytes into text, files, and JSON."
+  },
   {
    "title": "\"Michael Kennedy's Thoughts on Technology\": Programming Language Popularity, Visualized as Gravity",
    "link": "https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/",
@@ -37,18 +51,11 @@
    "summary": "Learn Python linear algebra with scipy.linalg: use determinants and matrix inverses, fit polynomials, and predict car prices with least squares."
   },
   {
-   "title": "Using the \"and\" Boolean Operator in Python",
-   "link": "https://realpython.com/python-and-operator/",
+   "title": "Representing Rational Numbers With Python Fractions",
+   "link": "https://realpython.com/python-fractions/",
    "source": "Real Python",
    "date": "2026-12-21T14:00:00+00:00",
-   "summary": "Learn how the Python \"and\" operator works, how it short-circuits, and how to use it to combine conditions and objects in your own code."
-  },
-  {
-   "title": "Using the \"not\" Boolean Operator in Python",
-   "link": "https://realpython.com/python-not-operator/",
-   "source": "Real Python",
-   "date": "2026-12-21T14:00:00+00:00",
-   "summary": "Learn how Python's not operator works, how to use it in Boolean and non-Boolean contexts, and how to avoid unnecessary negative logic."
+   "summary": "Learn how the Python Fraction data type represents rational numbers precisely, avoiding the rounding errors of binary floating-point arithmetic."
   },
   {
    "title": "Django Templates: Built-in Tags and Filters",
@@ -58,18 +65,25 @@
    "summary": "Learn how Django templates use built-in tags and filters for conditional blocks, loops, inheritance, and string and list formatting in your HTML."
   },
   {
-   "title": "Representing Rational Numbers With Python Fractions",
-   "link": "https://realpython.com/python-fractions/",
+   "title": "Using the len() Function in Python",
+   "link": "https://realpython.com/len-python-function/",
    "source": "Real Python",
    "date": "2026-12-21T14:00:00+00:00",
-   "summary": "Learn how the Python Fraction data type represents rational numbers precisely, avoiding the rounding errors of binary floating-point arithmetic."
+   "summary": "Learn how to use len() in Python with strings, lists, NumPy arrays, and pandas DataFrames, and how to support len() in your own classes."
   },
   {
-   "title": "Python Descriptors: An Introduction",
-   "link": "https://realpython.com/python-descriptors/",
+   "title": "Using the \"not\" Boolean Operator in Python",
+   "link": "https://realpython.com/python-not-operator/",
    "source": "Real Python",
    "date": "2026-12-21T14:00:00+00:00",
-   "summary": "Learn what Python descriptors are, how the descriptor protocol and the attribute lookup chain work, and when descriptors come in handy."
+   "summary": "Learn how Python's not operator works, how to use it in Boolean and non-Boolean contexts, and how to avoid unnecessary negative logic."
+  },
+  {
+   "title": "Claude Opus 5.6 Draws a Python Reading a Book",
+   "link": "https://realpython.com/ai-benchmark-claude-opus-5-6/",
+   "source": "Real Python",
+   "date": "2026-12-21T14:00:00+00:00",
+   "summary": "Explore Claude Opus 5.6's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
   },
   {
    "title": "AI Red Teaming in Python: Attack Your LLM Agent With PyRIT",
@@ -86,32 +100,18 @@
    "summary": "Learn the basics of Python programming as you draw shapes and build a race game with the interactive, beginner-friendly Python turtle library."
   },
   {
-   "title": "Using the len() Function in Python",
-   "link": "https://realpython.com/len-python-function/",
+   "title": "Claude Sonnet 5.6 Draws a Python Reading a Book",
+   "link": "https://realpython.com/ai-benchmark-claude-sonnet-5-6/",
    "source": "Real Python",
    "date": "2026-12-21T14:00:00+00:00",
-   "summary": "Learn how to use len() in Python with strings, lists, NumPy arrays, and pandas DataFrames, and how to support len() in your own classes."
+   "summary": "Explore Claude Sonnet 5.6's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
   },
   {
-   "title": "Reverse Strings in Python: reversed(), Slicing, and More",
-   "link": "https://realpython.com/reverse-string-python/",
+   "title": "Python Descriptors: An Introduction",
+   "link": "https://realpython.com/python-descriptors/",
    "source": "Real Python",
    "date": "2026-12-21T14:00:00+00:00",
-   "summary": "Learn how to reverse strings in Python with slicing, reversed(), and .join(), and how to build reversed strings by hand with loops and recursion."
-  },
-  {
-   "title": "Quiz: Using Python datetime to Work With Dates and Times",
-   "link": "https://realpython.com/quizzes/python-datetime/",
-   "source": "Real Python",
-   "date": "2026-12-21T12:00:00+00:00",
-   "summary": "Practice working with dates and times in Python, from parsing strings and handling time zones to date arithmetic with timedelta and relativedelta."
-  },
-  {
-   "title": "Quiz: AI Red Teaming in Python: Attack Your LLM Agent With PyRIT",
-   "link": "https://realpython.com/quizzes/ai-red-teaming/",
-   "source": "Real Python",
-   "date": "2026-12-21T12:00:00+00:00",
-   "summary": "Test your understanding of AI red teaming in Python with PyRIT, from prompt injection probes to scoring replies and verifying fixes."
+   "summary": "Learn what Python descriptors are, how the descriptor protocol and the attribute lookup chain work, and when descriptors come in handy."
   },
   {
    "title": "Django Weblog: 2026 Code of Conduct Transparency Report",
