@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-21T15:02:10+00:00",
+ "updated": "2026-12-22T00:28:49+00:00",
  "items": [
+  {
+   "title": "\"Michael Kennedy's Thoughts on Technology\": Programming Language Popularity, Visualized as Gravity",
+   "link": "https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/",
+   "source": "Planet Python",
+   "date": "2026-12-21T21:13:03+00:00",
+   "summary": "tl;dr; Programming language popularity works like gravity: the more mass a language has (developers, libraries, code), the harder it pulls in more, and AI coding tools..."
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "date": "2026-12-21T18:12:39+00:00",
+   "summary": ""
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "date": "2026-12-21T17:08:49+00:00",
+   "summary": ""
+  },
+  {
+   "title": "The Python Coding Stack: 6. What Does an Agent Actually Remember?",
+   "link": "https://notes.the-near-future.com/p/6-what-does-an-agent-actually-remember",
+   "source": "Planet Python",
+   "date": "2026-12-21T16:19:24+00:00",
+   "summary": "In Chapter 5 of Agents Unpacked , Monty and I explored how to check what an agent has actually achieved. This time, I want to return to a project without explaining it..."
+  },
   {
    "title": "Linear Algebra in Python: Matrix Inverses and Least Squares",
    "link": "https://realpython.com/python-linear-algebra/",
@@ -135,13 +163,6 @@
    "summary": "This past week, I reviewed how our coding agents were set up in Stark, our operations app. Many of our team rules were not in the repo. They lived in my user-level..."
   },
   {
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "source": "Hugging Face",
-   "date": "2026-12-18T05:00:13+00:00",
-   "summary": ""
-  },
-  {
    "title": "HoloViz: HoloViz Skills: building on what we learned",
    "link": "https://blog.holoviz.org/posts/holoviz_skills_followup/",
    "source": "Planet Python",
@@ -182,20 +203,6 @@
    "source": "Planet Python",
    "date": "2026-12-17T16:35:28+00:00",
    "summary": "Exciting news! The third edition of the Python Automation Cookbook is out, featuring a vibrant new cover and over 100 pages of fresh AI content. Aimed at Python..."
-  },
-  {
-   "title": "Jaime Buelta: Jev webinar video",
-   "link": "https://wrongsideofmemphis.com/2026/10/21/jev-webinar-video/",
-   "source": "Planet Python",
-   "date": "2026-12-17T16:32:18+00:00",
-   "summary": "I hosted a webinar on the 20th talking about the Jev model, which is a new AI decision model that works well in responding quickly to simple questions to a particular..."
-  },
-  {
-   "title": "Hugo van Kemenade: Steering Council results",
-   "link": "https://hugovk.dev/blog/2026/steering-council-results/",
-   "source": "Planet Python",
-   "date": "2026-12-17T15:40:00+00:00",
-   "summary": "The Python Steering Council 2027 election results are in and congratulations to the new Python Steering Council! Dino Viehland Emma Smith Savannah Ostrowski Thomas..."
   },
   {
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -263,13 +270,6 @@
   {
    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
    "link": "https://huggingface.co/blog/diffusersjs",
-   "source": "Hugging Face",
-   "date": "2026-12-15T00:00:00+00:00",
-   "summary": ""
-  },
-  {
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "link": "https://huggingface.co/blog/phonon-small",
    "source": "Hugging Face",
    "date": "2026-12-15T00:00:00+00:00",
    "summary": ""
