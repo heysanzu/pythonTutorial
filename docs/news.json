@@ -1,12 +1,89 @@
 {
- "updated": "2026-12-23T13:39:16+00:00",
+ "updated": "2026-12-23T22:52:12+00:00",
  "items": [
   {
-   "title": "Quiz: AI Agent Memory in Python: A Primer",
-   "link": "https://realpython.com/quizzes/ai-agent-memory/",
+   "title": "The Python Coding Stack: Memory Lane",
+   "link": "https://notes.the-near-future.com/p/memory-lane",
+   "source": "Planet Python",
+   "date": "2026-12-23T16:30:56+00:00",
+   "summary": "Subscribe now stephengruppetta.com"
+  },
+  {
+   "title": "Doug Hellmann: sphinxcontrib-datatemplates 0.12.0",
+   "link": "https://doughellmann.com/releases/sphinxcontrib-datatemplates-0-12-0/",
+   "source": "Planet Python",
+   "date": "2026-12-23T16:17:11+00:00",
+   "summary": "What’s new in 0.12.0? Require package publish check before queueing Prepare 0.12.0 release add a workflow to automatically create a release on a tag Fix Mergify check..."
+  },
+  {
+   "title": "Python's all(): Check Your Iterables for Truthiness",
+   "link": "https://realpython.com/python-all/",
    "source": "Real Python",
-   "date": "2026-12-23T12:00:00+00:00",
-   "summary": "Test your understanding of AI agent memory in Python, from short-term and long-term memory to letting an agent save, update, and forget its own facts."
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Learn how to use Python's all() function to check if all the items in an iterable are truthy, and explore practical examples and common use cases."
+  },
+  {
+   "title": "Prettify Your Data Structures With Pretty Print in Python",
+   "link": "https://realpython.com/python-pretty-print/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Use Python's pprint module to pretty print dictionaries, lists, and JSON data, and tune the output with parameters like depth, indent, and width."
+  },
+  {
+   "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
+   "link": "https://realpython.com/python-zip-import/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Learn how Python Zip imports work, how to bundle modules and packages into importable ZIP files, and how to load that code with zipimport."
+  },
+  {
+   "title": "Modulo String Formatting in Python",
+   "link": "https://realpython.com/python-modulo-string-formatting/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Use the Python modulo operator for string formatting to convert values, align output, and understand the % syntax you'll find in older codebases."
+  },
+  {
+   "title": "Providing Multiple Constructors in Your Python Classes",
+   "link": "https://realpython.com/python-multiple-constructors/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods."
+  },
+  {
+   "title": "Manage Your To-Do Lists Using Python and Django",
+   "link": "https://realpython.com/django-todo-lists/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Build a Django to-do list app step by step. You'll design a data model, use the admin interface, and create, update, and delete items."
+  },
+  {
+   "title": "AI Agent Memory in Python: A Primer",
+   "link": "https://realpython.com/ai-agent-memory/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Learn how AI agent memory works in Python: short-term vs long-term memory, and how an agent can save, search, and forget its own memories."
+  },
+  {
+   "title": "Null in Python: Understanding Python's NoneType Object",
+   "link": "https://realpython.com/null-in-python/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Learn how None acts as the null in Python, how to test for it, when to use it as a default parameter, and what NoneType means in tracebacks."
+  },
+  {
+   "title": "Python's zipapp: Build Executable Zip Applications",
+   "link": "https://realpython.com/python-zipapp/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Learn what Python Zip applications are, build them with zipapp from the standard library, and compare third-party tools such as pex and shiv."
+  },
+  {
+   "title": "Build a Platform Game in Python With Arcade",
+   "link": "https://realpython.com/platformer-python-arcade/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Build a platform game with the Python arcade library. You'll design levels, source game assets, and add advanced features like enemies and joysticks."
   },
   {
    "title": "Quiz: Caching in Python Using the LRU Cache Strategy",
@@ -14,6 +91,13 @@
    "source": "Real Python",
    "date": "2026-12-23T12:00:00+00:00",
    "summary": "Test your understanding of caching in Python with the @lru_cache decorator, LRU eviction, memoization, and cache expiration."
+  },
+  {
+   "title": "Quiz: Null in Python: Understanding Python's NoneType Object",
+   "link": "https://realpython.com/quizzes/null-in-python/",
+   "source": "Real Python",
+   "date": "2026-12-23T12:00:00+00:00",
+   "summary": "Learn how None works as the null in Python, when to use it as a default parameter, how to test for it, and what NoneType means in your traceback."
   },
   {
    "title": "Talk Python to Me: #574: AI Agents + Python vs. Black Hole Jets",
@@ -65,76 +149,6 @@
    "summary": "What’s new in 9.0.0? Prepare 9.0.0 release (contributions by Copilot) build: require Python 3.14 or newer (contributions by Copilot) Allow spaces around commas between..."
   },
   {
-   "title": "Using the Python defaultdict Type for Handling Missing Keys",
-   "link": "https://realpython.com/python-defaultdict/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries."
-  },
-  {
-   "title": "Build a Social Network With Django – Part 1",
-   "link": "https://realpython.com/django-social-network-1/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Build a Django social network for your portfolio. You'll extend the User model with profiles, tailor the admin, and create profiles with signals."
-  },
-  {
-   "title": "Draw the Mandelbrot Set in Python",
-   "link": "https://realpython.com/mandelbrot-set-python/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Visualize the famous Mandelbrot set with Python's Matplotlib and Pillow, and learn to draw the fractal in black and white, grayscale, and color."
-  },
-  {
-   "title": "Build and Handle POST Requests in Django – Part 3",
-   "link": "https://realpython.com/django-social-post-3/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Handle Django POST requests with follow and unfollow buttons, then add a model for short text posts to the social network you're building."
-  },
-  {
-   "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
-   "link": "https://realpython.com/python-zipfile/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Use Python's zipfile module to read, write, compress, and extract ZIP files, with hands-on examples built on the standard library."
-  },
-  {
-   "title": "Build a Command-Line To-Do App With Python and Typer",
-   "link": "https://realpython.com/python-typer-cli/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Create a command-line to-do app with Python and Typer. You'll learn the basics of Typer, a versatile library for building CLI applications."
-  },
-  {
-   "title": "The Python math Module: Everything You Need to Know",
-   "link": "https://realpython.com/python-math-module/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Learn to use the Python math module for constants, factorials, powers, and logarithms, and see how it compares to cmath and NumPy."
-  },
-  {
-   "title": "Build a Django Front End With Bulma – Part 2",
-   "link": "https://realpython.com/django-social-front-end-2/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework."
-  },
-  {
-   "title": "Django Templates: Implementing Custom Tags and Filters",
-   "link": "https://realpython.com/django-template-custom-tags-filters/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Write your own Django template custom tags and filters, including simple tags, inclusion tags, block tags, and autoescape-aware filters."
-  },
-  {
-   "title": "Build and Submit HTML Forms With Django – Part 4",
-   "link": "https://realpython.com/django-social-forms-4/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Finish your social network by building Django forms in this tutorial. You'll submit dweets, display helpful error messages, and set up dynamic URLs."
-  },
-  {
    "title": "\"Michael Kennedy's Thoughts on Technology\": Programming Language Popularity, Visualized as Gravity",
    "link": "https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/",
    "source": "Planet Python",
@@ -168,20 +182,6 @@
    "source": "Planet Python",
    "date": "2026-12-21T08:05:30+00:00",
    "summary": "The Code of Conduct Working Group received 4 reports and met 11 times in 2026. This transparency report is a brief account of how those reports were handled, along with..."
-  },
-  {
-   "title": "scikit-learn: scikit-learn release 1.10: categorical trees, sparse GLMs, faster fits",
-   "link": "https://blog.scikit-learn.org/updates/release-1-10/",
-   "source": "Planet Python",
-   "date": "2026-12-21T00:00:00+00:00",
-   "summary": "Author: Dea María Léon Decision trees and random forests now speak categories Tabular data is full of categories: countries, product types, payment methods, colors..."
-  },
-  {
-   "title": "HoloViz: Panel 1.12.0 Release",
-   "link": "https://blog.holoviz.org/posts/panel_release_1.12/",
-   "source": "Planet Python",
-   "date": "2026-12-21T00:00:00+00:00",
-   "summary": ""
   },
   {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
