@@ -1,4 +1,4 @@
-const VERSION = "bb60e0b2bc";
+const VERSION = "be0c932ad2";
 const SHELL_CACHE = `shell-${VERSION}`;
 const RUNTIME_CACHE = "runtime-v1";
 const RUNTIME_LIMIT = 500;

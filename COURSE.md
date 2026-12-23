@@ -154,6 +154,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 28. [Decimal to Binary](11-practice/028-decimal-to-binary)
 29. [Perfect Number](11-practice/029-perfect-number)
 30. [Collatz Sequence](11-practice/030-collatz-sequence)
+31. [FizzBuzz](11-practice/031-fizzbuzz)
+32. [Rock Paper Scissors](11-practice/032-rock-paper-scissors)
+33. [Roman Numerals](11-practice/033-roman-numerals)
+34. [Bank Account Simulation](11-practice/034-bank-account-simulation)
+35. [Student Grade Calculator](11-practice/035-grade-calculator)
+36. [Pascal's Triangle](11-practice/036-pascals-triangle)
+37. [Sieve of Eratosthenes](11-practice/037-sieve-of-eratosthenes)
+38. [Tower of Hanoi](11-practice/038-tower-of-hanoi)
+39. [Number to Words](11-practice/039-number-to-words)
+40. [BMI Calculator](11-practice/040-bmi-calculator)
 
 ### 12 Interview Questions
 

@@ -716,6 +716,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "031-fizzbuzz",
+        "title": "FizzBuzz",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-rock-paper-scissors",
+        "title": "Rock Paper Scissors",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-roman-numerals",
+        "title": "Roman Numerals",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-bank-account-simulation",
+        "title": "Bank Account Simulation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-grade-calculator",
+        "title": "Student Grade Calculator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-pascals-triangle",
+        "title": "Pascal's Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-sieve-of-eratosthenes",
+        "title": "Sieve of Eratosthenes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-tower-of-hanoi",
+        "title": "Tower of Hanoi",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-number-to-words",
+        "title": "Number to Words",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-bmi-calculator",
+        "title": "BMI Calculator",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
