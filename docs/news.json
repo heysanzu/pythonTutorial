@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T05:54:05+00:00",
+ "updated": "2026-12-23T13:39:16+00:00",
  "items": [
+  {
+   "title": "Quiz: AI Agent Memory in Python: A Primer",
+   "link": "https://realpython.com/quizzes/ai-agent-memory/",
+   "source": "Real Python",
+   "date": "2026-12-23T12:00:00+00:00",
+   "summary": "Test your understanding of AI agent memory in Python, from short-term and long-term memory to letting an agent save, update, and forget its own facts."
+  },
+  {
+   "title": "Quiz: Caching in Python Using the LRU Cache Strategy",
+   "link": "https://realpython.com/quizzes/lru-cache-python/",
+   "source": "Real Python",
+   "date": "2026-12-23T12:00:00+00:00",
+   "summary": "Test your understanding of caching in Python with the @lru_cache decorator, LRU eviction, memoization, and cache expiration."
+  },
   {
    "title": "Talk Python to Me: #574: AI Agents + Python vs. Black Hole Jets",
    "link": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets",
@@ -51,11 +65,11 @@
    "summary": "What’s new in 9.0.0? Prepare 9.0.0 release (contributions by Copilot) build: require Python 3.14 or newer (contributions by Copilot) Allow spaces around commas between..."
   },
   {
-   "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
-   "link": "https://realpython.com/python-zipfile/",
+   "title": "Using the Python defaultdict Type for Handling Missing Keys",
+   "link": "https://realpython.com/python-defaultdict/",
    "source": "Real Python",
    "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Use Python's zipfile module to read, write, compress, and extract ZIP files, with hands-on examples built on the standard library."
+   "summary": "Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries."
   },
   {
    "title": "Build a Social Network With Django – Part 1",
@@ -65,25 +79,25 @@
    "summary": "Build a Django social network for your portfolio. You'll extend the User model with profiles, tailor the admin, and create profiles with signals."
   },
   {
-   "title": "Build a Django Front End With Bulma – Part 2",
-   "link": "https://realpython.com/django-social-front-end-2/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework."
-  },
-  {
-   "title": "Using the Python defaultdict Type for Handling Missing Keys",
-   "link": "https://realpython.com/python-defaultdict/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries."
-  },
-  {
    "title": "Draw the Mandelbrot Set in Python",
    "link": "https://realpython.com/mandelbrot-set-python/",
    "source": "Real Python",
    "date": "2026-12-22T14:00:00+00:00",
    "summary": "Visualize the famous Mandelbrot set with Python's Matplotlib and Pillow, and learn to draw the fractal in black and white, grayscale, and color."
+  },
+  {
+   "title": "Build and Handle POST Requests in Django – Part 3",
+   "link": "https://realpython.com/django-social-post-3/",
+   "source": "Real Python",
+   "date": "2026-12-22T14:00:00+00:00",
+   "summary": "Handle Django POST requests with follow and unfollow buttons, then add a model for short text posts to the social network you're building."
+  },
+  {
+   "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
+   "link": "https://realpython.com/python-zipfile/",
+   "source": "Real Python",
+   "date": "2026-12-22T14:00:00+00:00",
+   "summary": "Use Python's zipfile module to read, write, compress, and extract ZIP files, with hands-on examples built on the standard library."
   },
   {
    "title": "Build a Command-Line To-Do App With Python and Typer",
@@ -100,6 +114,13 @@
    "summary": "Learn to use the Python math module for constants, factorials, powers, and logarithms, and see how it compares to cmath and NumPy."
   },
   {
+   "title": "Build a Django Front End With Bulma – Part 2",
+   "link": "https://realpython.com/django-social-front-end-2/",
+   "source": "Real Python",
+   "date": "2026-12-22T14:00:00+00:00",
+   "summary": "Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework."
+  },
+  {
    "title": "Django Templates: Implementing Custom Tags and Filters",
    "link": "https://realpython.com/django-template-custom-tags-filters/",
    "source": "Real Python",
@@ -107,32 +128,11 @@
    "summary": "Write your own Django template custom tags and filters, including simple tags, inclusion tags, block tags, and autoescape-aware filters."
   },
   {
-   "title": "Build and Handle POST Requests in Django – Part 3",
-   "link": "https://realpython.com/django-social-post-3/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Handle Django POST requests with follow and unfollow buttons, then add a model for short text posts to the social network you're building."
-  },
-  {
    "title": "Build and Submit HTML Forms With Django – Part 4",
    "link": "https://realpython.com/django-social-forms-4/",
    "source": "Real Python",
    "date": "2026-12-22T14:00:00+00:00",
    "summary": "Finish your social network by building Django forms in this tutorial. You'll submit dweets, display helpful error messages, and set up dynamic URLs."
-  },
-  {
-   "title": "Creating a Hash Table in Python Using TDD",
-   "link": "https://realpython.com/courses/creating-hash-table-python-tdd/",
-   "source": "Real Python",
-   "date": "2026-12-22T14:00:00+00:00",
-   "summary": "Build a hash table in Python from scratch with test-driven development, from hash functions to collisions and resizing by the load factor."
-  },
-  {
-   "title": "Quiz: Creating a Hash Table in Python Using TDD",
-   "link": "https://realpython.com/quizzes/creating-hash-table-python-tdd/",
-   "source": "Real Python",
-   "date": "2026-12-22T12:00:00+00:00",
-   "summary": "Test your understanding of hash tables in Python, from hash functions and test-driven development with pytest to collisions and resizing."
   },
   {
    "title": "\"Michael Kennedy's Thoughts on Technology\": Programming Language Popularity, Visualized as Gravity",
