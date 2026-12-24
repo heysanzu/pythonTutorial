@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-24T05:57:44+00:00",
+ "updated": "2026-12-24T13:44:56+00:00",
  "items": [
+  {
+   "title": "Quiz: 11 Beginner Tips for Learning Python",
+   "link": "https://realpython.com/quizzes/python-beginner-tips-video/",
+   "source": "Real Python",
+   "date": "2026-12-24T12:00:00+00:00",
+   "summary": "Test your understanding of proven learning strategies for Python beginners, from coding every day and debugging to asking good questions."
+  },
   {
    "title": "The Python Coding Stack: Memory Lane",
    "link": "https://notes.the-near-future.com/p/memory-lane",
@@ -16,11 +23,11 @@
    "summary": "What’s new in 0.12.0? Require package publish check before queueing Prepare 0.12.0 release add a workflow to automatically create a release on a tag Fix Mergify check..."
   },
   {
-   "title": "Python's all(): Check Your Iterables for Truthiness",
-   "link": "https://realpython.com/python-all/",
+   "title": "Modulo String Formatting in Python",
+   "link": "https://realpython.com/python-modulo-string-formatting/",
    "source": "Real Python",
    "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn how to use Python's all() function to check if all the items in an iterable are truthy, and explore practical examples and common use cases."
+   "summary": "Use the Python modulo operator for string formatting to convert values, align output, and understand the % syntax you'll find in older codebases."
   },
   {
    "title": "Prettify Your Data Structures With Pretty Print in Python",
@@ -30,25 +37,18 @@
    "summary": "Use Python's pprint module to pretty print dictionaries, lists, and JSON data, and tune the output with parameters like depth, indent, and width."
   },
   {
-   "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
-   "link": "https://realpython.com/python-zip-import/",
+   "title": "Python's all(): Check Your Iterables for Truthiness",
+   "link": "https://realpython.com/python-all/",
    "source": "Real Python",
    "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn how Python Zip imports work, how to bundle modules and packages into importable ZIP files, and how to load that code with zipimport."
+   "summary": "Learn how to use Python's all() function to check if all the items in an iterable are truthy, and explore practical examples and common use cases."
   },
   {
-   "title": "Modulo String Formatting in Python",
-   "link": "https://realpython.com/python-modulo-string-formatting/",
+   "title": "Python's zipapp: Build Executable Zip Applications",
+   "link": "https://realpython.com/python-zipapp/",
    "source": "Real Python",
    "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Use the Python modulo operator for string formatting to convert values, align output, and understand the % syntax you'll find in older codebases."
-  },
-  {
-   "title": "Providing Multiple Constructors in Your Python Classes",
-   "link": "https://realpython.com/python-multiple-constructors/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods."
+   "summary": "Learn what Python Zip applications are, build them with zipapp from the standard library, and compare third-party tools such as pex and shiv."
   },
   {
    "title": "Manage Your To-Do Lists Using Python and Django",
@@ -72,11 +72,18 @@
    "summary": "Learn how None acts as the null in Python, how to test for it, when to use it as a default parameter, and what NoneType means in tracebacks."
   },
   {
-   "title": "Python's zipapp: Build Executable Zip Applications",
-   "link": "https://realpython.com/python-zipapp/",
+   "title": "Providing Multiple Constructors in Your Python Classes",
+   "link": "https://realpython.com/python-multiple-constructors/",
    "source": "Real Python",
    "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn what Python Zip applications are, build them with zipapp from the standard library, and compare third-party tools such as pex and shiv."
+   "summary": "Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods."
+  },
+  {
+   "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
+   "link": "https://realpython.com/python-zip-import/",
+   "source": "Real Python",
+   "date": "2026-12-23T14:00:00+00:00",
+   "summary": "Learn how Python Zip imports work, how to bundle modules and packages into importable ZIP files, and how to load that code with zipimport."
   },
   {
    "title": "Build a Platform Game in Python With Arcade",
@@ -91,13 +98,6 @@
    "source": "Real Python",
    "date": "2026-12-23T12:00:00+00:00",
    "summary": "Test your understanding of caching in Python with the @lru_cache decorator, LRU eviction, memoization, and cache expiration."
-  },
-  {
-   "title": "Quiz: Null in Python: Understanding Python's NoneType Object",
-   "link": "https://realpython.com/quizzes/null-in-python/",
-   "source": "Real Python",
-   "date": "2026-12-23T12:00:00+00:00",
-   "summary": "Learn how None works as the null in Python, when to use it as a default parameter, how to test for it, and what NoneType means in your traceback."
   },
   {
    "title": "Paolo Melchiorre: Standing on the shoulders of giants",
