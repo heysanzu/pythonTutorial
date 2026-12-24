@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopping Cart Totals | Python Tutorial</title>
+<meta name="description" content="Shopping Cart Totals: Compute the total of a cart stored as a dictionary of items. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/27-practice-dictionaries-sets/027-shopping-cart-totals/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Shopping Cart Totals | Python Tutorial">
+<meta property="og:description" content="Shopping Cart Totals: Compute the total of a cart stored as a dictionary of items. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/27-practice-dictionaries-sets/027-shopping-cart-totals/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shopping Cart Totals | Python Tutorial">
+<meta name="twitter:description" content="Shopping Cart Totals: Compute the total of a cart stored as a dictionary of items. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Dictionaries Sets", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Shopping Cart Totals", "item": "https://heysanzu.github.io/pythonTutorial/learn/27-practice-dictionaries-sets/027-shopping-cart-totals/"}]}, {"@type": "TechArticle", "headline": "Shopping Cart Totals", "description": "Shopping Cart Totals: Compute the total of a cart stored as a dictionary of items. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/27-practice-dictionaries-sets/027-shopping-cart-totals/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Practice Dictionaries Sets</nav>
+<article class="prose">
+<h1>Shopping Cart Totals</h1>
+<p><strong>Problem:</strong> Compute the total of a cart stored as a dictionary of items.</p>
+<p><strong>Idea:</strong> Multiply price by quantity for each entry.</p>
+<h2>Example output</h2>
+<pre class="code" data-lang="text"><span class="ln">pen       3 x   10 =    30</span><span class="ln">notebook  2 x   45 =    90</span><span class="ln">bag       1 x  650 =   650</span><span class="ln">total: 770</span></pre>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">prices = {"pen": 10, "notebook": 45, "bag": 650}</span><span class="ln">cart = {"pen": 3, "notebook": 2, "bag": 1}</span><span class="ln">total = 0</span><span class="ln">for item, qty in cart.items():</span><span class="ln">    line = prices[item] * qty</span><span class="ln">    total += line</span><span class="ln">    print(f"{item:&lt;10}{qty} x {prices[item]:&gt;4} = {line:&gt;5}")</span><span class="ln">print("total:", total)</span></pre>
+<p class="runline"><span>cd 27-practice-dictionaries-sets/027-shopping-cart-totals &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/27-practice-dictionaries-sets/027-shopping-cart-totals">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/27-practice-dictionaries-sets/026-simple-cache-with-a-dictionary/"><small>Previous</small><span>Simple Cache with a Dictionary</span></a><a class="next" href="../../../learn/27-practice-dictionaries-sets/028-group-people-by-age/"><small>Next</small><span>Group People by Age</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

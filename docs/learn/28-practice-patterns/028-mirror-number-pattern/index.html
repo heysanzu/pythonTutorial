@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirror Number Pattern - Practice Patterns | Python Tutorial</title>
+<meta name="description" content="Mirror Number Pattern: Print numbers that mirror around a centre. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/28-practice-patterns/028-mirror-number-pattern/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Mirror Number Pattern - Practice Patterns | Python Tutorial">
+<meta property="og:description" content="Mirror Number Pattern: Print numbers that mirror around a centre. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/28-practice-patterns/028-mirror-number-pattern/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mirror Number Pattern - Practice Patterns | Python Tutorial">
+<meta name="twitter:description" content="Mirror Number Pattern: Print numbers that mirror around a centre. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Patterns", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Mirror Number Pattern", "item": "https://heysanzu.github.io/pythonTutorial/learn/28-practice-patterns/028-mirror-number-pattern/"}]}, {"@type": "TechArticle", "headline": "Mirror Number Pattern", "description": "Mirror Number Pattern: Print numbers that mirror around a centre. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/28-practice-patterns/028-mirror-number-pattern/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Practice Patterns</nav>
+<article class="prose">
+<h1>Mirror Number Pattern</h1>
+<p><strong>Problem:</strong> Print numbers that mirror around a centre.</p>
+<p><strong>Idea:</strong> Left half counts up, right half counts down.</p>
+<h2>Example output</h2>
+<pre class="code" data-lang="text"><span class="ln">1</span><span class="ln">121</span><span class="ln">12321</span><span class="ln">1234321</span><span class="ln">123454321</span><span class="ln">12345654321</span></pre>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">n = 6</span><span class="ln">for i in range(1, n + 1):</span><span class="ln">    left = "".join(str(k) for k in range(1, i + 1))</span><span class="ln">    print(left + left[-2::-1] if i &gt; 1 else left)</span></pre>
+<p class="runline"><span>cd 28-practice-patterns/028-mirror-number-pattern &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/28-practice-patterns/028-mirror-number-pattern">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/28-practice-patterns/027-christmas-tree-pattern/"><small>Previous</small><span>Christmas Tree Pattern</span></a><a class="next" href="../../../learn/28-practice-patterns/029-sine-wave-pattern/"><small>Next</small><span>Sine Wave Pattern</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

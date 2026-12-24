@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check if Keys Exist in a Dictionary | Python Tutorial</title>
+<meta name="description" content="Check if Keys Exist in a Dictionary: Test one key, several keys and any key. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/27-practice-dictionaries-sets/013-check-if-keys-exist-in-a-dictionary/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Check if Keys Exist in a Dictionary | Python Tutorial">
+<meta property="og:description" content="Check if Keys Exist in a Dictionary: Test one key, several keys and any key. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/27-practice-dictionaries-sets/013-check-if-keys-exist-in-a-dictionary/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Check if Keys Exist in a Dictionary | Python Tutorial">
+<meta name="twitter:description" content="Check if Keys Exist in a Dictionary: Test one key, several keys and any key. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Dictionaries Sets", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Check if Keys Exist in a Dictionary", "item": "https://heysanzu.github.io/pythonTutorial/learn/27-practice-dictionaries-sets/013-check-if-keys-exist-in-a-dictionary/"}]}, {"@type": "TechArticle", "headline": "Check if Keys Exist in a Dictionary", "description": "Check if Keys Exist in a Dictionary: Test one key, several keys and any key. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/27-practice-dictionaries-sets/013-check-if-keys-exist-in-a-dictionary/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Practice Dictionaries Sets</nav>
+<article class="prose">
+<h1>Check if Keys Exist in a Dictionary</h1>
+<p><strong>Problem:</strong> Test one key, several keys and any key.</p>
+<p><strong>Idea:</strong> Use in, issubset and any.</p>
+<h2>Example output</h2>
+<pre class="code" data-lang="text"><span class="ln">True</span><span class="ln">True</span><span class="ln">False</span></pre>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">data = {"name": "Sam", "age": 21, "city": "Patna"}</span><span class="ln">print("name" in data)</span><span class="ln">print({"name", "age"} &lt;= data.keys())</span><span class="ln">print(any(k in data for k in ("phone", "email")))</span></pre>
+<p class="runline"><span>cd 27-practice-dictionaries-sets/013-check-if-keys-exist-in-a-dictionary &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/27-practice-dictionaries-sets/013-check-if-keys-exist-in-a-dictionary">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/27-practice-dictionaries-sets/012-dictionary-from-two-lists-with-duplicates/"><small>Previous</small><span>Dictionary from Two Lists with Duplicates</span></a><a class="next" href="../../../learn/27-practice-dictionaries-sets/014-swap-dictionary-keys-and-values-with-duplicates/"><small>Next</small><span>Swap Dictionary Keys and Values with Duplicates</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

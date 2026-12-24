@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geometric Progression Sum and Nth Term | Python Tutorial</title>
+<meta name="description" content="Geometric Progression Sum and Nth Term: Find the nth term and the sum of a geometric progression. Learn it step by step with explanations and runnable...">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/24-practice-numbers/055-geometric-progression-sum-and-nth-term/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Geometric Progression Sum and Nth Term | Python Tutorial">
+<meta property="og:description" content="Geometric Progression Sum and Nth Term: Find the nth term and the sum of a geometric progression. Learn it step by step with explanations and runnable...">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/24-practice-numbers/055-geometric-progression-sum-and-nth-term/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Geometric Progression Sum and Nth Term | Python Tutorial">
+<meta name="twitter:description" content="Geometric Progression Sum and Nth Term: Find the nth term and the sum of a geometric progression. Learn it step by step with explanations and runnable...">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Numbers", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Geometric Progression Sum and Nth Term", "item": "https://heysanzu.github.io/pythonTutorial/learn/24-practice-numbers/055-geometric-progression-sum-and-nth-term/"}]}, {"@type": "TechArticle", "headline": "Geometric Progression Sum and Nth Term", "description": "Geometric Progression Sum and Nth Term: Find the nth term and the sum of a geometric progression. Learn it step by step with explanations and runnable...", "url": "https://heysanzu.github.io/pythonTutorial/learn/24-practice-numbers/055-geometric-progression-sum-and-nth-term/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Practice Numbers</nav>
+<article class="prose">
+<h1>Geometric Progression Sum and Nth Term</h1>
+<p><strong>Problem:</strong> Find the nth term and the sum of a geometric progression.</p>
+<p><strong>Idea:</strong> a_n = a x r^(n-1) and S_n = a(r^n - 1)/(r - 1).</p>
+<h2>Example output</h2>
+<pre class="code" data-lang="text"><span class="ln">a=1, r=2, n=10 -&gt; nth=512, sum=1023.0</span><span class="ln">a=3, r=3, n=5 -&gt; nth=243, sum=363.0</span><span class="ln">a=100, r=0.5, n=6 -&gt; nth=3.125, sum=196.875</span></pre>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">def gp(a, r, n):</span><span class="ln">    nth = a * r ** (n - 1)</span><span class="ln">    total = n * a if r == 1 else a * (r ** n - 1) / (r - 1)</span><span class="ln">    return nth, total</span><span class="ln"></span><span class="ln">for a, r, n in ((1, 2, 10), (3, 3, 5), (100, 0.5, 6)):</span><span class="ln">    print(f"a={a}, r={r}, n={n} -&gt; nth={gp(a, r, n)[0]}, sum={gp(a, r, n)[1]}")</span></pre>
+<p class="runline"><span>cd 24-practice-numbers/055-geometric-progression-sum-and-nth-term &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/24-practice-numbers/055-geometric-progression-sum-and-nth-term">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/24-practice-numbers/054-arithmetic-progression-sum-and-nth-term/"><small>Previous</small><span>Arithmetic Progression Sum and Nth Term</span></a><a class="next" href="../../../learn/24-practice-numbers/056-harmonic-mean-and-geometric-mean/"><small>Next</small><span>Harmonic Mean and Geometric Mean</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

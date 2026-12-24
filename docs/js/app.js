@@ -97,19 +97,25 @@ function renderHome() {
   const first = state.flat[0];
 
   const cards = state.sections
-    .map((s, i) => {
-      const files = s.topics
+    .map((section, i) => {
+      const files = section.topics
         .slice(0, 3)
         .map((t) => `<li>${ICONS.file}<span>${t.title}</span></li>`)
         .join("");
-      const more = s.topics.length > 3 ? `<li><span>and ${s.topics.length - 3} more</span></li>` : "";
+      const more = section.topics.length > 3 ? `<li><span>and ${section.topics.length - 3} more</span></li>` : "";
 
       return `
-      <a class="card" href="#/${s.id}/${s.topics[0].id}">
-        <span class="card-tab">${ICONS.folder}Part ${String(i + 1).padStart(2, "0")}</span>
-        <h3>${s.title}</h3>
-        <ul class="card-files">${files}${more}</ul>
-        <div class="card-foot"><span>${s.topics.length} topics</span>${ICONS.right}</div>
+      <a class="card" href="#/${section.id}/${section.topics[0].id}">
+        <span class="f-back" aria-hidden="true"></span>
+        <span class="f-paper one" aria-hidden="true"></span>
+        <span class="f-paper two" aria-hidden="true"></span>
+        <span class="f-paper three" aria-hidden="true"></span>
+        <div class="f-front">
+          <span class="card-tab">Part ${String(i + 1).padStart(2, "0")}</span>
+          <h3>${section.title}</h3>
+          <ul class="card-files">${files}${more}</ul>
+          <div class="card-foot"><span>${section.topics.length} topics</span>${ICONS.right}</div>
+        </div>
       </a>`;
     })
     .join("");

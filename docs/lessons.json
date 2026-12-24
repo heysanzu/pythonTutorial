@@ -1290,5 +1290,3684 @@
         "files": []
       }
     ]
+  },
+  {
+    "id": "20-practice-geometry",
+    "title": "Practice Geometry",
+    "topics": [
+      {
+        "id": "001-area-of-a-square",
+        "title": "Area of a Square",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-perimeter-of-a-square",
+        "title": "Perimeter of a Square",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-area-of-a-rectangle",
+        "title": "Area of a Rectangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-perimeter-of-a-rectangle",
+        "title": "Perimeter of a Rectangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-diagonal-of-a-rectangle",
+        "title": "Diagonal of a Rectangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-area-of-a-triangle",
+        "title": "Area of a Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-perimeter-of-a-triangle",
+        "title": "Perimeter of a Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-area-of-an-equilateral-triangle",
+        "title": "Area of an Equilateral Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-area-of-an-isosceles-triangle",
+        "title": "Area of an Isosceles Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-hypotenuse-of-a-right-triangle",
+        "title": "Hypotenuse of a Right Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-area-of-a-right-triangle",
+        "title": "Area of a Right Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-circumference-of-a-circle",
+        "title": "Circumference of a Circle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-diameter-from-circumference",
+        "title": "Diameter from Circumference",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-area-of-a-semicircle",
+        "title": "Area of a Semicircle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-area-of-a-sector",
+        "title": "Area of a Sector",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-arc-length-of-a-circle",
+        "title": "Arc Length of a Circle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-area-of-a-ring",
+        "title": "Area of a Ring",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-area-of-a-parallelogram",
+        "title": "Area of a Parallelogram",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-area-of-a-rhombus",
+        "title": "Area of a Rhombus",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-perimeter-of-a-rhombus",
+        "title": "Perimeter of a Rhombus",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-area-of-a-trapezium",
+        "title": "Area of a Trapezium",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-area-of-a-kite",
+        "title": "Area of a Kite",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-area-of-a-regular-polygon",
+        "title": "Area of a Regular Polygon",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-area-of-a-regular-hexagon",
+        "title": "Area of a Regular Hexagon",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-area-of-a-regular-pentagon",
+        "title": "Area of a Regular Pentagon",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-area-of-a-regular-octagon",
+        "title": "Area of a Regular Octagon",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-area-of-an-ellipse",
+        "title": "Area of an Ellipse",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-perimeter-of-an-ellipse",
+        "title": "Perimeter of an Ellipse",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-sum-of-interior-angles-of-a-polygon",
+        "title": "Sum of Interior Angles of a Polygon",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-each-interior-angle-of-a-regular-polygon",
+        "title": "Each Interior Angle of a Regular Polygon",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-number-of-diagonals-in-a-polygon",
+        "title": "Number of Diagonals in a Polygon",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-volume-of-a-cube",
+        "title": "Volume of a Cube",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-surface-area-of-a-cube",
+        "title": "Surface Area of a Cube",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-diagonal-of-a-cube",
+        "title": "Diagonal of a Cube",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-volume-of-a-cuboid",
+        "title": "Volume of a Cuboid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-surface-area-of-a-cuboid",
+        "title": "Surface Area of a Cuboid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-diagonal-of-a-cuboid",
+        "title": "Diagonal of a Cuboid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-volume-of-a-sphere",
+        "title": "Volume of a Sphere",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-surface-area-of-a-sphere",
+        "title": "Surface Area of a Sphere",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-volume-of-a-hemisphere",
+        "title": "Volume of a Hemisphere",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "041-total-surface-area-of-a-hemisphere",
+        "title": "Total Surface Area of a Hemisphere",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "042-volume-of-a-cylinder",
+        "title": "Volume of a Cylinder",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "043-curved-surface-area-of-a-cylinder",
+        "title": "Curved Surface Area of a Cylinder",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "044-total-surface-area-of-a-cylinder",
+        "title": "Total Surface Area of a Cylinder",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "045-slant-height-of-a-cone",
+        "title": "Slant Height of a Cone",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "046-curved-surface-area-of-a-cone",
+        "title": "Curved Surface Area of a Cone",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "047-total-surface-area-of-a-cone",
+        "title": "Total Surface Area of a Cone",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "048-volume-of-a-frustum-of-a-cone",
+        "title": "Volume of a Frustum of a Cone",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "049-volume-of-a-prism",
+        "title": "Volume of a Prism",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "050-volume-of-a-square-pyramid",
+        "title": "Volume of a Square Pyramid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "051-volume-of-a-regular-tetrahedron",
+        "title": "Volume of a Regular Tetrahedron",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "052-surface-area-of-a-regular-tetrahedron",
+        "title": "Surface Area of a Regular Tetrahedron",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "053-volume-of-a-torus",
+        "title": "Volume of a Torus",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "054-surface-area-of-a-torus",
+        "title": "Surface Area of a Torus",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "055-volume-of-an-ellipsoid",
+        "title": "Volume of an Ellipsoid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "056-volume-of-a-spherical-cap",
+        "title": "Volume of a Spherical Cap",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "057-distance-between-two-points",
+        "title": "Distance Between Two Points",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "058-midpoint-of-a-line-segment",
+        "title": "Midpoint of a Line Segment",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "059-slope-of-a-line",
+        "title": "Slope of a Line",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "060-area-of-a-triangle-from-coordinates",
+        "title": "Area of a Triangle from Coordinates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "061-perimeter-of-a-triangle-from-coordinates",
+        "title": "Perimeter of a Triangle from Coordinates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "062-angle-of-a-right-triangle",
+        "title": "Angle of a Right Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "063-third-angle-of-a-triangle",
+        "title": "Third Angle of a Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "064-area-of-a-circle-from-diameter",
+        "title": "Area of a Circle from Diameter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "065-radius-from-area-of-a-circle",
+        "title": "Radius from Area of a Circle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "066-side-of-a-square-from-its-diagonal",
+        "title": "Side of a Square from Its Diagonal",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "067-radius-of-a-sphere-from-volume",
+        "title": "Radius of a Sphere from Volume",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "068-inradius-of-a-triangle",
+        "title": "Inradius of a Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "069-circumradius-of-a-triangle",
+        "title": "Circumradius of a Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "070-area-of-a-segment-of-a-circle",
+        "title": "Area of a Segment of a Circle",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "21-practice-science",
+    "title": "Practice Science",
+    "topics": [
+      {
+        "id": "001-average-speed",
+        "title": "Average Speed",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-distance-travelled",
+        "title": "Distance Travelled",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-time-taken-to-travel",
+        "title": "Time Taken to Travel",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-acceleration",
+        "title": "Acceleration",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-final-velocity",
+        "title": "Final Velocity",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-displacement-with-constant-acceleration",
+        "title": "Displacement with Constant Acceleration",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-kinetic-energy",
+        "title": "Kinetic Energy",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-potential-energy",
+        "title": "Potential Energy",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-work-done",
+        "title": "Work Done",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-power-from-work-and-time",
+        "title": "Power from Work and Time",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-force-from-mass-and-acceleration",
+        "title": "Force from Mass and Acceleration",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-momentum",
+        "title": "Momentum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-impulse",
+        "title": "Impulse",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-pressure",
+        "title": "Pressure",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-density",
+        "title": "Density",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-weight-on-earth",
+        "title": "Weight on Earth",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-ohms-law-voltage",
+        "title": "Ohms Law Voltage",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-ohms-law-current",
+        "title": "Ohms Law Current",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-electric-power",
+        "title": "Electric Power",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-energy-used-by-an-appliance-in-kwh",
+        "title": "Energy Used by an Appliance in kWh",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-resistors-in-series",
+        "title": "Resistors in Series",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-two-resistors-in-parallel",
+        "title": "Two Resistors in Parallel",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-energy-stored-in-a-capacitor",
+        "title": "Energy Stored in a Capacitor",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-wave-speed",
+        "title": "Wave Speed",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-frequency-from-time-period",
+        "title": "Frequency from Time Period",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-centripetal-force",
+        "title": "Centripetal Force",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-gravitational-force-between-two-masses",
+        "title": "Gravitational Force Between Two Masses",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-escape-velocity",
+        "title": "Escape Velocity",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-range-of-a-projectile",
+        "title": "Range of a Projectile",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-maximum-height-of-a-projectile",
+        "title": "Maximum Height of a Projectile",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-time-of-flight-of-a-projectile",
+        "title": "Time of Flight of a Projectile",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-free-fall-distance",
+        "title": "Free Fall Distance",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-free-fall-speed",
+        "title": "Free Fall Speed",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-heat-energy-required",
+        "title": "Heat Energy Required",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-boyles-law-final-pressure",
+        "title": "Boyles Law Final Pressure",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-ideal-gas-pressure",
+        "title": "Ideal Gas Pressure",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-molarity-of-a-solution",
+        "title": "Molarity of a Solution",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-moles-from-mass",
+        "title": "Moles from Mass",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-ph-of-a-solution",
+        "title": "pH of a Solution",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-dilution-of-a-solution",
+        "title": "Dilution of a Solution",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "041-lens-formula-image-distance",
+        "title": "Lens Formula Image Distance",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "042-magnification-of-a-lens",
+        "title": "Magnification of a Lens",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "043-photon-energy-in-electron-volts",
+        "title": "Photon Energy in Electron Volts",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "044-radioactive-decay-remaining-amount",
+        "title": "Radioactive Decay Remaining Amount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "045-efficiency-of-a-machine",
+        "title": "Efficiency of a Machine",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "046-relative-velocity",
+        "title": "Relative Velocity",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "047-coulombs-force",
+        "title": "Coulombs Force",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "048-period-of-a-simple-pendulum",
+        "title": "Period of a Simple Pendulum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "049-spring-force-by-hookes-law",
+        "title": "Spring Force by Hookes Law",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "050-energy-stored-in-a-spring",
+        "title": "Energy Stored in a Spring",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "051-torque",
+        "title": "Torque",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "052-moment-of-inertia-of-a-solid-sphere",
+        "title": "Moment of Inertia of a Solid Sphere",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "22-practice-money",
+    "title": "Practice Money",
+    "topics": [
+      {
+        "id": "001-profit-amount",
+        "title": "Profit Amount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-loss-amount",
+        "title": "Loss Amount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-profit-percentage",
+        "title": "Profit Percentage",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-loss-percentage",
+        "title": "Loss Percentage",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-discount-amount",
+        "title": "Discount Amount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-selling-price-after-discount",
+        "title": "Selling Price After Discount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-original-price-before-discount",
+        "title": "Original Price Before Discount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-gst-amount",
+        "title": "GST Amount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-price-including-gst",
+        "title": "Price Including GST",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-price-excluding-gst",
+        "title": "Price Excluding GST",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-compound-interest-amount",
+        "title": "Compound Interest Amount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-compound-interest-earned",
+        "title": "Compound Interest Earned",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-compound-interest-compounded-monthly",
+        "title": "Compound Interest Compounded Monthly",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-sip-future-value",
+        "title": "SIP Future Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-future-value-of-a-lump-sum",
+        "title": "Future Value of a Lump Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-present-value-of-a-future-amount",
+        "title": "Present Value of a Future Amount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-rule-of-72-doubling-time",
+        "title": "Rule of 72 Doubling Time",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-compound-annual-growth-rate",
+        "title": "Compound Annual Growth Rate",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-return-on-investment-percentage",
+        "title": "Return on Investment Percentage",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-markup-percentage",
+        "title": "Markup Percentage",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-profit-margin-percentage",
+        "title": "Profit Margin Percentage",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-break-even-units",
+        "title": "Break Even Units",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-tip-amount",
+        "title": "Tip Amount",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-split-a-bill-equally",
+        "title": "Split a Bill Equally",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-percentage-increase",
+        "title": "Percentage Increase",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-percentage-decrease",
+        "title": "Percentage Decrease",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-percentage-of-a-number",
+        "title": "Percentage of a Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-what-percent-is-one-number-of-another",
+        "title": "What Percent Is One Number of Another",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-straight-line-depreciation",
+        "title": "Straight Line Depreciation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-reducing-balance-depreciation-value",
+        "title": "Reducing Balance Depreciation Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-hourly-pay-to-annual-salary",
+        "title": "Hourly Pay to Annual Salary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-overtime-pay",
+        "title": "Overtime Pay",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-sales-commission",
+        "title": "Sales Commission",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-payback-period",
+        "title": "Payback Period",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-inflation-adjusted-value",
+        "title": "Inflation Adjusted Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-total-interest-on-a-loan",
+        "title": "Total Interest on a Loan",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-cost-per-unit",
+        "title": "Cost per Unit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-average-price-per-kilogram",
+        "title": "Average Price per Kilogram",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23-practice-conversions",
+    "title": "Practice Conversions",
+    "topics": [
+      {
+        "id": "001-celsius-to-kelvin",
+        "title": "Celsius to Kelvin",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-fahrenheit-to-celsius",
+        "title": "Fahrenheit to Celsius",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-celsius-to-fahrenheit",
+        "title": "Celsius to Fahrenheit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-kelvin-to-celsius",
+        "title": "Kelvin to Celsius",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-fahrenheit-to-kelvin",
+        "title": "Fahrenheit to Kelvin",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-kelvin-to-fahrenheit",
+        "title": "Kelvin to Fahrenheit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-kilometres-to-miles",
+        "title": "Kilometres to Miles",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-miles-to-kilometres",
+        "title": "Miles to Kilometres",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-metres-to-feet",
+        "title": "Metres to Feet",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-feet-to-metres",
+        "title": "Feet to Metres",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-inches-to-centimetres",
+        "title": "Inches to Centimetres",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-centimetres-to-inches",
+        "title": "Centimetres to Inches",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-kilograms-to-pounds",
+        "title": "Kilograms to Pounds",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-pounds-to-kilograms",
+        "title": "Pounds to Kilograms",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-grams-to-ounces",
+        "title": "Grams to Ounces",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-ounces-to-grams",
+        "title": "Ounces to Grams",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-litres-to-gallons",
+        "title": "Litres to Gallons",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-gallons-to-litres",
+        "title": "Gallons to Litres",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-millilitres-to-fluid-ounces",
+        "title": "Millilitres to Fluid Ounces",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-miles-per-hour-to-kilometres-per-hour",
+        "title": "Miles per Hour to Kilometres per Hour",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-kilometres-per-hour-to-miles-per-hour",
+        "title": "Kilometres per Hour to Miles per Hour",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-metres-per-second-to-kilometres-per-hour",
+        "title": "Metres per Second to Kilometres per Hour",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-kilometres-per-hour-to-metres-per-second",
+        "title": "Kilometres per Hour to Metres per Second",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-knots-to-kilometres-per-hour",
+        "title": "Knots to Kilometres per Hour",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-degrees-to-radians",
+        "title": "Degrees to Radians",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-radians-to-degrees",
+        "title": "Radians to Degrees",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-hours-to-minutes",
+        "title": "Hours to Minutes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-minutes-to-seconds",
+        "title": "Minutes to Seconds",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-days-to-weeks",
+        "title": "Days to Weeks",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-bytes-to-kilobytes",
+        "title": "Bytes to Kilobytes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-kilobytes-to-megabytes",
+        "title": "Kilobytes to Megabytes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-megabytes-to-gigabytes",
+        "title": "Megabytes to Gigabytes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-gigabytes-to-terabytes",
+        "title": "Gigabytes to Terabytes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-bits-to-bytes",
+        "title": "Bits to Bytes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-acres-to-hectares",
+        "title": "Acres to Hectares",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-square-feet-to-square-metres",
+        "title": "Square Feet to Square Metres",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-cubic-metres-to-litres",
+        "title": "Cubic Metres to Litres",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-atmospheres-to-pascals",
+        "title": "Atmospheres to Pascals",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-bar-to-psi",
+        "title": "Bar to PSI",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-joules-to-calories",
+        "title": "Joules to Calories",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "041-calories-to-joules",
+        "title": "Calories to Joules",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "042-kilowatt-hours-to-joules",
+        "title": "Kilowatt Hours to Joules",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "043-horsepower-to-watts",
+        "title": "Horsepower to Watts",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "044-watts-to-horsepower",
+        "title": "Watts to Horsepower",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "045-nautical-miles-to-kilometres",
+        "title": "Nautical Miles to Kilometres",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "046-light-years-to-kilometres",
+        "title": "Light Years to Kilometres",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "24-practice-numbers",
+    "title": "Practice Numbers",
+    "topics": [
+      {
+        "id": "001-kaprekar-number",
+        "title": "Kaprekar Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-neon-number",
+        "title": "Neon Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-spy-number",
+        "title": "Spy Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-duck-number",
+        "title": "Duck Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-buzz-number",
+        "title": "Buzz Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-disarium-number",
+        "title": "Disarium Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-pronic-number",
+        "title": "Pronic Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-tech-number",
+        "title": "Tech Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-sphenic-number",
+        "title": "Sphenic Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-catalan-numbers",
+        "title": "Catalan Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-mersenne-primes",
+        "title": "Mersenne Primes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-emirp-numbers",
+        "title": "Emirp Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-circular-primes",
+        "title": "Circular Primes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-palindromic-primes",
+        "title": "Palindromic Primes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-keith-number",
+        "title": "Keith Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-evil-numbers",
+        "title": "Evil Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-odious-numbers",
+        "title": "Odious Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-weird-numbers",
+        "title": "Weird Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-amicable-numbers",
+        "title": "Amicable Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-perfect-power-check",
+        "title": "Perfect Power Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-square-free-numbers",
+        "title": "Square Free Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-semiprime-numbers",
+        "title": "Semiprime Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-cullen-and-woodall-numbers",
+        "title": "Cullen and Woodall Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-padovan-sequence",
+        "title": "Padovan Sequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-lucas-numbers",
+        "title": "Lucas Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-tribonacci-numbers",
+        "title": "Tribonacci Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-look-and-say-sequence",
+        "title": "Look and Say Sequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-hamming-numbers",
+        "title": "Hamming Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-ugly-numbers-generator",
+        "title": "Ugly Numbers Generator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-triangular-numbers",
+        "title": "Triangular Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-pentagonal-and-hexagonal-numbers",
+        "title": "Pentagonal and Hexagonal Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-tetrahedral-numbers",
+        "title": "Tetrahedral Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-pell-numbers",
+        "title": "Pell Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-bell-numbers",
+        "title": "Bell Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-derangements",
+        "title": "Derangements",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-eulers-totient-function",
+        "title": "Eulers Totient Function",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-number-of-divisors",
+        "title": "Number of Divisors",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-sum-of-divisors",
+        "title": "Sum of Divisors",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-largest-and-smallest-prime-factor",
+        "title": "Largest and Smallest Prime Factor",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-count-primes-below-n",
+        "title": "Count Primes Below N",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "041-goldbach-conjecture-check",
+        "title": "Goldbach Conjecture Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "042-modular-exponentiation",
+        "title": "Modular Exponentiation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "043-modular-inverse",
+        "title": "Modular Inverse",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "044-extended-euclidean-algorithm",
+        "title": "Extended Euclidean Algorithm",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "045-coprime-numbers-check",
+        "title": "Coprime Numbers Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "046-multiplicative-persistence",
+        "title": "Multiplicative Persistence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "047-trailing-zeros-in-a-factorial",
+        "title": "Trailing Zeros in a Factorial",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "048-binomial-coefficient",
+        "title": "Binomial Coefficient",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "049-perfect-cube-check",
+        "title": "Perfect Cube Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "050-square-root-by-newton-method",
+        "title": "Square Root by Newton Method",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "051-check-fibonacci-number",
+        "title": "Check Fibonacci Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "052-sum-of-even-fibonacci-numbers",
+        "title": "Sum of Even Fibonacci Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "053-sum-of-squares-and-cubes",
+        "title": "Sum of Squares and Cubes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "054-arithmetic-progression-sum-and-nth-term",
+        "title": "Arithmetic Progression Sum and Nth Term",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "055-geometric-progression-sum-and-nth-term",
+        "title": "Geometric Progression Sum and Nth Term",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "056-harmonic-mean-and-geometric-mean",
+        "title": "Harmonic Mean and Geometric Mean",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "057-repunit-numbers",
+        "title": "Repunit Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "058-digit-frequency-of-a-number",
+        "title": "Digit Frequency of a Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "059-sum-of-digits-until-single-digit",
+        "title": "Sum of Digits Until Single Digit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "060-number-of-digits-in-a-factorial",
+        "title": "Number of Digits in a Factorial",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "061-fermat-little-theorem-check",
+        "title": "Fermat Little Theorem Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "062-sum-of-proper-divisors-table",
+        "title": "Sum of Proper Divisors Table",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25-practice-strings",
+    "title": "Practice Strings",
+    "topics": [
+      {
+        "id": "001-count-occurrences-of-a-substring",
+        "title": "Count Occurrences of a Substring",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-check-if-string-starts-and-ends-with-same-character",
+        "title": "Check if String Starts and Ends with Same Character",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-replace-spaces-with-hyphens",
+        "title": "Replace Spaces with Hyphens",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-remove-duplicate-characters",
+        "title": "Remove Duplicate Characters",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-find-all-substring-positions",
+        "title": "Find All Substring Positions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-longest-palindromic-substring",
+        "title": "Longest Palindromic Substring",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-count-words-of-each-length",
+        "title": "Count Words of Each Length",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-sort-characters-of-a-string",
+        "title": "Sort Characters of a String",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-check-if-string-contains-only-digits-and-letters",
+        "title": "Check if String Contains Only Digits and Letters",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-add-commas-to-a-number",
+        "title": "Add Commas to a Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-truncate-text-with-ellipsis",
+        "title": "Truncate Text with Ellipsis",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-wrap-text-to-a-given-width",
+        "title": "Wrap Text to a Given Width",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-center-and-pad-text",
+        "title": "Center and Pad Text",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-reverse-each-word-in-place",
+        "title": "Reverse Each Word in Place",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-swap-first-and-last-characters",
+        "title": "Swap First and Last Characters",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-remove-characters-at-odd-positions",
+        "title": "Remove Characters at Odd Positions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-count-consonants-and-vowels-per-word",
+        "title": "Count Consonants and Vowels per Word",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-check-balanced-quotes",
+        "title": "Check Balanced Quotes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-extract-digits-from-a-string",
+        "title": "Extract Digits from a String",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-extract-email-addresses",
+        "title": "Extract Email Addresses",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-mask-a-credit-card-number",
+        "title": "Mask a Credit Card Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-check-password-rules",
+        "title": "Check Password Rules",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-convert-snake-case-to-camelcase",
+        "title": "Convert snake_case to camelCase",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-title-case-except-small-words",
+        "title": "Title Case Except Small Words",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-check-anagram-of-palindrome",
+        "title": "Check Anagram of Palindrome",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-longest-common-substring",
+        "title": "Longest Common Substring",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-hamming-distance-of-two-strings",
+        "title": "Hamming Distance of Two Strings",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-edit-distance-between-words",
+        "title": "Edit Distance Between Words",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-count-palindromic-substrings",
+        "title": "Count Palindromic Substrings",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-run-length-decoding",
+        "title": "Run Length Decoding",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-find-missing-letters-for-a-pangram",
+        "title": "Find Missing Letters for a Pangram",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-vowel-replacement-cipher",
+        "title": "Vowel Replacement Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-alternate-case-string",
+        "title": "Alternate Case String",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-palindrome-pairs",
+        "title": "Palindrome Pairs",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-count-words-starting-with-a-letter",
+        "title": "Count Words Starting with a Letter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-sentence-case-converter",
+        "title": "Sentence Case Converter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-remove-html-tags",
+        "title": "Remove HTML Tags",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-find-duplicate-words",
+        "title": "Find Duplicate Words",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-character-position-in-alphabet",
+        "title": "Character Position in Alphabet",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-smallest-and-largest-word",
+        "title": "Smallest and Largest Word",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "041-insert-character-between-letters",
+        "title": "Insert Character Between Letters",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "042-remove-consecutive-duplicates",
+        "title": "Remove Consecutive Duplicates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "043-first-repeated-character",
+        "title": "First Repeated Character",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "044-binary-string-operations",
+        "title": "Binary String Operations",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "045-text-statistics-report",
+        "title": "Text Statistics Report",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "046-is-subsequence",
+        "title": "Is Subsequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "047-longest-word-chain-prefix-match",
+        "title": "Longest Word Chain Prefix Match",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "048-mirror-image-of-a-string",
+        "title": "Mirror Image of a String",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "049-encode-vowel-positions",
+        "title": "Encode Vowel Positions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "050-compare-two-strings-ignoring-case-and-spaces",
+        "title": "Compare Two Strings Ignoring Case and Spaces",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "051-unique-words-in-order",
+        "title": "Unique Words in Order",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "052-format-a-phone-number",
+        "title": "Format a Phone Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "053-pad-binary-to-eight-bits",
+        "title": "Pad Binary to Eight Bits",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "054-largest-number-from-digits",
+        "title": "Largest Number from Digits",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "055-word-ladder-one-letter-difference",
+        "title": "Word Ladder One Letter Difference",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "056-rot13-cipher",
+        "title": "ROT13 Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "057-count-letter-case-changes",
+        "title": "Count Letter Case Changes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "058-strip-accents-from-text",
+        "title": "Strip Accents from Text",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "059-acronym-generator",
+        "title": "Acronym Generator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "060-substring-frequency-table",
+        "title": "Substring Frequency Table",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "061-justify-text-in-columns",
+        "title": "Justify Text in Columns",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "062-detect-leap-year-text-dates",
+        "title": "Detect Leap Year Text Dates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "063-remove-stop-words",
+        "title": "Remove Stop Words",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "064-caesar-cipher-brute-force",
+        "title": "Caesar Cipher Brute Force",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "065-anagram-groups",
+        "title": "Anagram Groups",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "066-number-to-excel-column-name",
+        "title": "Number to Excel Column Name",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "067-excel-column-name-to-number",
+        "title": "Excel Column Name to Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "068-basic-text-justification",
+        "title": "Basic Text Justification",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "26-practice-lists",
+    "title": "Practice Lists",
+    "topics": [
+      {
+        "id": "001-sum-of-even-and-odd-numbers-in-a-list",
+        "title": "Sum of Even and Odd Numbers in a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-find-largest-and-smallest-pair-difference",
+        "title": "Find Largest and Smallest Pair Difference",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-count-positive-negative-and-zero",
+        "title": "Count Positive Negative and Zero",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-remove-items-below-a-threshold",
+        "title": "Remove Items Below a Threshold",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-replace-negative-numbers-with-zero",
+        "title": "Replace Negative Numbers with Zero",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-index-of-maximum-and-minimum",
+        "title": "Index of Maximum and Minimum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-merge-two-lists-alternately",
+        "title": "Merge Two Lists Alternately",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-split-list-into-even-and-odd-positions",
+        "title": "Split List into Even and Odd Positions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-check-if-list-is-sorted",
+        "title": "Check if List Is Sorted",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-find-pairs-with-given-difference",
+        "title": "Find Pairs with Given Difference",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-rotate-list-left",
+        "title": "Rotate List Left",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-equilibrium-index",
+        "title": "Equilibrium Index",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-maximum-subarray-sum",
+        "title": "Maximum Subarray Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-leaders-in-a-list",
+        "title": "Leaders in a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-next-greater-element",
+        "title": "Next Greater Element",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-stock-buy-and-sell-best-profit",
+        "title": "Stock Buy and Sell Best Profit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-contains-duplicate-within-k-distance",
+        "title": "Contains Duplicate Within K Distance",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-three-sum-zero",
+        "title": "Three Sum Zero",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-container-with-most-water",
+        "title": "Container with Most Water",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-remove-element-in-place",
+        "title": "Remove Element In Place",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-merge-overlapping-intervals",
+        "title": "Merge Overlapping Intervals",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-insert-item-in-sorted-list",
+        "title": "Insert Item in Sorted List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-count-inversions",
+        "title": "Count Inversions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-top-k-frequent-items",
+        "title": "Top K Frequent Items",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-sort-by-frequency-then-value",
+        "title": "Sort by Frequency then Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-subarray-with-given-sum",
+        "title": "Subarray with Given Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-prefix-sums-and-range-queries",
+        "title": "Prefix Sums and Range Queries",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-find-peak-element",
+        "title": "Find Peak Element",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-sort-colours-dutch-flag",
+        "title": "Sort Colours Dutch Flag",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-product-of-list-elements",
+        "title": "Product of List Elements",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-frequency-of-each-element",
+        "title": "Frequency of Each Element",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-common-elements-in-three-lists",
+        "title": "Common Elements in Three Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-difference-between-two-lists",
+        "title": "Difference Between Two Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-second-smallest-and-second-largest",
+        "title": "Second Smallest and Second Largest",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-cumulative-product",
+        "title": "Cumulative Product",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-average-of-each-row",
+        "title": "Average of Each Row",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-flatten-and-sort-a-table",
+        "title": "Flatten and Sort a Table",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-create-list-of-lists-correctly",
+        "title": "Create List of Lists Correctly",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-copy-a-list-properly",
+        "title": "Copy a List Properly",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-list-slicing-practice",
+        "title": "List Slicing Practice",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "041-insert-and-delete-using-slices",
+        "title": "Insert and Delete Using Slices",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "042-find-missing-numbers-in-a-sequence",
+        "title": "Find Missing Numbers in a Sequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "043-group-consecutive-numbers",
+        "title": "Group Consecutive Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "044-longest-consecutive-sequence",
+        "title": "Longest Consecutive Sequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "045-chunk-a-list-by-condition",
+        "title": "Chunk a List by Condition",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "046-weighted-average",
+        "title": "Weighted Average",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "047-moving-average",
+        "title": "Moving Average",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "048-mode-of-a-list",
+        "title": "Mode of a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "049-median-without-sorting-twice",
+        "title": "Median Without Sorting Twice",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "050-percentile-of-a-list",
+        "title": "Percentile of a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "051-normalise-a-list",
+        "title": "Normalise a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "052-standard-deviation-by-hand",
+        "title": "Standard Deviation by Hand",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "053-remove-outliers-with-iqr",
+        "title": "Remove Outliers with IQR",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "054-correlation-of-two-lists",
+        "title": "Correlation of Two Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "055-linear-regression-line-by-hand",
+        "title": "Linear Regression Line by Hand",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "056-shuffle-a-list-without-random-shuffle",
+        "title": "Shuffle a List Without random.shuffle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "057-random-sample-without-repeats",
+        "title": "Random Sample Without Repeats",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "058-combinations-of-a-list",
+        "title": "Combinations of a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "059-permutations-of-a-list",
+        "title": "Permutations of a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "060-cartesian-product-of-lists",
+        "title": "Cartesian Product of Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "061-power-set-of-a-list",
+        "title": "Power Set of a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "062-sliding-window-maximum",
+        "title": "Sliding Window Maximum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "063-pivot-index-and-split-point",
+        "title": "Pivot Index and Split Point",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "064-majority-element-voting-steps",
+        "title": "Majority Element Voting Steps",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "27-practice-dictionaries-sets",
+    "title": "Practice Dictionaries Sets",
+    "topics": [
+      {
+        "id": "001-count-vowels-with-a-dictionary",
+        "title": "Count Vowels with a Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-student-marks-dictionary-report",
+        "title": "Student Marks Dictionary Report",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-phone-book-lookup",
+        "title": "Phone Book Lookup",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-dictionary-of-squares",
+        "title": "Dictionary of Squares",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-merge-dictionaries-summing-values",
+        "title": "Merge Dictionaries Summing Values",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-remove-keys-from-a-dictionary",
+        "title": "Remove Keys from a Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-dictionary-key-with-maximum-value",
+        "title": "Dictionary Key with Maximum Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-filter-a-dictionary-by-value",
+        "title": "Filter a Dictionary by Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-sort-dictionary-by-key",
+        "title": "Sort Dictionary by Key",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-nested-dictionary-update",
+        "title": "Nested Dictionary Update",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-count-characters-with-defaultdict",
+        "title": "Count Characters with defaultdict",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-dictionary-from-two-lists-with-duplicates",
+        "title": "Dictionary from Two Lists with Duplicates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-check-if-keys-exist-in-a-dictionary",
+        "title": "Check if Keys Exist in a Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-swap-dictionary-keys-and-values-with-duplicates",
+        "title": "Swap Dictionary Keys and Values with Duplicates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-dictionary-comprehension-with-condition",
+        "title": "Dictionary Comprehension with Condition",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-update-dictionary-with-another",
+        "title": "Update Dictionary with Another",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-union-intersection-difference-of-sets",
+        "title": "Union Intersection Difference of Sets",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-subset-and-superset-check",
+        "title": "Subset and Superset Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-remove-duplicates-from-nested-lists",
+        "title": "Remove Duplicates from Nested Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-frozenset-as-dictionary-key",
+        "title": "Frozenset as Dictionary Key",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-find-unique-characters-across-words",
+        "title": "Find Unique Characters Across Words",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-symmetric-difference-of-lists",
+        "title": "Symmetric Difference of Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-set-operations-on-student-groups",
+        "title": "Set Operations on Student Groups",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-counter-arithmetic",
+        "title": "Counter Arithmetic",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-most-common-words-in-a-paragraph",
+        "title": "Most Common Words in a Paragraph",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-simple-cache-with-a-dictionary",
+        "title": "Simple Cache with a Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-shopping-cart-totals",
+        "title": "Shopping Cart Totals",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-group-people-by-age",
+        "title": "Group People by Age",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-inventory-low-stock-alert",
+        "title": "Inventory Low Stock Alert",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-dictionary-views-are-live",
+        "title": "Dictionary Views Are Live",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-ordered-dictionary-move-to-end",
+        "title": "Ordered Dictionary Move to End",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-chainmap-for-layered-settings",
+        "title": "ChainMap for Layered Settings",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-dictionary-default-factory-with-lists",
+        "title": "Dictionary Default Factory with Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-vote-counting",
+        "title": "Vote Counting",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-two-sum-with-dictionary-indices",
+        "title": "Two Sum with Dictionary Indices",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-isomorphic-strings",
+        "title": "Isomorphic Strings",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-word-pattern-matching",
+        "title": "Word Pattern Matching",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-group-anagrams-with-dictionary-keys",
+        "title": "Group Anagrams with Dictionary Keys",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-dictionary-based-menu",
+        "title": "Dictionary Based Menu",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-sparse-matrix-with-a-dictionary",
+        "title": "Sparse Matrix with a Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "041-flatten-a-nested-dictionary",
+        "title": "Flatten a Nested Dictionary",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "28-practice-patterns",
+    "title": "Practice Patterns",
+    "topics": [
+      {
+        "id": "001-inverted-pyramid-pattern",
+        "title": "Inverted Pyramid Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-hollow-pyramid-pattern",
+        "title": "Hollow Pyramid Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-hollow-diamond-pattern",
+        "title": "Hollow Diamond Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-hourglass-pattern",
+        "title": "Hourglass Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-butterfly-pattern",
+        "title": "Butterfly Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-number-repeat-triangle",
+        "title": "Number Repeat Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-alphabet-triangle",
+        "title": "Alphabet Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-repeated-letter-triangle",
+        "title": "Repeated Letter Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-reverse-number-triangle",
+        "title": "Reverse Number Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-palindromic-number-pyramid",
+        "title": "Palindromic Number Pyramid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-checkerboard-pattern",
+        "title": "Checkerboard Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-spiral-matrix-of-numbers",
+        "title": "Spiral Matrix of Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-zigzag-number-pattern",
+        "title": "Zigzag Number Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-binary-triangle-pattern",
+        "title": "Binary Triangle Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-plus-sign-pattern",
+        "title": "Plus Sign Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-hollow-triangle-pattern",
+        "title": "Hollow Triangle Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-right-aligned-triangle",
+        "title": "Right Aligned Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-rhombus-pattern",
+        "title": "Rhombus Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-arrow-pattern",
+        "title": "Arrow Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-z-pattern",
+        "title": "Z Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-n-pattern",
+        "title": "N Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-hollow-rectangle-pattern",
+        "title": "Hollow Rectangle Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-concentric-squares",
+        "title": "Concentric Squares",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-staircase-pattern",
+        "title": "Staircase Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-cross-pattern",
+        "title": "Cross Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-diamond-of-letters",
+        "title": "Diamond of Letters",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-christmas-tree-pattern",
+        "title": "Christmas Tree Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-mirror-number-pattern",
+        "title": "Mirror Number Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-sine-wave-pattern",
+        "title": "Sine Wave Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-letter-pyramid",
+        "title": "Letter Pyramid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-sierpinski-triangle",
+        "title": "Sierpinski Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-multiplication-triangle",
+        "title": "Multiplication Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-diagonal-matrix-pattern",
+        "title": "Diagonal Matrix Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-anti-diagonal-pattern",
+        "title": "Anti Diagonal Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-upper-and-lower-triangle-matrices",
+        "title": "Upper and Lower Triangle Matrices",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-frame-text-in-a-box",
+        "title": "Frame Text in a Box",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-number-pyramid-with-spaces",
+        "title": "Number Pyramid with Spaces",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-pascal-style-powers-of-eleven",
+        "title": "Pascal Style Powers of Eleven",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-odd-number-triangle",
+        "title": "Odd Number Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-square-number-spiral-corner-values",
+        "title": "Square Number Spiral Corner Values",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "29-practice-recursion",
+    "title": "Practice Recursion",
+    "topics": [
+      {
+        "id": "001-sum-of-digits-using-recursion",
+        "title": "Sum of Digits Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-power-using-recursion",
+        "title": "Power Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-reverse-a-string-using-recursion",
+        "title": "Reverse a String Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-palindrome-check-using-recursion",
+        "title": "Palindrome Check Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-gcd-using-recursion",
+        "title": "GCD Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-binary-representation-using-recursion",
+        "title": "Binary Representation Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-fibonacci-with-memoization",
+        "title": "Fibonacci with Memoization",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-permutations-of-a-string-using-recursion",
+        "title": "Permutations of a String Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-subsets-using-recursion",
+        "title": "Subsets Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-count-down-and-count-up-using-recursion",
+        "title": "Count Down and Count Up Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-sum-and-maximum-of-a-list-using-recursion",
+        "title": "Sum and Maximum of a List Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-recursive-binary-search",
+        "title": "Recursive Binary Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-ackermann-function",
+        "title": "Ackermann Function",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-nested-list-depth",
+        "title": "Nested List Depth",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-sum-of-nested-list-using-recursion",
+        "title": "Sum of Nested List Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-generate-balanced-parentheses",
+        "title": "Generate Balanced Parentheses",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-count-paths-in-a-grid",
+        "title": "Count Paths in a Grid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-climbing-stairs-ways",
+        "title": "Climbing Stairs Ways",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-coin-change-number-of-ways",
+        "title": "Coin Change Number of Ways",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-integer-partitions",
+        "title": "Integer Partitions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-flood-fill-on-a-grid",
+        "title": "Flood Fill on a Grid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-count-islands-in-a-grid",
+        "title": "Count Islands in a Grid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-rat-in-a-maze-path",
+        "title": "Rat in a Maze Path",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-subset-sum-using-recursion",
+        "title": "Subset Sum Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-n-queens-solutions-count",
+        "title": "N Queens Solutions Count",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-sudoku-row-and-box-solver-for-4-by-4",
+        "title": "Sudoku Row and Box Solver for 4 by 4",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-string-decode-with-recursion",
+        "title": "String Decode with Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-tail-recursion-versus-loop",
+        "title": "Tail Recursion Versus Loop",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-count-digits-and-reverse-with-recursion",
+        "title": "Count Digits and Reverse with Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-check-if-list-is-sorted-using-recursion",
+        "title": "Check If List Is Sorted Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-tower-of-hanoi-move-count-formula",
+        "title": "Tower of Hanoi Move Count Formula",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-catalan-number-recursion",
+        "title": "Catalan Number Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-collatz-steps-using-recursion",
+        "title": "Collatz Steps Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-pascal-triangle-row-using-recursion",
+        "title": "Pascal Triangle Row Using Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-recursive-directory-size-simulation",
+        "title": "Recursive Directory Size Simulation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-longest-path-recursion-in-a-tree",
+        "title": "Longest Path Recursion in a Tree",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
   }
 ]
