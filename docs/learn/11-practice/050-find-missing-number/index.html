@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find the Missing Number - Practice Programs | Python Tutorial</title>
+<meta name="description" content="Find the Missing Number: A list holds the numbers 1 to n with one missing. Find it. Includes the approach and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/11-practice/050-find-missing-number/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Find the Missing Number - Practice Programs | Python Tutorial">
+<meta property="og:description" content="Find the Missing Number: A list holds the numbers 1 to n with one missing. Find it. Includes the approach and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/11-practice/050-find-missing-number/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Find the Missing Number - Practice Programs | Python Tutorial">
+<meta name="twitter:description" content="Find the Missing Number: A list holds the numbers 1 to n with one missing. Find it. Includes the approach and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Programs", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Find the Missing Number", "item": "https://heysanzu.github.io/pythonTutorial/learn/11-practice/050-find-missing-number/"}]}, {"@type": "TechArticle", "headline": "Find the Missing Number", "description": "Find the Missing Number: A list holds the numbers 1 to n with one missing. Find it. Includes the approach and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/11-practice/050-find-missing-number/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Practice Programs</nav>
+<article class="prose">
+<h1>Find the Missing Number</h1>
+<p><strong>Problem:</strong> A list holds the numbers 1 to n with one missing. Find it.</p>
+<p><strong>Idea:</strong> The expected sum is n(n+1)/2. Subtract the actual sum. XOR gives another O(1) space approach.</p>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">from functools import reduce</span><span class="ln">from operator import xor</span><span class="ln"></span><span class="ln">def missing_by_sum(numbers):</span><span class="ln">    n = len(numbers) + 1</span><span class="ln">    return n * (n + 1) // 2 - sum(numbers)</span><span class="ln"></span><span class="ln">def missing_by_xor(numbers):</span><span class="ln">    n = len(numbers) + 1</span><span class="ln">    return reduce(xor, range(1, n + 1)) ^ reduce(xor, numbers, 0)</span><span class="ln"></span><span class="ln">data = [1, 2, 4, 5, 6, 7, 9, 10, 3]</span><span class="ln">print(missing_by_sum(data), missing_by_xor(data))</span><span class="ln">print(missing_by_sum([2, 3, 4, 5]))</span></pre>
+<p class="runline"><span>cd 11-practice/050-find-missing-number &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/11-practice/050-find-missing-number">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/11-practice/049-rotate-list/"><small>Previous</small><span>Rotate a List</span></a><a class="next" href="../../../learn/12-interview-questions/01-python-basics/"><small>Next</small><span>Python Basics Interview Questions</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

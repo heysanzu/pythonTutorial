@@ -786,6 +786,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "041-bubble-sort",
+        "title": "Bubble Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "042-selection-sort",
+        "title": "Selection Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "043-insertion-sort",
+        "title": "Insertion Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "044-quick-sort",
+        "title": "Quick Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "045-merge-sort",
+        "title": "Merge Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "046-valid-parentheses",
+        "title": "Valid Parentheses",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "047-longest-common-prefix",
+        "title": "Longest Common Prefix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "048-two-sum",
+        "title": "Two Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "049-rotate-list",
+        "title": "Rotate a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "050-find-missing-number",
+        "title": "Find the Missing Number",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },

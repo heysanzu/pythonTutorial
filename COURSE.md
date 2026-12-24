@@ -164,6 +164,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 38. [Tower of Hanoi](11-practice/038-tower-of-hanoi)
 39. [Number to Words](11-practice/039-number-to-words)
 40. [BMI Calculator](11-practice/040-bmi-calculator)
+41. [Bubble Sort](11-practice/041-bubble-sort)
+42. [Selection Sort](11-practice/042-selection-sort)
+43. [Insertion Sort](11-practice/043-insertion-sort)
+44. [Quick Sort](11-practice/044-quick-sort)
+45. [Merge Sort](11-practice/045-merge-sort)
+46. [Valid Parentheses](11-practice/046-valid-parentheses)
+47. [Longest Common Prefix](11-practice/047-longest-common-prefix)
+48. [Two Sum](11-practice/048-two-sum)
+49. [Rotate a List](11-practice/049-rotate-list)
+50. [Find the Missing Number](11-practice/050-find-missing-number)
 
 ### 12 Interview Questions
 
