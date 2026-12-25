@@ -856,6 +856,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "051-count-words",
+        "title": "Count Words",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "052-capitalize-each-word",
+        "title": "Capitalize Each Word",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "053-remove-punctuation",
+        "title": "Remove Punctuation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "054-string-compression",
+        "title": "String Compression",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "055-first-non-repeating-character",
+        "title": "First Non-Repeating Character",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "056-longest-word",
+        "title": "Longest Word in a Sentence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "057-pangram-check",
+        "title": "Pangram Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "058-reverse-words",
+        "title": "Reverse the Words",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "059-character-frequency-histogram",
+        "title": "Character Frequency Histogram",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "060-count-upper-and-lower",
+        "title": "Count Uppercase and Lowercase Letters",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },

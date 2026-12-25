@@ -174,6 +174,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 48. [Two Sum](11-practice/048-two-sum)
 49. [Rotate a List](11-practice/049-rotate-list)
 50. [Find the Missing Number](11-practice/050-find-missing-number)
+51. [Count Words](11-practice/051-count-words)
+52. [Capitalize Each Word](11-practice/052-capitalize-each-word)
+53. [Remove Punctuation](11-practice/053-remove-punctuation)
+54. [String Compression](11-practice/054-string-compression)
+55. [First Non-Repeating Character](11-practice/055-first-non-repeating-character)
+56. [Longest Word in a Sentence](11-practice/056-longest-word)
+57. [Pangram Check](11-practice/057-pangram-check)
+58. [Reverse the Words](11-practice/058-reverse-words)
+59. [Character Frequency Histogram](11-practice/059-character-frequency-histogram)
+60. [Count Uppercase and Lowercase Letters](11-practice/060-count-upper-and-lower)
 
 ### 12 Interview Questions
 
