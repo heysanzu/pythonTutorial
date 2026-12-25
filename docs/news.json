@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-25T13:38:35+00:00",
+ "updated": "2026-12-25T22:48:37+00:00",
  "items": [
+  {
+   "title": "Build a JavaScript Front End for a Flask API",
+   "link": "https://realpython.com/flask-javascript-frontend-for-rest-api/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Build a Flask JavaScript front end for your REST API. Create an interactive single-page web app with HTML, CSS, and Ajax requests, step by step."
+  },
+  {
+   "title": "Python's Magic Methods: Leverage Their Power in Your Classes",
+   "link": "https://realpython.com/python-magic-methods/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Learn what Python magic methods are and how to use them to customize your classes, from object creation and operator overloading to context managers."
+  },
+  {
+   "title": "How to Move a Django Model to Another App",
+   "link": "https://realpython.com/move-django-model/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Learn how to move a Django model from one app to another with migrations. Explore three techniques and how to pick the best one for your project."
+  },
+  {
+   "title": "Python Sequences: A Comprehensive Guide",
+   "link": "https://realpython.com/python-sequences/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Learn what makes an object a Python sequence, which operations and special methods sequences share, and how to create your own user-defined sequences."
+  },
+  {
+   "title": "How to Format Floats Within F-Strings in Python",
+   "link": "https://realpython.com/how-to-python-f-string-format-float/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "In this tutorial, you'll learn how to use Python format specifiers within an f-string to allow you to neatly format a float to your required precision."
+  },
+  {
+   "title": "Sorting Algorithms in Python",
+   "link": "https://realpython.com/sorting-algorithms-python/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Learn five sorting algorithms in Python, from bubble sort to Timsort, and see how Big O notation and recursion shape their performance."
+  },
+  {
+   "title": "Anthropic's New AI Models Can Break Apps Built on Old Models",
+   "link": "https://realpython.com/ai-news-weekly-2026-12-25/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Real Python's weekly AI news for December 19–25, 2026, explained in plain language: New Claude Models, a Hidden Password Stealer, and Gemini Helium."
+  },
+  {
+   "title": "Python's unittest: Writing Unit Tests for Your Code",
+   "link": "https://realpython.com/python-unittest/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Learn to use the Python unittest framework to write and run unit tests for your code with test cases, fixtures, test suites, and assert methods."
+  },
+  {
+   "title": "Python Stacks, Queues, and Priority Queues in Practice",
+   "link": "https://realpython.com/queue-in-python/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Learn how to build a queue in Python, choose between FIFO, LIFO, and priority queues, and use thread-safe, async, and distributed queues."
+  },
+  {
+   "title": "Python Callables: Make Objects Callable With .__call__()",
+   "link": "https://realpython.com/python-callable-instances/",
+   "source": "Real Python",
+   "date": "2026-12-25T14:00:00+00:00",
+   "summary": "Learn what makes functions and objects callable in Python, then add .__call__() to your own classes to build counters, caches, and decorators."
+  },
   {
    "title": "Quiz: Python Bindings: Calling C or C++ From Python",
    "link": "https://realpython.com/quizzes/python-bindings-overview/",
@@ -14,76 +84,6 @@
    "source": "Real Python",
    "date": "2026-12-25T12:00:00+00:00",
    "summary": "In this quiz, you'll test your understanding of Python's magic methods. These special methods are fundamental to object-oriented programming in Python, allowing you to..."
-  },
-  {
-   "title": "LBYL vs EAFP: Preventing or Handling Errors in Python",
-   "link": "https://realpython.com/python-lbyl-vs-eafp/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Choose your Python coding style: look before you leap (LBYL) vs easier to ask forgiveness than permission (EAFP). See clear pros, cons, and examples."
-  },
-  {
-   "title": "Generate Beautiful QR Codes With Python",
-   "link": "https://realpython.com/python-generate-qr-code/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Use Python to generate QR code images with Segno, then adjust their size, border, and colors, rotate them, and add animated backgrounds."
-  },
-  {
-   "title": "Profiling in Python: How to Find Performance Bottlenecks",
-   "link": "https://realpython.com/python-profiling/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Learn Python profiling with timeit, cProfile, Pyinstrument, and perf to find performance bottlenecks in your code before you start optimizing it."
-  },
-  {
-   "title": "Python's tuple Data Type: A Deep Dive With Examples",
-   "link": "https://realpython.com/python-tuple/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Use Python tuples to store immutable sequences of values. Learn to create, unpack, copy, sort, and traverse tuples, and avoid their common gotchas."
-  },
-  {
-   "title": "Build Robust Continuous Integration With Docker and Friends",
-   "link": "https://realpython.com/docker-continuous-integration/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Build a robust Docker continuous integration pipeline for a Python web app with Flask and Redis, using Docker Compose and GitHub Actions."
-  },
-  {
-   "title": "Python != Is Not is not: Comparing Objects in Python",
-   "link": "https://realpython.com/python-is-identity-vs-equality/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Learn when to use the Python is, is not, ==, and != operators, and see how object identity, equality, and interning work under the hood."
-  },
-  {
-   "title": "Hy4.1 flash Draws a Python Reading a Book",
-   "link": "https://realpython.com/ai-benchmark-hy4-1-flash/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Explore Hy4.1 flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-   "title": "How to Provide Test Fixtures for Django Models in pytest",
-   "link": "https://realpython.com/django-pytest-fixtures/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Use Django pytest fixtures and factories to write model tests that stay painless to update and maintain as your models change."
-  },
-  {
-   "title": "What Does if __name__ == \"__main__\" Do in Python?",
-   "link": "https://realpython.com/if-name-main-python/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "See how Python's if __name__ == \"__main__\" check runs code only when a file is executed, keeping imports clean and giving scripts a clear entry point."
-  },
-  {
-   "title": "Pydantic: Simplifying Data Validation in Python",
-   "link": "https://realpython.com/python-pydantic/",
-   "source": "Real Python",
-   "date": "2026-12-24T14:00:00+00:00",
-   "summary": "Use Python's Pydantic library to parse, validate, and serialize data with models, custom validators, validated functions, and environment settings."
   },
   {
    "title": "The Python Coding Stack: Memory Lane",
