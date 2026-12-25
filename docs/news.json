@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-25T05:53:36+00:00",
+ "updated": "2026-12-25T13:38:35+00:00",
  "items": [
+  {
+   "title": "Quiz: Python Bindings: Calling C or C++ From Python",
+   "link": "https://realpython.com/quizzes/python-bindings-overview/",
+   "source": "Real Python",
+   "date": "2026-12-25T12:00:00+00:00",
+   "summary": "Test your understanding of Python bindings, from marshaling data and managing memory to calling C and C++ with ctypes, CFFI, PyBind11, and Cython."
+  },
+  {
+   "title": "Quiz: Python's Magic Methods: Leverage Their Power in Your Classes",
+   "link": "https://realpython.com/quizzes/python-magic-methods/",
+   "source": "Real Python",
+   "date": "2026-12-25T12:00:00+00:00",
+   "summary": "In this quiz, you'll test your understanding of Python's magic methods. These special methods are fundamental to object-oriented programming in Python, allowing you to..."
+  },
+  {
+   "title": "LBYL vs EAFP: Preventing or Handling Errors in Python",
+   "link": "https://realpython.com/python-lbyl-vs-eafp/",
+   "source": "Real Python",
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "Choose your Python coding style: look before you leap (LBYL) vs easier to ask forgiveness than permission (EAFP). See clear pros, cons, and examples."
+  },
+  {
+   "title": "Generate Beautiful QR Codes With Python",
+   "link": "https://realpython.com/python-generate-qr-code/",
+   "source": "Real Python",
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "Use Python to generate QR code images with Segno, then adjust their size, border, and colors, rotate them, and add animated backgrounds."
+  },
+  {
+   "title": "Profiling in Python: How to Find Performance Bottlenecks",
+   "link": "https://realpython.com/python-profiling/",
+   "source": "Real Python",
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "Learn Python profiling with timeit, cProfile, Pyinstrument, and perf to find performance bottlenecks in your code before you start optimizing it."
+  },
+  {
+   "title": "Python's tuple Data Type: A Deep Dive With Examples",
+   "link": "https://realpython.com/python-tuple/",
+   "source": "Real Python",
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "Use Python tuples to store immutable sequences of values. Learn to create, unpack, copy, sort, and traverse tuples, and avoid their common gotchas."
+  },
+  {
+   "title": "Build Robust Continuous Integration With Docker and Friends",
+   "link": "https://realpython.com/docker-continuous-integration/",
+   "source": "Real Python",
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "Build a robust Docker continuous integration pipeline for a Python web app with Flask and Redis, using Docker Compose and GitHub Actions."
+  },
+  {
+   "title": "Python != Is Not is not: Comparing Objects in Python",
+   "link": "https://realpython.com/python-is-identity-vs-equality/",
+   "source": "Real Python",
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "Learn when to use the Python is, is not, ==, and != operators, and see how object identity, equality, and interning work under the hood."
+  },
   {
    "title": "Hy4.1 flash Draws a Python Reading a Book",
    "link": "https://realpython.com/ai-benchmark-hy4-1-flash/",
@@ -9,18 +65,25 @@
    "summary": "Explore Hy4.1 flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
   },
   {
-   "title": "Quiz: 11 Beginner Tips for Learning Python",
-   "link": "https://realpython.com/quizzes/python-beginner-tips-video/",
+   "title": "How to Provide Test Fixtures for Django Models in pytest",
+   "link": "https://realpython.com/django-pytest-fixtures/",
    "source": "Real Python",
-   "date": "2026-12-24T12:00:00+00:00",
-   "summary": "Test your understanding of proven learning strategies for Python beginners, from coding every day and debugging to asking good questions."
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "Use Django pytest fixtures and factories to write model tests that stay painless to update and maintain as your models change."
   },
   {
-   "title": "Quiz: Pydantic: Simplifying Data Validation in Python",
-   "link": "https://realpython.com/quizzes/python-pydantic/",
+   "title": "What Does if __name__ == \"__main__\" Do in Python?",
+   "link": "https://realpython.com/if-name-main-python/",
    "source": "Real Python",
-   "date": "2026-12-24T12:00:00+00:00",
-   "summary": "In this quiz, you'll test your understanding of Pydantic, a powerful data validation library for Python. You'll revisit concepts such as working with data schemas..."
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "See how Python's if __name__ == \"__main__\" check runs code only when a file is executed, keeping imports clean and giving scripts a clear entry point."
+  },
+  {
+   "title": "Pydantic: Simplifying Data Validation in Python",
+   "link": "https://realpython.com/python-pydantic/",
+   "source": "Real Python",
+   "date": "2026-12-24T14:00:00+00:00",
+   "summary": "Use Python's Pydantic library to parse, validate, and serialize data with models, custom validators, validated functions, and environment settings."
   },
   {
    "title": "The Python Coding Stack: Memory Lane",
@@ -35,69 +98,6 @@
    "source": "Planet Python",
    "date": "2026-12-23T16:17:11+00:00",
    "summary": "What’s new in 0.12.0? Require package publish check before queueing Prepare 0.12.0 release add a workflow to automatically create a release on a tag Fix Mergify check..."
-  },
-  {
-   "title": "Modulo String Formatting in Python",
-   "link": "https://realpython.com/python-modulo-string-formatting/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Use the Python modulo operator for string formatting to convert values, align output, and understand the % syntax you'll find in older codebases."
-  },
-  {
-   "title": "Manage Your To-Do Lists Using Python and Django",
-   "link": "https://realpython.com/django-todo-lists/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Build a Django to-do list app step by step. You'll design a data model, use the admin interface, and create, update, and delete items."
-  },
-  {
-   "title": "Python Zip Imports: Distribute Modules and Packages Quickly",
-   "link": "https://realpython.com/python-zip-import/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn how Python Zip imports work, how to bundle modules and packages into importable ZIP files, and how to load that code with zipimport."
-  },
-  {
-   "title": "Null in Python: Understanding Python's NoneType Object",
-   "link": "https://realpython.com/null-in-python/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn how None acts as the null in Python, how to test for it, when to use it as a default parameter, and what NoneType means in tracebacks."
-  },
-  {
-   "title": "AI Agent Memory in Python: A Primer",
-   "link": "https://realpython.com/ai-agent-memory/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn how AI agent memory works in Python: short-term vs long-term memory, and how an agent can save, search, and forget its own memories."
-  },
-  {
-   "title": "Python's zipapp: Build Executable Zip Applications",
-   "link": "https://realpython.com/python-zipapp/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn what Python Zip applications are, build them with zipapp from the standard library, and compare third-party tools such as pex and shiv."
-  },
-  {
-   "title": "Providing Multiple Constructors in Your Python Classes",
-   "link": "https://realpython.com/python-multiple-constructors/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods."
-  },
-  {
-   "title": "Python's all(): Check Your Iterables for Truthiness",
-   "link": "https://realpython.com/python-all/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Learn how to use Python's all() function to check if all the items in an iterable are truthy, and explore practical examples and common use cases."
-  },
-  {
-   "title": "Prettify Your Data Structures With Pretty Print in Python",
-   "link": "https://realpython.com/python-pretty-print/",
-   "source": "Real Python",
-   "date": "2026-12-23T14:00:00+00:00",
-   "summary": "Use Python's pprint module to pretty print dictionaries, lists, and JSON data, and tune the output with parameters like depth, indent, and width."
   },
   {
    "title": "Paolo Melchiorre: Standing on the shoulders of giants",
@@ -296,13 +296,6 @@
    "summary": "Get yer bug fixes"
   },
   {
-   "title": "Ty 1.0: Fast Python type checker and language server",
-   "link": "https://astral.sh/blog/ty-1.0",
-   "source": "Hacker News: Python",
-   "date": "2026-12-01T16:55:20+00:00",
-   "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 734 # Comments: 163"
-  },
-  {
    "title": "PSF Grants Program Funding Round: May 1 - September 30, 2027",
    "link": "https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html",
    "source": "Python Software Foundation",
@@ -387,32 +380,11 @@
    "summary": "The PSF Community Service Awards (CSAs) are a formal way for the PSF Board of Directors to offer recognition of work which, in its opinion, significantly improves the..."
   },
   {
-   "title": "Python's experimental JIT to be removed",
-   "link": "https://lwn.net/SubscriberLink/1102102/0c00e4d550f25f8c/",
-   "source": "Hacker News: Python",
-   "date": "2026-10-27T11:17:57+00:00",
-   "summary": "Article URL: https://lwn.net/SubscriberLink/1102102/0c00e4d550f25f8c/ Comments URL: https://news.ycombinator.com/item?id=50257419 Points: 580 # Comments: 341"
-  },
-  {
    "title": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out",
    "link": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
    "source": "Python Insider",
    "date": "2026-10-26T00:00:00+00:00",
    "summary": "Five expedited security releases to distrust the compromised eMudhra intermediate CA keys."
-  },
-  {
-   "title": "Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more",
-   "link": "https://broccoli2shell.com/",
-   "source": "Hacker News: Python",
-   "date": "2026-10-24T08:06:39+00:00",
-   "summary": "https://www.aikido.dev/blog/python-packages-vulnerable-node2... Comments URL: https://news.ycombinator.com/item?id=50219177 Points: 405 # Comments: 221"
-  },
-  {
-   "title": "Evolving Threat: http2shell is an RCE in Node, Python, and more",
-   "link": "https://nitter.click/AikidoSecurity/status/2113759110625906950?__galadriel=lPmlGl9id4oAd5UeBwMhlYKArHyr6lR2IDGujPwB5HV2kQ1aLoPWFd5A9sGuzNcmrp8fUso8qygmHcKTDZ8MNHWqQ3bDJcycV87xp_0VypzQLYj6O_RRHlZuQqj33oASGY2YLSoAiMjeOZN40h7Stf8AG7DPrGZbAPVKUXy36HoMudRbvwF3_r2uYNmfJMhpKzywQDM6Ab8",
-   "source": "Hacker News: Python",
-   "date": "2026-10-23T23:30:17+00:00",
-   "summary": "Article URL..."
   },
   {
    "title": "Mark Your Calendars! PSF Board Office Hours for the Year Ahead",
@@ -436,13 +408,6 @@
    "summary": "The first developer preview of Python 3.16 is ready for testing."
   },
   {
-   "title": "Python 3.15",
-   "link": "https://www.python.org/downloads/release/python-3150/",
-   "source": "Hacker News: Python",
-   "date": "2026-10-09T14:35:42+00:00",
-   "summary": "Article URL: https://www.python.org/downloads/release/python-3150/ Comments URL: https://news.ycombinator.com/item?id=50021127 Points: 318 # Comments: 114"
-  },
-  {
    "title": "Python 3.15.0 (final) is here!",
    "link": "https://blog.python.org/2026/10/python-3150-final-is-here/",
    "source": "Python Insider",
@@ -450,25 +415,11 @@
    "summary": "Lazy imports, frozendict, Tachyon profiler, abi3t, extra colour, and much more!"
   },
   {
-   "title": "Tapo (Rust/Python library) now speaks TP-Link's TPAP protocol",
-   "link": "https://mihai.dinculescu.dev/posts/tapo-speaks-tpap/",
-   "source": "Hacker News: Python",
-   "date": "2026-10-06T13:55:37+00:00",
-   "summary": "Article URL: https://mihai.dinculescu.dev/posts/tapo-speaks-tpap/ Comments URL: https://news.ycombinator.com/item?id=49978563 Points: 134 # Comments: 68"
-  },
-  {
    "title": "Python 3.15.0 candidate 3 is here!",
    "link": "https://blog.python.org/2026/10/python-3150-rc3/",
    "source": "Python Insider",
    "date": "2026-10-02T00:00:00+00:00",
    "summary": "Following tradition, a surprise rc3!"
-  },
-  {
-   "title": "Show HN: Pyxel – A Python retro game engine with built-in art and sound editors",
-   "link": "https://github.com/kitao/pyxel",
-   "source": "Hacker News: Python",
-   "date": "2026-10-01T23:26:35+00:00",
-   "summary": "Hi HN, I'm the creator of Pyxel, a free, MIT-licensed retro game engine for Python. I've been developing it since 2018, and it recently passed 18,000 stars on GitHub..."
   },
   {
    "title": "Python 3.10.22, 3.11.17, 3.12.15, 3.13.16 and 3.14.8 are now available!",
@@ -483,83 +434,6 @@
    "source": "Python Insider",
    "date": "2026-09-30T12:00:11+00:00",
    "summary": "The 2026 Python Language Summit was hosted in Kraków, Poland as part of EuroPython 2026. There were 15 talks covering free-threading, Rust, garbage collection, type..."
-  },
-  {
-   "title": "Jev in 25 Lines of Python",
-   "link": "https://www.nobodywho.ai/posts/jev-in-25-lines/",
-   "source": "Hacker News: Python",
-   "date": "2026-09-23T07:26:23+00:00",
-   "summary": "Article URL: https://www.nobodywho.ai/posts/jev-in-25-lines/ Comments URL: https://news.ycombinator.com/item?id=49812769 Points: 692 # Comments: 212"
-  },
-  {
-   "title": "Python Workers are now generally available",
-   "link": "https://blog.cloudflare.com/python-workers-ga/",
-   "source": "Hacker News: Python",
-   "date": "2026-09-21T13:38:19+00:00",
-   "summary": "Article URL: https://blog.cloudflare.com/python-workers-ga/ Comments URL: https://news.ycombinator.com/item?id=49787142 Points: 270 # Comments: 44"
-  },
-  {
-   "title": "Flet 1.0 – Build cross-platform apps in Python",
-   "link": "https://flet.dev/",
-   "source": "Hacker News: Python",
-   "date": "2026-09-17T20:44:28+00:00",
-   "summary": "Article URL: https://flet.dev/ Comments URL: https://news.ycombinator.com/item?id=49746290 Points: 172 # Comments: 89"
-  },
-  {
-   "title": "Python sets and dictionaries can have quadratic-time performance",
-   "link": "https://lemire.me/blog/2026/09/03/python-sets-and-dictionaries-can-have-quadratic-time-performance/",
-   "source": "Hacker News: Python",
-   "date": "2026-09-08T16:17:51+00:00",
-   "summary": "Article URL: https://lemire.me/blog/2026/09/03/python-sets-and-dictionaries-can-have-quadratic-time-performance/ Comments URL..."
-  },
-  {
-   "title": "Making a Python interpreter in 1024 bytes",
-   "link": "https://austinhenley.com/blog/python1024.html",
-   "source": "Hacker News: Python",
-   "date": "2026-09-06T23:14:08+00:00",
-   "summary": "Article URL: https://austinhenley.com/blog/python1024.html Comments URL: https://news.ycombinator.com/item?id=49591876 Points: 325 # Comments: 112"
-  },
-  {
-   "title": "Detecting LLM-Generated Texts with “Classical” Machine Learning",
-   "link": "https://blog.lyc8503.net/en/post/llm-classifier/",
-   "source": "Hacker News: ML",
-   "date": "2026-07-16T16:41:37+00:00",
-   "summary": "Article URL: https://blog.lyc8503.net/en/post/llm-classifier/ Comments URL: https://news.ycombinator.com/item?id=48936880 Points: 248 # Comments: 177"
-  },
-  {
-   "title": "Zen and the Art of Machine Learning Research",
-   "link": "https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning",
-   "source": "Hacker News: ML",
-   "date": "2026-06-16T00:45:50+00:00",
-   "summary": "Article URL: https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning Comments URL: https://news.ycombinator.com/item?id=48549118 Points: 289 # Comments: 104"
-  },
-  {
-   "title": "Ultrafast machine learning on FPGAs via Kolmogorov-Arnold Networks",
-   "link": "https://aarushgupta.io/posts/kan-fpga/",
-   "source": "Hacker News: ML",
-   "date": "2026-06-09T19:21:45+00:00",
-   "summary": "https://web.archive.org/web/20260609200156/https://aarushgup... Comments URL: https://news.ycombinator.com/item?id=48466277 Points: 283 # Comments: 52"
-  },
-  {
-   "title": "A Visual Introduction to Machine Learning (2015)",
-   "link": "https://r2d3.us/visual-intro-to-machine-learning-part-1/",
-   "source": "Hacker News: ML",
-   "date": "2026-03-15T10:47:35+00:00",
-   "summary": "Article URL: https://r2d3.us/visual-intro-to-machine-learning-part-1/ Comments URL: https://news.ycombinator.com/item?id=47386116 Points: 399 # Comments: 30"
-  },
-  {
-   "title": "TikTok has turned culture into a feedback loop of impulse and machine learning",
-   "link": "https://www.thenexus.media/tiktok-won-now-everything-is-60-seconds/",
-   "source": "Hacker News: ML",
-   "date": "2025-09-10T16:08:39+00:00",
-   "summary": "Article URL: https://www.thenexus.media/tiktok-won-now-everything-is-60-seconds/ Comments URL: https://news.ycombinator.com/item?id=45199760 Points: 295 # Comments: 213"
-  },
-  {
-   "title": "Important machine learning equations",
-   "link": "https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/",
-   "source": "Hacker News: ML",
-   "date": "2025-08-28T11:38:44+00:00",
-   "summary": "Article URL: https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/ Comments URL: https://news.ycombinator.com/item?id=45050931 Points: 302 # Comments: 34"
   }
  ]
 }
