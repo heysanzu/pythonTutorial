@@ -996,6 +996,601 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "071-list-intersection",
+        "title": "Intersection of Two Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "072-sort-by-length",
+        "title": "Sort Words by Length",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "073-move-zeros-to-end",
+        "title": "Move Zeros to the End",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "074-find-duplicates",
+        "title": "Find Duplicates in a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "075-running-sum",
+        "title": "Running Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "076-product-except-self",
+        "title": "Product of Array Except Self",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "077-majority-element",
+        "title": "Majority Element",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "078-kth-largest",
+        "title": "Kth Largest Element",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "079-zip-and-unzip",
+        "title": "Zip and Unzip",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "080-pair-sum-count",
+        "title": "Count Pairs with a Given Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "081-sum-of-n-natural-numbers",
+        "title": "Sum of the First n Natural Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "082-power-of-two",
+        "title": "Power of Two Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "083-count-digits",
+        "title": "Count Digits",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "084-strong-number",
+        "title": "Strong Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "085-happy-number",
+        "title": "Happy Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "086-automorphic-number",
+        "title": "Automorphic Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "087-twin-primes",
+        "title": "Twin Primes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "088-prime-factors",
+        "title": "Prime Factorization",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "089-nth-prime",
+        "title": "The nth Prime Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "090-harshad-number",
+        "title": "Harshad Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "091-perfect-square-check",
+        "title": "Perfect Square Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "092-palindrome-numbers-in-range",
+        "title": "Palindrome Numbers in a Range",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "093-sum-of-series",
+        "title": "Sum of a Series",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "094-lcm-of-list",
+        "title": "LCM of a List of Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "095-abundant-numbers",
+        "title": "Abundant, Deficient and Perfect Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "096-diamond-pattern",
+        "title": "Diamond Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "097-hollow-square",
+        "title": "Hollow Square",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "098-floyds-triangle",
+        "title": "Floyd's Triangle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "099-number-pyramid",
+        "title": "Number Pyramid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "100-x-pattern",
+        "title": "X Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "101-invert-dictionary",
+        "title": "Invert a Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "102-merge-dictionaries",
+        "title": "Merge Dictionaries",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "103-sort-dictionary-by-value",
+        "title": "Sort a Dictionary by Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "104-group-by-first-letter",
+        "title": "Group Words by First Letter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "105-nested-dictionary-access",
+        "title": "Nested Dictionary Access",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "106-compare-two-dictionaries",
+        "title": "Compare Two Dictionaries",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "107-dictionary-from-two-lists",
+        "title": "Dictionary from Two Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "108-find-key-by-value",
+        "title": "Find a Key by Its Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "109-word-length-dictionary",
+        "title": "Word Length Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "110-inventory-dictionary",
+        "title": "Inventory Management with a Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "111-student-class",
+        "title": "Student Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "112-rectangle-class",
+        "title": "Rectangle Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "113-stack-class",
+        "title": "Stack Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "114-queue-class",
+        "title": "Queue Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "115-library-system",
+        "title": "Library Management System",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "116-employee-salary-inheritance",
+        "title": "Employee Salary with Inheritance",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "117-shape-polymorphism",
+        "title": "Shapes and Polymorphism",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "118-counter-class",
+        "title": "Counter Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "119-todo-class",
+        "title": "To-Do List Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "120-vehicle-hierarchy",
+        "title": "Vehicle Class Hierarchy",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "121-word-count-in-file",
+        "title": "Word Count in a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "122-copy-a-file",
+        "title": "Copy a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "123-reverse-file-lines",
+        "title": "Reverse the Lines of a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "124-line-numbering",
+        "title": "Add Line Numbers to a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "125-csv-to-json",
+        "title": "Convert CSV to JSON",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "126-json-pretty-print",
+        "title": "Pretty Print JSON",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "127-log-analyzer",
+        "title": "Log File Analyzer",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "128-file-extension-counter",
+        "title": "Count Files by Extension",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "129-note-saver",
+        "title": "Note Saver",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "130-find-longest-line",
+        "title": "Find the Longest Line",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "131-matrix-multiplication",
+        "title": "Matrix Multiplication",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "132-determinant",
+        "title": "Determinant of a Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "133-quadratic-equation-solver",
+        "title": "Quadratic Equation Solver",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "134-area-calculator",
+        "title": "Area Calculator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "135-compound-interest",
+        "title": "Compound Interest",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "136-emi-calculator",
+        "title": "Loan EMI Calculator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "137-simple-interest",
+        "title": "Simple Interest",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "138-pythagorean-triples",
+        "title": "Pythagorean Triples",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "139-josephus-problem",
+        "title": "Josephus Problem",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "140-magic-square-check",
+        "title": "Magic Square Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "141-gray-code",
+        "title": "Gray Code",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "142-lucky-numbers",
+        "title": "Lucky Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "143-sudoku-row-check",
+        "title": "Sudoku Validity Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "144-base-converter",
+        "title": "Number Base Converter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "145-prime-gap",
+        "title": "Prime Gaps",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "146-hangman-logic",
+        "title": "Hangman Game Logic",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "147-dice-roller-stats",
+        "title": "Dice Roller Statistics",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "148-coin-flip-statistics",
+        "title": "Coin Flip Statistics",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "149-password-strength-checker",
+        "title": "Password Strength Checker",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "150-unit-converter",
+        "title": "Unit Converter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "151-stopwatch-timer",
+        "title": "Stopwatch and Timer",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "152-morse-code",
+        "title": "Morse Code Translator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "153-leetspeak",
+        "title": "Leetspeak Converter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "154-tic-tac-toe-winner",
+        "title": "Tic-Tac-Toe Winner Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "155-bingo-card",
+        "title": "Bingo Card Generator",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
@@ -2361,6 +2956,13 @@
       {
         "id": "052-moment-of-inertia-of-a-solid-sphere",
         "title": "Moment of Inertia of a Solid Sphere",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "053-gravitational-force-between-two-masses",
+        "title": "Gravitational Force Between Two Masses",
         "files": [
           "main.py"
         ]
@@ -3736,6 +4338,13 @@
       {
         "id": "047-longest-word-chain-prefix-match",
         "title": "Longest Word Chain Prefix Match",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "047-words-with-a-given-prefix-or-suffix",
+        "title": "Words with a Given Prefix or Suffix",
         "files": [
           "main.py"
         ]
@@ -5174,6 +5783,2452 @@
       {
         "id": "036-longest-path-recursion-in-a-tree",
         "title": "Longest Path Recursion in a Tree",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "30-practice-sorting-searching",
+    "title": "Practice Sorting Searching",
+    "topics": [
+      {
+        "id": "001-counting-sort",
+        "title": "Counting Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-radix-sort",
+        "title": "Radix Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-shell-sort",
+        "title": "Shell Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-heap-sort",
+        "title": "Heap Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-cocktail-shaker-sort",
+        "title": "Cocktail Shaker Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-gnome-sort",
+        "title": "Gnome Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-comb-sort",
+        "title": "Comb Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-bucket-sort",
+        "title": "Bucket Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-pancake-sort",
+        "title": "Pancake Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-odd-even-sort",
+        "title": "Odd Even Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-stooge-sort",
+        "title": "Stooge Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-bogo-sort-demonstration",
+        "title": "Bogo Sort Demonstration",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-sort-strings-by-length-then-alphabet",
+        "title": "Sort Strings by Length Then Alphabet",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-sort-tuples-by-second-element",
+        "title": "Sort Tuples by Second Element",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-sort-records-by-multiple-keys",
+        "title": "Sort Records by Multiple Keys",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-stable-sort-demonstration",
+        "title": "Stable Sort Demonstration",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-custom-comparator-with-cmp-to-key",
+        "title": "Custom Comparator with cmp_to_key",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-quickselect-kth-smallest",
+        "title": "Quickselect Kth Smallest",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-lower-and-upper-bound-binary-search",
+        "title": "Lower and Upper Bound Binary Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-search-in-rotated-sorted-array",
+        "title": "Search in Rotated Sorted Array",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-first-and-last-position-in-sorted-list",
+        "title": "First and Last Position in Sorted List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-integer-square-root-by-binary-search",
+        "title": "Integer Square Root by Binary Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-jump-search",
+        "title": "Jump Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-interpolation-search",
+        "title": "Interpolation Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-exponential-search",
+        "title": "Exponential Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-ternary-search-for-a-peak",
+        "title": "Ternary Search for a Peak",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-find-minimum-in-rotated-sorted-array",
+        "title": "Find Minimum in Rotated Sorted Array",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-search-a-sorted-2d-matrix",
+        "title": "Search a Sorted 2D Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-closest-element-to-target",
+        "title": "Closest Element to Target",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-merge-k-sorted-lists",
+        "title": "Merge K Sorted Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-top-k-largest-with-a-heap",
+        "title": "Top K Largest with a Heap",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-sort-array-by-parity",
+        "title": "Sort Array by Parity",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-sort-by-absolute-value",
+        "title": "Sort by Absolute Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-sort-numbers-by-digit-sum",
+        "title": "Sort Numbers by Digit Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-sort-names-ignoring-case",
+        "title": "Sort Names Ignoring Case",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-sort-version-numbers",
+        "title": "Sort Version Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-sort-dates-in-text",
+        "title": "Sort Dates in Text",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-sort-a-list-of-lists-by-length",
+        "title": "Sort a List of Lists by Length",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-check-two-lists-are-permutations",
+        "title": "Check Two Lists Are Permutations",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-selection-of-median-using-heaps",
+        "title": "Selection of Median Using Heaps",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "31-practice-data-structures",
+    "title": "Practice Data Structures",
+    "topics": [
+      {
+        "id": "001-stack-with-maximum-in-constant-time",
+        "title": "Stack with Maximum in Constant Time",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-queue-using-two-stacks",
+        "title": "Queue Using Two Stacks",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-circular-queue",
+        "title": "Circular Queue",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-priority-queue-with-heapq",
+        "title": "Priority Queue with heapq",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-doubly-linked-list",
+        "title": "Doubly Linked List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-detect-cycle-in-linked-list",
+        "title": "Detect Cycle in Linked List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-middle-of-a-linked-list",
+        "title": "Middle of a Linked List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-merge-two-sorted-linked-lists",
+        "title": "Merge Two Sorted Linked Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-binary-search-tree",
+        "title": "Binary Search Tree",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-tree-traversals",
+        "title": "Tree Traversals",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-height-and-size-of-a-binary-tree",
+        "title": "Height and Size of a Binary Tree",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-check-if-binary-tree-is-a-bst",
+        "title": "Check if Binary Tree Is a BST",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-lowest-common-ancestor",
+        "title": "Lowest Common Ancestor",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-min-heap-implementation",
+        "title": "Min Heap Implementation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-trie-for-prefix-search",
+        "title": "Trie for Prefix Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-graph-with-adjacency-list",
+        "title": "Graph with Adjacency List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-shortest-path-in-a-grid-with-bfs",
+        "title": "Shortest Path in a Grid with BFS",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-dijkstra-shortest-path",
+        "title": "Dijkstra Shortest Path",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-topological-sort",
+        "title": "Topological Sort",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-union-find-disjoint-sets",
+        "title": "Union Find Disjoint Sets",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-connected-components",
+        "title": "Connected Components",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-cycle-detection-in-a-directed-graph",
+        "title": "Cycle Detection in a Directed Graph",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-lru-cache-with-ordereddict",
+        "title": "LRU Cache with OrderedDict",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-hash-table-with-chaining",
+        "title": "Hash Table with Chaining",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-maximum-bracket-nesting-depth",
+        "title": "Maximum Bracket Nesting Depth",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-evaluate-postfix-expression",
+        "title": "Evaluate Postfix Expression",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-infix-to-postfix-conversion",
+        "title": "Infix to Postfix Conversion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-monotonic-stack-daily-temperatures",
+        "title": "Monotonic Stack Daily Temperatures",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-deque-operations-demo",
+        "title": "Deque Operations Demo",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-named-tuple-records",
+        "title": "Named Tuple Records",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "32-practice-matrices",
+    "title": "Practice Matrices",
+    "topics": [
+      {
+        "id": "001-matrix-subtraction-and-scalar-multiplication",
+        "title": "Matrix Subtraction and Scalar Multiplication",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-identity-matrix-generator",
+        "title": "Identity Matrix Generator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-check-symmetric-matrix",
+        "title": "Check Symmetric Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-trace-of-a-matrix",
+        "title": "Trace of a Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-sum-of-both-diagonals",
+        "title": "Sum of Both Diagonals",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-rotate-matrix-90-degrees",
+        "title": "Rotate Matrix 90 Degrees",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-rotate-matrix-counterclockwise",
+        "title": "Rotate Matrix Counterclockwise",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-spiral-order-traversal",
+        "title": "Spiral Order Traversal",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-matrix-row-and-column-sums",
+        "title": "Matrix Row and Column Sums",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-largest-element-in-each-row",
+        "title": "Largest Element in Each Row",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-saddle-point-of-a-matrix",
+        "title": "Saddle Point of a Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-matrix-power",
+        "title": "Matrix Power",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-fibonacci-with-matrix-power",
+        "title": "Fibonacci with Matrix Power",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-solve-two-equations-with-cramers-rule",
+        "title": "Solve Two Equations with Cramers Rule",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-gaussian-elimination",
+        "title": "Gaussian Elimination",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-matrix-inverse-of-2-by-2",
+        "title": "Matrix Inverse of 2 by 2",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-count-zeros-in-a-matrix",
+        "title": "Count Zeros in a Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-matrix-border-elements",
+        "title": "Matrix Border Elements",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-boundary-sum-and-inner-sum",
+        "title": "Boundary Sum and Inner Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-snake-pattern-matrix-traversal",
+        "title": "Snake Pattern Matrix Traversal",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-diagonal-traversal-of-a-matrix",
+        "title": "Diagonal Traversal of a Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-magic-square-generator",
+        "title": "Magic Square Generator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-game-of-life-one-generation",
+        "title": "Game of Life One Generation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-minesweeper-numbers",
+        "title": "Minesweeper Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-pascal-matrix-and-identity-check",
+        "title": "Pascal Matrix and Identity Check",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "33-practice-dates",
+    "title": "Practice Dates",
+    "topics": [
+      {
+        "id": "001-days-between-two-dates",
+        "title": "Days Between Two Dates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-add-days-to-a-date",
+        "title": "Add Days to a Date",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-day-of-the-week-for-a-date",
+        "title": "Day of the Week for a Date",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-calculate-age-from-birthdate",
+        "title": "Calculate Age from Birthdate",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-leap-years-in-a-range",
+        "title": "Leap Years in a Range",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-print-a-month-calendar",
+        "title": "Print a Month Calendar",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-count-weekdays-in-a-month",
+        "title": "Count Weekdays in a Month",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-last-day-of-each-month",
+        "title": "Last Day of Each Month",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-convert-seconds-to-hours-minutes-seconds",
+        "title": "Convert Seconds to Hours Minutes Seconds",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-time-difference-between-two-clock-times",
+        "title": "Time Difference Between Two Clock Times",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-format-dates-in-different-styles",
+        "title": "Format Dates in Different Styles",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-parse-dates-from-text",
+        "title": "Parse Dates from Text",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-next-birthday-countdown",
+        "title": "Next Birthday Countdown",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-week-number-of-the-year",
+        "title": "Week Number of the Year",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-business-days-between-dates",
+        "title": "Business Days Between Dates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-add-months-to-a-date",
+        "title": "Add Months to a Date",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-countdown-timer-display",
+        "title": "Countdown Timer Display",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-day-count-since-year-one",
+        "title": "Day Count Since Year One",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-unix-timestamp-converter",
+        "title": "Unix Timestamp Converter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-time-zone-conversion",
+        "title": "Time Zone Conversion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-stopwatch-laps",
+        "title": "Stopwatch Laps",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-century-and-decade-of-a-year",
+        "title": "Century and Decade of a Year",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-zodiac-sign-from-date",
+        "title": "Zodiac Sign from Date",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-iso-format-and-round-trip",
+        "title": "ISO Format and Round Trip",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-friday-the-13th-finder",
+        "title": "Friday the 13th Finder",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-duration-formatting-in-words",
+        "title": "Duration Formatting in Words",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "34-practice-bits",
+    "title": "Practice Bits",
+    "topics": [
+      {
+        "id": "001-count-set-bits",
+        "title": "Count Set Bits",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-check-if-bit-is-set",
+        "title": "Check if Bit Is Set",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-set-clear-and-toggle-a-bit",
+        "title": "Set Clear and Toggle a Bit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-swap-two-numbers-with-xor",
+        "title": "Swap Two Numbers with XOR",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-find-the-single-non-repeating-number",
+        "title": "Find the Single Non Repeating Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-power-of-two-and-power-of-four",
+        "title": "Power of Two and Power of Four",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-lowest-set-bit",
+        "title": "Lowest Set Bit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-reverse-bits-of-a-number",
+        "title": "Reverse Bits of a Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-gray-code-conversion",
+        "title": "Gray Code Conversion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-hamming-distance-of-two-numbers",
+        "title": "Hamming Distance of Two Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-missing-number-with-xor",
+        "title": "Missing Number with XOR",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-subsets-using-bitmasks",
+        "title": "Subsets Using Bitmasks",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-binary-to-decimal-with-shifts",
+        "title": "Binary to Decimal with Shifts",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-flip-bits-of-a-byte",
+        "title": "Flip Bits of a Byte",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-bitwise-even-or-odd",
+        "title": "Bitwise Even or Odd",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-multiply-and-divide-by-powers-of-two",
+        "title": "Multiply and Divide by Powers of Two",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-bit-length-and-byte-size",
+        "title": "Bit Length and Byte Size",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-parity-of-a-number",
+        "title": "Parity of a Number",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-add-two-numbers-without-plus",
+        "title": "Add Two Numbers Without Plus",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-bit-masks-for-permissions",
+        "title": "Bit Masks for Permissions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-pack-colours-into-an-integer",
+        "title": "Pack Colours into an Integer",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-count-bits-to-flip",
+        "title": "Count Bits to Flip",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-next-power-of-two",
+        "title": "Next Power of Two",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-bitwise-operators-table",
+        "title": "Bitwise Operators Table",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "35-practice-oop",
+    "title": "Practice Oop",
+    "topics": [
+      {
+        "id": "001-car-class-with-methods",
+        "title": "Car Class with Methods",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-person-class-with-age-property",
+        "title": "Person Class with Age Property",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-circle-class-with-properties",
+        "title": "Circle Class with Properties",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-temperature-class-with-validation",
+        "title": "Temperature Class with Validation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-counter-with-class-variable",
+        "title": "Counter with Class Variable",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-class-method-alternative-constructors",
+        "title": "Class Method Alternative Constructors",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-static-method-utility",
+        "title": "Static Method Utility",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-operator-overloading-for-money",
+        "title": "Operator Overloading for Money",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-fraction-class",
+        "title": "Fraction Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-complex-number-class",
+        "title": "Complex Number Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-vector-class-with-dunder-methods",
+        "title": "Vector Class with Dunder Methods",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-bank-account-with-transaction-history",
+        "title": "Bank Account with Transaction History",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-parking-lot-simulation",
+        "title": "Parking Lot Simulation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-library-book-class-with-due-dates",
+        "title": "Library Book Class with Due Dates",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-employee-hierarchy-with-super",
+        "title": "Employee Hierarchy with Super",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-abstract-base-class-for-payments",
+        "title": "Abstract Base Class for Payments",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-multiple-inheritance-and-mro",
+        "title": "Multiple Inheritance and MRO",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-mixin-classes",
+        "title": "Mixin Classes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-dataclass-with-defaults-and-ordering",
+        "title": "Dataclass with Defaults and Ordering",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-singleton-pattern",
+        "title": "Singleton Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-observer-pattern",
+        "title": "Observer Pattern",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-factory-function-for-shapes",
+        "title": "Factory Function for Shapes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-iterator-class",
+        "title": "Iterator Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-context-manager-class",
+        "title": "Context Manager Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-callable-objects",
+        "title": "Callable Objects",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-descriptor-for-validated-attribute",
+        "title": "Descriptor for Validated Attribute",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-slots-for-memory-saving",
+        "title": "Slots for Memory Saving",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-enum-for-fixed-choices",
+        "title": "Enum for Fixed Choices",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-class-with-private-and-protected-names",
+        "title": "Class with Private and Protected Names",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-object-equality-and-hashing",
+        "title": "Object Equality and Hashing",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-composition-engine-and-car",
+        "title": "Composition Engine and Car",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-class-decorators-and-registration",
+        "title": "Class Decorators and Registration",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-copy-and-deepcopy-of-objects",
+        "title": "Copy and Deepcopy of Objects",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-string-representations-repr-and-str",
+        "title": "String Representations repr and str",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-linked-stack-class",
+        "title": "Linked Stack Class",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-matrix-class-with-operators",
+        "title": "Matrix Class with Operators",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "36-practice-files-and-data",
+    "title": "Practice Files And Data",
+    "topics": [
+      {
+        "id": "001-create-and-read-a-text-file",
+        "title": "Create and Read a Text File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-append-to-a-file",
+        "title": "Append to a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-count-lines-words-and-characters-of-a-file",
+        "title": "Count Lines Words and Characters of a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-find-and-replace-in-a-file",
+        "title": "Find and Replace in a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-merge-two-files",
+        "title": "Merge Two Files",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-split-a-file-into-parts",
+        "title": "Split a File into Parts",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-remove-blank-lines-from-a-file",
+        "title": "Remove Blank Lines from a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-longest-word-in-a-file",
+        "title": "Longest Word in a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-word-frequency-from-a-file",
+        "title": "Word Frequency from a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-read-a-csv-with-dictreader",
+        "title": "Read a CSV with DictReader",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-write-a-csv-file",
+        "title": "Write a CSV File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-csv-column-averages",
+        "title": "CSV Column Averages",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-filter-csv-rows",
+        "title": "Filter CSV Rows",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-save-and-load-json",
+        "title": "Save and Load JSON",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-json-lines-log",
+        "title": "JSON Lines Log",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-find-largest-files-in-a-folder",
+        "title": "Find Largest Files in a Folder",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-organise-files-by-extension",
+        "title": "Organise Files by Extension",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-batch-rename-files",
+        "title": "Batch Rename Files",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-directory-tree-printer",
+        "title": "Directory Tree Printer",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-temporary-files-and-folders",
+        "title": "Temporary Files and Folders",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-binary-file-read-and-write",
+        "title": "Binary File Read and Write",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-pickle-objects-to-a-file",
+        "title": "Pickle Objects to a File",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-config-file-parsing-with-configparser",
+        "title": "Config File Parsing with configparser",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-read-file-in-chunks",
+        "title": "Read File in Chunks",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-compare-two-text-files",
+        "title": "Compare Two Text Files",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-zip-and-unzip-files",
+        "title": "Zip and Unzip Files",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "37-practice-puzzles-and-dp",
+    "title": "Practice Puzzles And Dp",
+    "topics": [
+      {
+        "id": "001-knapsack-problem",
+        "title": "Knapsack Problem",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-longest-increasing-subsequence",
+        "title": "Longest Increasing Subsequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-longest-common-subsequence",
+        "title": "Longest Common Subsequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-minimum-coins-for-change",
+        "title": "Minimum Coins for Change",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-house-robber",
+        "title": "House Robber",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-maximum-product-subarray",
+        "title": "Maximum Product Subarray",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-unique-paths-with-obstacles",
+        "title": "Unique Paths with Obstacles",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-minimum-path-sum-in-a-grid",
+        "title": "Minimum Path Sum in a Grid",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-word-break",
+        "title": "Word Break",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-jump-game",
+        "title": "Jump Game",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-minimum-jumps-to-end",
+        "title": "Minimum Jumps to End",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-edit-distance-with-operations",
+        "title": "Edit Distance with Operations",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-palindrome-partitioning-minimum-cuts",
+        "title": "Palindrome Partitioning Minimum Cuts",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-tiling-a-board-with-dominoes",
+        "title": "Tiling a Board with Dominoes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-staircase-with-variable-steps",
+        "title": "Staircase with Variable Steps",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-partition-equal-subset-sum",
+        "title": "Partition Equal Subset Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-matrix-chain-multiplication",
+        "title": "Matrix Chain Multiplication",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-egg-dropping-puzzle",
+        "title": "Egg Dropping Puzzle",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-rod-cutting",
+        "title": "Rod Cutting",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-longest-palindromic-subsequence",
+        "title": "Longest Palindromic Subsequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-maximum-sum-without-adjacent-elements",
+        "title": "Maximum Sum Without Adjacent Elements",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-number-of-decodings",
+        "title": "Number of Decodings",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-perfect-squares-sum",
+        "title": "Perfect Squares Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-count-subsets-with-given-sum",
+        "title": "Count Subsets with Given Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-longest-repeating-subsequence",
+        "title": "Longest Repeating Subsequence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-maximum-profit-with-cooldown",
+        "title": "Maximum Profit with Cooldown",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-gas-station-circuit",
+        "title": "Gas Station Circuit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-candy-distribution",
+        "title": "Candy Distribution",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-activity-selection",
+        "title": "Activity Selection",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-minimum-platforms-for-trains",
+        "title": "Minimum Platforms for Trains",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-fractional-knapsack",
+        "title": "Fractional Knapsack",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-huffman-coding",
+        "title": "Huffman Coding",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-job-scheduling-with-deadlines",
+        "title": "Job Scheduling with Deadlines",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-tower-of-hanoi-with-move-list",
+        "title": "Tower of Hanoi with Move List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-water-jug-problem",
+        "title": "Water Jug Problem",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-missionaries-and-cannibals",
+        "title": "Missionaries and Cannibals",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "037-eight-puzzle-moves-count",
+        "title": "Eight Puzzle Moves Count",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "038-knights-tour-moves-count",
+        "title": "Knights Tour Moves Count",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "039-collatz-longest-chain",
+        "title": "Collatz Longest Chain",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "040-monty-hall-simulation",
+        "title": "Monty Hall Simulation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "041-birthday-paradox",
+        "title": "Birthday Paradox",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "38-practice-standard-library",
+    "title": "Practice Standard Library",
+    "topics": [
+      {
+        "id": "001-itertools-chain-and-islice",
+        "title": "itertools chain and islice",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-itertools-groupby",
+        "title": "itertools groupby",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-itertools-cycle-and-repeat",
+        "title": "itertools cycle and repeat",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-itertools-pairwise-and-batched",
+        "title": "itertools pairwise and batched",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-itertools-accumulate",
+        "title": "itertools accumulate",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-itertools-product-for-passwords",
+        "title": "itertools product for Passwords",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-itertools-zip-longest-and-starmap",
+        "title": "itertools zip_longest and starmap",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-functools-reduce",
+        "title": "functools reduce",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-functools-partial",
+        "title": "functools partial",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-functools-lru-cache-statistics",
+        "title": "functools lru_cache Statistics",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-functools-singledispatch",
+        "title": "functools singledispatch",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-functools-wraps-in-decorators",
+        "title": "functools wraps in Decorators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-collections-deque-for-sliding-window",
+        "title": "collections deque for Sliding Window",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-collections-counter-methods",
+        "title": "collections Counter Methods",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-collections-defaultdict-nested",
+        "title": "collections defaultdict Nested",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-random-module-tour",
+        "title": "random Module Tour",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-math-module-tour",
+        "title": "math Module Tour",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-statistics-module-tour",
+        "title": "statistics Module Tour",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-decimal-for-exact-money",
+        "title": "decimal for Exact Money",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-fractions-for-exact-ratios",
+        "title": "fractions for Exact Ratios",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-string-module-constants",
+        "title": "string Module Constants",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-textwrap-dedent-and-shorten",
+        "title": "textwrap Dedent and Shorten",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-enum-flag-and-auto",
+        "title": "enum Flag and Auto",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-typing-basics",
+        "title": "typing Basics",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-heapq-priority-tasks",
+        "title": "heapq Priority Tasks",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-bisect-for-grade-lookup",
+        "title": "bisect for Grade Lookup",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-copy-shallow-and-deep",
+        "title": "copy Shallow and Deep",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-operator-module-shortcuts",
+        "title": "operator Module Shortcuts",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-uuid-and-hashlib-identifiers",
+        "title": "uuid and hashlib Identifiers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-base64-encode-and-decode",
+        "title": "base64 Encode and Decode",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-measuring-speed-with-timeit",
+        "title": "Measuring Speed with timeit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "032-reading-environment-and-platform-info",
+        "title": "Reading Environment and Platform Info",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "033-command-line-parsing-with-argparse",
+        "title": "Command Line Parsing with argparse",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "034-logging-levels-and-format",
+        "title": "Logging Levels and Format",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "035-unittest-style-tests",
+        "title": "unittest Style Tests",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "036-doctest-examples-as-tests",
+        "title": "doctest Examples as Tests",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "39-practice-math-and-statistics",
+    "title": "Practice Math And Statistics",
+    "topics": [
+      {
+        "id": "001-mean-median-and-mode-from-scratch",
+        "title": "Mean Median and Mode from Scratch",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-range-variance-and-standard-deviation",
+        "title": "Range Variance and Standard Deviation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-z-scores",
+        "title": "Z Scores",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-coefficient-of-variation",
+        "title": "Coefficient of Variation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-covariance-of-two-lists",
+        "title": "Covariance of Two Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-spearman-rank-correlation",
+        "title": "Spearman Rank Correlation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-probability-of-rolling-a-sum",
+        "title": "Probability of Rolling a Sum",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-permutations-and-combinations-counts",
+        "title": "Permutations and Combinations Counts",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-binomial-distribution-probabilities",
+        "title": "Binomial Distribution Probabilities",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-poisson-distribution-probabilities",
+        "title": "Poisson Distribution Probabilities",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-normal-distribution-probability-density",
+        "title": "Normal Distribution Probability Density",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-normal-distribution-cumulative-probability",
+        "title": "Normal Distribution Cumulative Probability",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-expected-value-of-a-game",
+        "title": "Expected Value of a Game",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-sampling-and-standard-error",
+        "title": "Sampling and Standard Error",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-monte-carlo-estimate-of-pi",
+        "title": "Monte Carlo Estimate of Pi",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-numerical-integration-with-trapezoids",
+        "title": "Numerical Integration with Trapezoids",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-newton-raphson-root-finding",
+        "title": "Newton Raphson Root Finding",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-bisection-method",
+        "title": "Bisection Method",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-numerical-derivative",
+        "title": "Numerical Derivative",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-sum-of-series-with-convergence",
+        "title": "Sum of Series with Convergence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-taylor-series-for-sine",
+        "title": "Taylor Series for Sine",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-euler-number-from-a-series",
+        "title": "Euler Number from a Series",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-golden-ratio-from-fibonacci",
+        "title": "Golden Ratio from Fibonacci",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-linear-congruential-random-generator",
+        "title": "Linear Congruential Random Generator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-polynomial-evaluation-with-horners-method",
+        "title": "Polynomial Evaluation with Horners Method",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "026-polynomial-addition-and-multiplication",
+        "title": "Polynomial Addition and Multiplication",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "027-prime-counting-versus-estimate",
+        "title": "Prime Counting versus Estimate",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "028-perfect-numbers-and-mersenne-primes",
+        "title": "Perfect Numbers and Mersenne Primes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "029-cumulative-distribution-of-a-dataset",
+        "title": "Cumulative Distribution of a Dataset",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "030-histogram-bins-from-scratch",
+        "title": "Histogram Bins from Scratch",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "031-simple-moving-average-and-exponential-average",
+        "title": "Simple Moving Average and Exponential Average",
+        "files": [
+          "main.py"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "40-practice-encoding-and-ciphers",
+    "title": "Practice Encoding And Ciphers",
+    "topics": [
+      {
+        "id": "001-vigenere-cipher",
+        "title": "Vigenere Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "002-atbash-cipher",
+        "title": "Atbash Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "003-rail-fence-cipher",
+        "title": "Rail Fence Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "004-polybius-square-cipher",
+        "title": "Polybius Square Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "005-morse-code-round-trip",
+        "title": "Morse Code Round Trip",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "006-binary-text-converter",
+        "title": "Binary Text Converter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "007-hexadecimal-dump-of-text",
+        "title": "Hexadecimal Dump of Text",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "008-luhn-credit-card-check",
+        "title": "Luhn Credit Card Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "009-isbn-10-and-isbn-13-check",
+        "title": "ISBN 10 and ISBN 13 Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "010-checksum-of-text",
+        "title": "Checksum of Text",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "011-password-hashing-with-salt",
+        "title": "Password Hashing with Salt",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "012-url-encoding-and-decoding",
+        "title": "URL Encoding and Decoding",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "013-unicode-code-points",
+        "title": "Unicode Code Points",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "014-utf-8-byte-lengths",
+        "title": "UTF 8 Byte Lengths",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "015-roman-numeral-validator",
+        "title": "Roman Numeral Validator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "016-number-to-words-in-indian-system",
+        "title": "Number to Words in Indian System",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "017-indian-number-formatting",
+        "title": "Indian Number Formatting",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "018-base64-manual-encoder",
+        "title": "Base64 Manual Encoder",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "019-run-length-encoding-of-binary-data",
+        "title": "Run Length Encoding of Binary Data",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "020-simple-xor-encryption",
+        "title": "Simple XOR Encryption",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "021-caesar-cipher-with-custom-alphabet",
+        "title": "Caesar Cipher with Custom Alphabet",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "022-substitution-cipher",
+        "title": "Substitution Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "023-frequency-analysis-of-a-cipher",
+        "title": "Frequency Analysis of a Cipher",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "024-bit-reversal-permutation",
+        "title": "Bit Reversal Permutation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "025-ascii-table-printer",
+        "title": "ASCII Table Printer",
         "files": [
           "main.py"
         ]

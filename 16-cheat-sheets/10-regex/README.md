@@ -38,7 +38,7 @@ Patterns for searching and validating text. Always write them as raw strings: `r
 ```python
 import re
 
-text = "Call 6299268018 or mail user@example.com"
+text = "Call 9876543210 or mail user@example.com"
 print(re.findall(r"\d{10}", text))
 print(re.search(r"[\w.]+@[\w.]+\.\w+", text).group())
 print(re.sub(r"\d", "#", "Order 123"))

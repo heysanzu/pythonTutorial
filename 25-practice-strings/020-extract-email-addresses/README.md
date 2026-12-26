@@ -6,5 +6,5 @@
 
 ## Example output
 ```text
-['sam@example.com', 'support@python.org.']
+['sam@example.com', 'support@python.org']
 ```

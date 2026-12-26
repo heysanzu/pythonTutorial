@@ -8,6 +8,6 @@
 ```text
 say "hi" True
 say "hi False
-it's 'fine' False
-it's False
+'single' quotes True
+'unclosed False
 ```

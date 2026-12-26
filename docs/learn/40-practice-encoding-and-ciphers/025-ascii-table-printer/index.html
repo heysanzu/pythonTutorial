@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASCII Table Printer | Python Tutorial</title>
+<meta name="description" content="ASCII Table Printer: Print the printable ASCII characters in a grid. Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/40-practice-encoding-and-ciphers/025-ascii-table-printer/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="ASCII Table Printer | Python Tutorial">
+<meta property="og:description" content="ASCII Table Printer: Print the printable ASCII characters in a grid. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/40-practice-encoding-and-ciphers/025-ascii-table-printer/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ASCII Table Printer | Python Tutorial">
+<meta name="twitter:description" content="ASCII Table Printer: Print the printable ASCII characters in a grid. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Encoding And Ciphers", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "ASCII Table Printer", "item": "https://heysanzu.github.io/pythonTutorial/learn/40-practice-encoding-and-ciphers/025-ascii-table-printer/"}]}, {"@type": "TechArticle", "headline": "ASCII Table Printer", "description": "ASCII Table Printer: Print the printable ASCII characters in a grid. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/40-practice-encoding-and-ciphers/025-ascii-table-printer/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Practice Encoding And Ciphers</nav>
+<article class="prose">
+<h1>ASCII Table Printer</h1>
+<p><strong>Problem:</strong> Print the printable ASCII characters in a grid.</p>
+<p><strong>Idea:</strong> Use chr over the codes 32 to 126.</p>
+<h2>Example output</h2>
+<pre class="code" data-lang="text"><span class="ln"> 32:   33:!  34:"  35:#  36:$  37:%  38:&amp;  39:'  40:(  41:)  42:*  43:+  44:,  45:-  46:.  47:/</span><span class="ln"> 48:0  49:1  50:2  51:3  52:4  53:5  54:6  55:7  56:8  57:9  58::  59:;  60:&lt;  61:=  62:&gt;  63:?</span><span class="ln"> 64:@  65:A  66:B  67:C  68:D  69:E  70:F  71:G  72:H  73:I  74:J  75:K  76:L  77:M  78:N  79:O</span><span class="ln"> 80:P  81:Q  82:R  83:S  84:T  85:U  86:V  87:W  88:X  89:Y  90:Z  91:[  92:\  93:]  94:^  95:_</span><span class="ln"> 96:`  97:a  98:b  99:c 100:d 101:e 102:f 103:g 104:h 105:i 106:j 107:k 108:l 109:m 110:n 111:o</span><span class="ln">112:p 113:q 114:r 115:s 116:t 117:u 118:v 119:w 120:x 121:y 122:z 123:{ 124:| 125:} 126:~</span></pre>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">for start in range(32, 127, 16):</span><span class="ln">    print(" ".join(f"{c:3d}:{chr(c)}" for c in range(start, min(start + 16, 127))))</span></pre>
+<p class="runline"><span>cd 40-practice-encoding-and-ciphers/025-ascii-table-printer &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/40-practice-encoding-and-ciphers/025-ascii-table-printer">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/40-practice-encoding-and-ciphers/024-bit-reversal-permutation/"><small>Previous</small><span>Bit Reversal Permutation</span></a><span class="gap"></span></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

@@ -52,10 +52,10 @@
 <p><strong>Problem:</strong> Find the smallest and largest prime factors of a number.</p>
 <p><strong>Idea:</strong> Divide out factors from 2 upwards.</p>
 <h2>Example output</h2>
-<pre class="code" data-lang="text"><span class="ln">84 smallest 2 largest 7</span><span class="ln">97 smallest 97 largest 97</span><span class="ln">600851475 smallest 3 largest 54499</span><span class="ln">1001 smallest 7 largest 13</span></pre>
+<pre class="code" data-lang="text"><span class="ln">84 smallest 2 largest 7</span><span class="ln">97 smallest 97 largest 97</span><span class="ln">600851475143 smallest 71 largest 6857</span><span class="ln">1001 smallest 7 largest 13</span></pre>
 <h2>Code</h2>
 <h3>main.py</h3>
-<pre class="code" data-lang="python"><span class="ln">def factors(n):</span><span class="ln">    f, d = [], 2</span><span class="ln">    while d * d &lt;= n:</span><span class="ln">        while n % d == 0:</span><span class="ln">            f.append(d)</span><span class="ln">            n //= d</span><span class="ln">        d += 1</span><span class="ln">    if n &gt; 1:</span><span class="ln">        f.append(n)</span><span class="ln">    return f</span><span class="ln"></span><span class="ln">for n in (84, 97, 600851475143 // 1000, 1001):</span><span class="ln">    f = factors(n)</span><span class="ln">    print(n, "smallest", f[0], "largest", f[-1])</span></pre>
+<pre class="code" data-lang="python"><span class="ln">def factors(n):</span><span class="ln">    f, d = [], 2</span><span class="ln">    while d * d &lt;= n:</span><span class="ln">        while n % d == 0:</span><span class="ln">            f.append(d)</span><span class="ln">            n //= d</span><span class="ln">        d += 1</span><span class="ln">    if n &gt; 1:</span><span class="ln">        f.append(n)</span><span class="ln">    return f</span><span class="ln"></span><span class="ln">for n in (84, 97, 600851475143, 1001):</span><span class="ln">    f = factors(n)</span><span class="ln">    print(n, "smallest", f[0], "largest", f[-1])</span></pre>
 <p class="runline"><span>cd 24-practice-numbers/039-largest-and-smallest-prime-factor &amp;&amp; python main.py</span></p>
 <p class="actions"><a class="btn" href="../../../#/24-practice-numbers/039-largest-and-smallest-prime-factor">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
 </article>

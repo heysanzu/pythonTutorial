@@ -9,6 +9,6 @@ def factors(n):
         f.append(n)
     return f
 
-for n in (84, 97, 600851475143 // 1000, 1001):
+for n in (84, 97, 600851475143, 1001):
     f = factors(n)
     print(n, "smallest", f[0], "largest", f[-1])

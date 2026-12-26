@@ -52,10 +52,10 @@
 <p><strong>Problem:</strong> Rearrange the digits of a number to form the largest and smallest values.</p>
 <p><strong>Idea:</strong> Sort the digit characters.</p>
 <h2>Example output</h2>
-<pre class="code" data-lang="text"><span class="ln">smallest: 12459</span><span class="ln">largest:  954210</span></pre>
+<pre class="code" data-lang="text"><span class="ln">smallest: 102459</span><span class="ln">largest:  954210</span></pre>
 <h2>Code</h2>
 <h3>main.py</h3>
-<pre class="code" data-lang="python"><span class="ln">n = 405219</span><span class="ln">digits = sorted(str(n))</span><span class="ln">print("smallest:", int("".join(digits)))</span><span class="ln">print("largest: ", int("".join(reversed(digits))))</span></pre>
+<pre class="code" data-lang="python"><span class="ln">n = 405219</span><span class="ln">digits = sorted(str(n))</span><span class="ln">first = next(i for i, d in enumerate(digits) if d != "0")</span><span class="ln">smallest = [digits[first]] + digits[:first] + digits[first + 1:]</span><span class="ln">print("smallest:", int("".join(smallest)))</span><span class="ln">print("largest: ", int("".join(reversed(digits))))</span></pre>
 <p class="runline"><span>cd 25-practice-strings/054-largest-number-from-digits &amp;&amp; python main.py</span></p>
 <p class="actions"><a class="btn" href="../../../#/25-practice-strings/054-largest-number-from-digits">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
 </article>

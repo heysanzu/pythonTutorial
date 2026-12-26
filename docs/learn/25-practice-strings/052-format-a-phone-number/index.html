@@ -52,10 +52,10 @@
 <p><strong>Problem:</strong> Turn ten digits into (123) 456-7890.</p>
 <p><strong>Idea:</strong> Slice the digits and place the punctuation.</p>
 <h2>Example output</h2>
-<pre class="code" data-lang="text"><span class="ln">(629) 926-8018</span><span class="ln">(123) 456-7890</span></pre>
+<pre class="code" data-lang="text"><span class="ln">(987) 654-3210</span><span class="ln">(123) 456-7890</span></pre>
 <h2>Code</h2>
 <h3>main.py</h3>
-<pre class="code" data-lang="python"><span class="ln">def format_phone(digits):</span><span class="ln">    digits = "".join(c for c in digits if c.isdigit())</span><span class="ln">    return f"({digits[:3]}) {digits[3:6]}-{digits[6:]}"</span><span class="ln"></span><span class="ln">print(format_phone("6299268018"))</span><span class="ln">print(format_phone("123-456-7890"))</span></pre>
+<pre class="code" data-lang="python"><span class="ln">def format_phone(digits):</span><span class="ln">    digits = "".join(c for c in digits if c.isdigit())</span><span class="ln">    return f"({digits[:3]}) {digits[3:6]}-{digits[6:]}"</span><span class="ln"></span><span class="ln">print(format_phone("9876543210"))</span><span class="ln">print(format_phone("123-456-7890"))</span></pre>
 <p class="runline"><span>cd 25-practice-strings/052-format-a-phone-number &amp;&amp; python main.py</span></p>
 <p class="actions"><a class="btn" href="../../../#/25-practice-strings/052-format-a-phone-number">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
 </article>

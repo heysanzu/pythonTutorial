@@ -24,12 +24,13 @@ Learn Python from your first `print()` to machine learning. Every topic is one f
 | [`08-machine-learning`](08-machine-learning) | regression, classification, clustering, evaluation, neural network, NLP, PCA, saving models |
 | [`09-projects`](09-projects) | to-do app, guessing game, password generator, tic-tac-toe, expense tracker, quiz |
 | [`10-algorithms`](10-algorithms) | binary search, linked list, stack and queue, graphs, dynamic programming, backtracking |
-| [`11-practice`](11-practice) | practice programs, 10 new ones published every day |
+| [`11-practice`](11-practice) | 155 practice programs, the first ones published, new ones added daily |
 | [`12-interview-questions`](12-interview-questions) | interview questions with answers and coding round problems |
 | [`13-viva-questions`](13-viva-questions) | short viva questions for each part of the course |
 | [`14-flowcharts`](14-flowcharts) | flowcharts with algorithm steps and code |
 | [`15-design`](15-design) | UML, ER and sequence diagrams, SOLID, design patterns, system design |
 | [`16-cheat-sheets`](16-cheat-sheets) | quick reference sheets: syntax, strings, collections, OOP, NumPy, pandas, scikit-learn, Git, Big O |
+| `20` to `40` practice folders | **857 more practice programs** in 21 themed folders: geometry, science, money, unit conversions, number theory, strings, lists, dictionaries and sets, patterns, recursion, sorting and searching, data structures, matrices, dates, bit tricks, OOP, files and data, puzzles and dynamic programming, standard library, maths and statistics, encoding and ciphers |
 
 The full list of topics is in [`COURSE.md`](COURSE.md), generated automatically.
 
@@ -70,7 +71,7 @@ docs/                     the website (HTML, CSS, JavaScript)
 .github/workflows/        deploy, daily release and news updates
 ```
 
-- **Daily programs:** every day at 03:30 UTC a workflow moves the next 10 folders from `queue/` into `11-practice/` and redeploys the site.
+- **Daily programs:** every day at 03:30 UTC a workflow moves the next 10 folders from `queue/` into `11-practice/` and redeploys the site. If the queue runs low and the repository has an `ANTHROPIC_API_KEY` secret, `scripts/generate_daily.py` writes new programs first, tests each one (it must run, print something, and give the same output twice) and then adds them to the queue.
 - **News:** a workflow refreshes `docs/news.json` every 6 hours.
 - **Add your own program:** create `queue/NNN-name/` with a `README.md` (first line is the title) and a `main.py`. Details are in [`queue/README.md`](queue/README.md).
 

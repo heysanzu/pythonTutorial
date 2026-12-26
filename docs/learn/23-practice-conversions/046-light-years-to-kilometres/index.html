@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Light Years to Kilometres | Python Tutorial</title>
-<meta name="description" content="Light Years to Kilometres: Write a program to find the light years to kilometres. Learn it step by step with explanations and runnable Python code.">
+<meta name="description" content="Light Years to Kilometres: Convert distances in light years to kilometres. Learn it step by step with explanations and runnable Python code.">
 <link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/23-practice-conversions/046-light-years-to-kilometres/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="@heysanzu">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Python Tutorial">
 <meta property="og:title" content="Light Years to Kilometres | Python Tutorial">
-<meta property="og:description" content="Light Years to Kilometres: Write a program to find the light years to kilometres. Learn it step by step with explanations and runnable Python code.">
+<meta property="og:description" content="Light Years to Kilometres: Convert distances in light years to kilometres. Learn it step by step with explanations and runnable Python code.">
 <meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/23-practice-conversions/046-light-years-to-kilometres/">
 <meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -25,10 +25,10 @@
 <meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Light Years to Kilometres | Python Tutorial">
-<meta name="twitter:description" content="Light Years to Kilometres: Write a program to find the light years to kilometres. Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:description" content="Light Years to Kilometres: Convert distances in light years to kilometres. Learn it step by step with explanations and runnable Python code.">
 <meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
 <link rel="stylesheet" href="../../../css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Conversions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Light Years to Kilometres", "item": "https://heysanzu.github.io/pythonTutorial/learn/23-practice-conversions/046-light-years-to-kilometres/"}]}, {"@type": "TechArticle", "headline": "Light Years to Kilometres", "description": "Light Years to Kilometres: Write a program to find the light years to kilometres. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/23-practice-conversions/046-light-years-to-kilometres/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Practice Conversions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Light Years to Kilometres", "item": "https://heysanzu.github.io/pythonTutorial/learn/23-practice-conversions/046-light-years-to-kilometres/"}]}, {"@type": "TechArticle", "headline": "Light Years to Kilometres", "description": "Light Years to Kilometres: Convert distances in light years to kilometres. Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/23-practice-conversions/046-light-years-to-kilometres/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
 
 </head>
 <body>
@@ -49,13 +49,13 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Practice Conversions</nav>
 <article class="prose">
 <h1>Light Years to Kilometres</h1>
-<p><strong>Problem:</strong> Write a program to find the light years to kilometres.</p>
-<p><strong>Idea:</strong> One light year is about 9.461 trillion kilometres. The result is shown in trillions.</p>
+<p><strong>Problem:</strong> Convert distances in light years to kilometres.</p>
+<p><strong>Idea:</strong> One light year is about 9.461 trillion kilometres, so the answers use scientific notation.</p>
 <h2>Example output</h2>
-<pre class="code" data-lang="text"><span class="ln">light_years=1 -&gt; 9.46</span><span class="ln">light_years=4.37 -&gt; 41.34</span><span class="ln">light_years=100 -&gt; 946.10</span></pre>
+<pre class="code" data-lang="text"><span class="ln">one light year: 9.461e+12 km</span><span class="ln">Proxima Centauri: 4.011e+13 km</span><span class="ln">Sirius: 8.136e+13 km</span><span class="ln">Andromeda galaxy: 2.365e+19 km</span></pre>
 <h2>Code</h2>
 <h3>main.py</h3>
-<pre class="code" data-lang="python"><span class="ln">def light_years_to_kilometres(light_years):</span><span class="ln">    return light_years * 9.461e12 / 1e12</span><span class="ln"></span><span class="ln">for light_years in [1, 4.37, 100]:</span><span class="ln">    print(f"light_years={light_years} -&gt; {light_years_to_kilometres(light_years):.2f}")</span></pre>
+<pre class="code" data-lang="python"><span class="ln">KM_PER_LIGHT_YEAR = 9.4607e12</span><span class="ln"></span><span class="ln">def light_years_to_km(ly):</span><span class="ln">    return ly * KM_PER_LIGHT_YEAR</span><span class="ln"></span><span class="ln">for name, ly in (("one light year", 1), ("Proxima Centauri", 4.24), ("Sirius", 8.6), ("Andromeda galaxy", 2.5e6)):</span><span class="ln">    print(f"{name}: {light_years_to_km(ly):.3e} km")</span></pre>
 <p class="runline"><span>cd 23-practice-conversions/046-light-years-to-kilometres &amp;&amp; python main.py</span></p>
 <p class="actions"><a class="btn" href="../../../#/23-practice-conversions/046-light-years-to-kilometres">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
 </article>

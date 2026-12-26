@@ -1,0 +1,12 @@
+class Settings:
+    _instance = None
+
+    def __new__(cls):
+        if cls._instance is None:
+            cls._instance = super().__new__(cls)
+            cls._instance.values = {}
+        return cls._instance
+
+a, b = Settings(), Settings()
+a.values["theme"] = "dark"
+print(a is b, b.values)

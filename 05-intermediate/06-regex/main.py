@@ -1,6 +1,6 @@
 import re
 
-text = "Call 6299268018 or 9876543210. Mail: user@example.com"
+text = "Call 9876543210 or 9123456780. Mail: user@example.com"
 
 print(re.findall(r"\d{10}", text))
 

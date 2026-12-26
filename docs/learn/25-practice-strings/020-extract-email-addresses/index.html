@@ -52,10 +52,10 @@
 <p><strong>Problem:</strong> Find all email addresses in a block of text.</p>
 <p><strong>Idea:</strong> A simple regular expression matches most addresses.</p>
 <h2>Example output</h2>
-<pre class="code" data-lang="text"><span class="ln">['sam@example.com', 'support@python.org.']</span></pre>
+<pre class="code" data-lang="text"><span class="ln">['sam@example.com', 'support@python.org']</span></pre>
 <h2>Code</h2>
 <h3>main.py</h3>
-<pre class="code" data-lang="python"><span class="ln">import re</span><span class="ln"></span><span class="ln">text = "Contact sam@example.com or support@python.org. Not an email: user@."</span><span class="ln">print(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text))</span></pre>
+<pre class="code" data-lang="python"><span class="ln">import re</span><span class="ln"></span><span class="ln">text = "Contact sam@example.com or support@python.org. Not an email: user@."</span><span class="ln">print(re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", text))</span></pre>
 <p class="runline"><span>cd 25-practice-strings/020-extract-email-addresses &amp;&amp; python main.py</span></p>
 <p class="actions"><a class="btn" href="../../../#/25-practice-strings/020-extract-email-addresses">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
 </article>

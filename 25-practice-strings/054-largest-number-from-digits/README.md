@@ -6,6 +6,6 @@
 
 ## Example output
 ```text
-smallest: 12459
+smallest: 102459
 largest:  954210
 ```

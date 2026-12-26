@@ -8,6 +8,6 @@
 ```text
 84 smallest 2 largest 7
 97 smallest 97 largest 97
-600851475 smallest 3 largest 54499
+600851475143 smallest 71 largest 6857
 1001 smallest 7 largest 13
 ```
