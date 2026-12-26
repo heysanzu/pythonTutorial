@@ -184,6 +184,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 58. [Reverse the Words](11-practice/058-reverse-words)
 59. [Character Frequency Histogram](11-practice/059-character-frequency-histogram)
 60. [Count Uppercase and Lowercase Letters](11-practice/060-count-upper-and-lower)
+61. [Remove Vowels](11-practice/061-remove-vowels)
+62. [Isogram Check](11-practice/062-isogram-check)
+63. [Swap Case by Hand](11-practice/063-swap-case)
+64. [String Rotation Check](11-practice/064-string-rotation-check)
+65. [Most Common Character](11-practice/065-most-common-character)
+66. [Sum of a List Without sum()](11-practice/066-sum-without-sum)
+67. [Average and Median](11-practice/067-average-and-median)
+68. [Minimum and Maximum Without min()/max()](11-practice/068-min-max-manual)
+69. [Flatten a Nested List](11-practice/069-flatten-nested-list)
+70. [Split a List into Chunks](11-practice/070-chunk-a-list)
 
 ### 12 Interview Questions
 

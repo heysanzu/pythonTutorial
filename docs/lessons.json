@@ -926,6 +926,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "061-remove-vowels",
+        "title": "Remove Vowels",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "062-isogram-check",
+        "title": "Isogram Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "063-swap-case",
+        "title": "Swap Case by Hand",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "064-string-rotation-check",
+        "title": "String Rotation Check",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "065-most-common-character",
+        "title": "Most Common Character",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "066-sum-without-sum",
+        "title": "Sum of a List Without sum()",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "067-average-and-median",
+        "title": "Average and Median",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "068-min-max-manual",
+        "title": "Minimum and Maximum Without min()/max()",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "069-flatten-nested-list",
+        "title": "Flatten a Nested List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "070-chunk-a-list",
+        "title": "Split a List into Chunks",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
