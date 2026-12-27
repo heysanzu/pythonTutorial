@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-27T05:37:31+00:00",
+ "updated": "2026-12-27T13:06:48+00:00",
  "items": [
+  {
+   "title": "Quiz: SimPy: Simulating Real-World Processes With Python",
+   "link": "https://realpython.com/quizzes/simpy-simulating-with-python/",
+   "source": "Real Python",
+   "date": "2026-12-27T12:00:00+00:00",
+   "summary": "Test your SimPy skills. Model resources, processes, and arrivals in Python, then tune the parameters to cut wait times in a simulated system."
+  },
   {
    "title": "Anarcat: Unbricking a Fiio Echo Mini",
    "link": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
@@ -16,11 +23,74 @@
    "summary": "What’s new in 9.2.0? Fix duplicate release history heading Prepare 9.2.0 release fix: update release instructions Check the spelling of bold, italic and link text..."
   },
   {
+   "title": "Using and Creating Global Variables in Your Python Functions",
+   "link": "https://realpython.com/python-use-global-variable-in-function/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "Learn how to use Python global variables inside functions with the global keyword and globals(), and when to replace them with cleaner alternatives."
+  },
+  {
+   "title": "Using Python datetime to Work With Dates and Times",
+   "link": "https://realpython.com/python-datetime/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "Work with dates and times in Python using datetime, manage time zones and daylight saving time, and do accurate arithmetic on dates."
+  },
+  {
+   "title": "Python Thread Safety: Using a Lock and Other Techniques",
+   "link": "https://realpython.com/python-thread-lock/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "Use a Python thread lock to prevent race conditions, then explore RLock, semaphores, events, conditions, and barriers to make your code thread-safe."
+  },
+  {
+   "title": "Python's exec(): Execute Dynamically Generated Code",
+   "link": "https://realpython.com/python-exec/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "In this tutorial, you'll learn how to use Python's built-in exec() function to execute code that comes as either a string or a compiled code object."
+  },
+  {
+   "title": "Choosing the Best Coding Font for Programming",
+   "link": "https://realpython.com/coding-font/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "Find the best coding font for Python programming. Compare twenty-seven free monospace fonts, learn which characters matter, and install your favorite."
+  },
+  {
    "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
    "link": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/",
    "source": "Real Python",
    "date": "2026-12-26T14:00:00+00:00",
    "summary": "Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+   "title": "How to Download Files From URLs With Python",
+   "link": "https://realpython.com/python-download-file-from-url/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "Use Python to download a file from a URL with urllib or requests, stream large files in chunks, and fetch several at once with threads or aiohttp."
+  },
+  {
+   "title": "Python Closures: Common Use Cases and Examples",
+   "link": "https://realpython.com/python-closure/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "Learn how Python closures work and how to use them to create decorators, factory functions, and stateful functions that remember data between calls."
+  },
+  {
+   "title": "What Are Python Asterisk and Slash Special Parameters For?",
+   "link": "https://realpython.com/python-asterisk-and-slash-special-parameters/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "Learn how the Python asterisk and slash special parameters let you define functions that accept positional-only or keyword-only arguments."
+  },
+  {
+   "title": "How to Read Python Input as Integers",
+   "link": "https://realpython.com/python-input-integer/",
+   "source": "Real Python",
+   "date": "2026-12-26T14:00:00+00:00",
+   "summary": "Convert Python input to an integer, handle invalid entries with try and except, and build a reusable get_integer() function around input()."
   },
   {
    "title": "The No Title® Tech Blog: Just updated - Optimize Images v2.3.0",
@@ -37,81 +107,11 @@
    "summary": "Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments."
   },
   {
-   "title": "Quiz: 13 Project Ideas for Intermediate Python Developers",
-   "link": "https://realpython.com/quizzes/intermediate-python-project-ideas/",
-   "source": "Real Python",
-   "date": "2026-12-26T12:00:00+00:00",
-   "summary": "Test your grasp of Python project ideas for intermediate developers, from web and GUI apps to command-line tools and the libraries behind them."
-  },
-  {
    "title": "CodersLegacy: GLIBC_2.34 Not Found: Fix It for Python Apps and PyInstaller",
    "link": "https://coderslegacy.com/glibc-2-34-not-found/",
    "source": "Planet Python",
    "date": "2026-12-26T09:09:38+00:00",
    "summary": "Your program, or the app you froze with PyInstaller, runs fine on your machine. Copy it to a server or an older Linux box and it dies before printing a thing, with..."
-  },
-  {
-   "title": "Build a JavaScript Front End for a Flask API",
-   "link": "https://realpython.com/flask-javascript-frontend-for-rest-api/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "Build a Flask JavaScript front end for your REST API. Create an interactive single-page web app with HTML, CSS, and Ajax requests, step by step."
-  },
-  {
-   "title": "How to Move a Django Model to Another App",
-   "link": "https://realpython.com/move-django-model/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "Learn how to move a Django model from one app to another with migrations. Explore three techniques and how to pick the best one for your project."
-  },
-  {
-   "title": "Sorting Algorithms in Python",
-   "link": "https://realpython.com/sorting-algorithms-python/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "Learn five sorting algorithms in Python, from bubble sort to Timsort, and see how Big O notation and recursion shape their performance."
-  },
-  {
-   "title": "Python Sequences: A Comprehensive Guide",
-   "link": "https://realpython.com/python-sequences/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "Learn what makes an object a Python sequence, which operations and special methods sequences share, and how to create your own user-defined sequences."
-  },
-  {
-   "title": "Python's unittest: Writing Unit Tests for Your Code",
-   "link": "https://realpython.com/python-unittest/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "Learn to use the Python unittest framework to write and run unit tests for your code with test cases, fixtures, test suites, and assert methods."
-  },
-  {
-   "title": "Anthropic's New AI Models Can Break Apps Built on Old Models",
-   "link": "https://realpython.com/ai-news-weekly-2026-12-25/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "Real Python's weekly AI news for December 19–25, 2026, explained in plain language: New Claude Models, a Hidden Password Stealer, and Gemini Helium."
-  },
-  {
-   "title": "How to Format Floats Within F-Strings in Python",
-   "link": "https://realpython.com/how-to-python-f-string-format-float/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "In this tutorial, you'll learn how to use Python format specifiers within an f-string to allow you to neatly format a float to your required precision."
-  },
-  {
-   "title": "Python Stacks, Queues, and Priority Queues in Practice",
-   "link": "https://realpython.com/queue-in-python/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "Learn how to build a queue in Python, choose between FIFO, LIFO, and priority queues, and use thread-safe, async, and distributed queues."
-  },
-  {
-   "title": "Python's Magic Methods: Leverage Their Power in Your Classes",
-   "link": "https://realpython.com/python-magic-methods/",
-   "source": "Real Python",
-   "date": "2026-12-25T14:00:00+00:00",
-   "summary": "Learn what Python magic methods are and how to use them to customize your classes, from object creation and operator overloading to context managers."
   },
   {
    "title": "LernerPython blog, from Reuven Lerner: Python decorators: Wrapping a function to modify its output",
@@ -441,90 +441,6 @@
    "source": "Python Insider",
    "date": "2026-09-30T12:00:11+00:00",
    "summary": "The 2026 Python Language Summit was hosted in Kraków, Poland as part of EuroPython 2026. There were 15 talks covering free-threading, Rust, garbage collection, type..."
-  },
-  {
-   "title": "Detecting LLM-Generated Texts with “Classical” Machine Learning",
-   "link": "https://blog.lyc8503.net/en/post/llm-classifier/",
-   "source": "Hacker News: ML",
-   "date": "2026-07-16T16:41:37+00:00",
-   "summary": "Article URL: https://blog.lyc8503.net/en/post/llm-classifier/ Comments URL: https://news.ycombinator.com/item?id=48936880 Points: 248 # Comments: 177"
-  },
-  {
-   "title": "Zen and the Art of Machine Learning Research",
-   "link": "https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning",
-   "source": "Hacker News: ML",
-   "date": "2026-06-16T00:45:50+00:00",
-   "summary": "Article URL: https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning Comments URL: https://news.ycombinator.com/item?id=48549118 Points: 289 # Comments: 104"
-  },
-  {
-   "title": "Ultrafast machine learning on FPGAs via Kolmogorov-Arnold Networks",
-   "link": "https://aarushgupta.io/posts/kan-fpga/",
-   "source": "Hacker News: ML",
-   "date": "2026-06-09T19:21:45+00:00",
-   "summary": "https://web.archive.org/web/20260609200156/https://aarushgup... Comments URL: https://news.ycombinator.com/item?id=48466277 Points: 283 # Comments: 52"
-  },
-  {
-   "title": "A Visual Introduction to Machine Learning (2015)",
-   "link": "https://r2d3.us/visual-intro-to-machine-learning-part-1/",
-   "source": "Hacker News: ML",
-   "date": "2026-03-15T10:47:35+00:00",
-   "summary": "Article URL: https://r2d3.us/visual-intro-to-machine-learning-part-1/ Comments URL: https://news.ycombinator.com/item?id=47386116 Points: 399 # Comments: 30"
-  },
-  {
-   "title": "TikTok has turned culture into a feedback loop of impulse and machine learning",
-   "link": "https://www.thenexus.media/tiktok-won-now-everything-is-60-seconds/",
-   "source": "Hacker News: ML",
-   "date": "2025-09-10T16:08:39+00:00",
-   "summary": "Article URL: https://www.thenexus.media/tiktok-won-now-everything-is-60-seconds/ Comments URL: https://news.ycombinator.com/item?id=45199760 Points: 295 # Comments: 213"
-  },
-  {
-   "title": "Important machine learning equations",
-   "link": "https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/",
-   "source": "Hacker News: ML",
-   "date": "2025-08-28T11:38:44+00:00",
-   "summary": "Article URL: https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/ Comments URL: https://news.ycombinator.com/item?id=45050931 Points: 302 # Comments: 34"
-  },
-  {
-   "title": "Dyna – Logic Programming for Machine Learning",
-   "link": "https://dyna.org/",
-   "source": "Hacker News: ML",
-   "date": "2025-08-16T19:50:15+00:00",
-   "summary": "Article URL: https://dyna.org/ Comments URL: https://news.ycombinator.com/item?id=44926414 Points: 163 # Comments: 21"
-  },
-  {
-   "title": "I counted all of the yurts in Mongolia using machine learning",
-   "link": "https://monroeclinton.com/counting-all-yurts-in-mongolia/",
-   "source": "Hacker News: ML",
-   "date": "2025-06-18T07:58:18+00:00",
-   "summary": "Article URL: https://monroeclinton.com/counting-all-yurts-in-mongolia/ Comments URL: https://news.ycombinator.com/item?id=44307629 Points: 250 # Comments: 97"
-  },
-  {
-   "title": "Understanding Machine Learning: From Theory to Algorithms",
-   "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
-   "source": "Hacker News: ML",
-   "date": "2025-04-04T18:25:23+00:00",
-   "summary": "Article URL: https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html Comments URL: https://news.ycombinator.com/item?id=43586073 Points: 449 # Comments..."
-  },
-  {
-   "title": "Matrix Calculus (For Machine Learning and Beyond)",
-   "link": "https://arxiv.org/abs/2501.14787",
-   "source": "Hacker News: ML",
-   "date": "2025-03-29T20:00:33+00:00",
-   "summary": "Article URL: https://arxiv.org/abs/2501.14787 Comments URL: https://news.ycombinator.com/item?id=43518220 Points: 183 # Comments: 30"
-  },
-  {
-   "title": "Pen and Paper Exercises in Machine Learning (2022)",
-   "link": "https://arxiv.org/abs/2206.13446",
-   "source": "Hacker News: ML",
-   "date": "2025-03-21T20:07:12+00:00",
-   "summary": "Article URL: https://arxiv.org/abs/2206.13446 Comments URL: https://news.ycombinator.com/item?id=43440267 Points: 413 # Comments: 58"
-  },
-  {
-   "title": "Finding Signal in the Noise: Machine Learning and the Markets (Jane Street)",
-   "link": "https://signalsandthreads.com/finding-signal-in-the-noise/",
-   "source": "Hacker News: ML",
-   "date": "2025-03-14T11:10:12+00:00",
-   "summary": "Article URL: https://signalsandthreads.com/finding-signal-in-the-noise/ Comments URL: https://news.ycombinator.com/item?id=43361440 Points: 185 # Comments: 146"
   }
  ]
 }
