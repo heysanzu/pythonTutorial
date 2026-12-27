@@ -1591,6 +1591,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "156-regex-match-search-and-fullmatch",
+        "title": "Regex Match Search and Fullmatch",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "157-regex-groups-and-named-groups",
+        "title": "Regex Groups and Named Groups",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "158-regex-greedy-versus-lazy",
+        "title": "Regex Greedy versus Lazy",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "159-regex-substitution-with-functions",
+        "title": "Regex Substitution with Functions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "160-regex-validate-indian-pin-codes",
+        "title": "Regex Validate Indian PIN Codes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "161-regex-validate-phone-numbers",
+        "title": "Regex Validate Phone Numbers",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "162-regex-extract-hashtags-and-mentions",
+        "title": "Regex Extract Hashtags and Mentions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "163-regex-parse-log-lines",
+        "title": "Regex Parse Log Lines",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "164-regex-split-on-multiple-separators",
+        "title": "Regex Split on Multiple Separators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "165-regex-find-repeated-words",
+        "title": "Regex Find Repeated Words",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },

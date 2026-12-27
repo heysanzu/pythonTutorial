@@ -279,6 +279,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 153. [Leetspeak Converter](11-practice/153-leetspeak)
 154. [Tic-Tac-Toe Winner Check](11-practice/154-tic-tac-toe-winner)
 155. [Bingo Card Generator](11-practice/155-bingo-card)
+156. [Regex Match Search and Fullmatch](11-practice/156-regex-match-search-and-fullmatch)
+157. [Regex Groups and Named Groups](11-practice/157-regex-groups-and-named-groups)
+158. [Regex Greedy versus Lazy](11-practice/158-regex-greedy-versus-lazy)
+159. [Regex Substitution with Functions](11-practice/159-regex-substitution-with-functions)
+160. [Regex Validate Indian PIN Codes](11-practice/160-regex-validate-indian-pin-codes)
+161. [Regex Validate Phone Numbers](11-practice/161-regex-validate-phone-numbers)
+162. [Regex Extract Hashtags and Mentions](11-practice/162-regex-extract-hashtags-and-mentions)
+163. [Regex Parse Log Lines](11-practice/163-regex-parse-log-lines)
+164. [Regex Split on Multiple Separators](11-practice/164-regex-split-on-multiple-separators)
+165. [Regex Find Repeated Words](11-practice/165-regex-find-repeated-words)
 
 ### 12 Interview Questions
 
