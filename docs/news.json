@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-26T21:44:23+00:00",
+ "updated": "2026-12-27T05:37:31+00:00",
  "items": [
+  {
+   "title": "Anarcat: Unbricking a Fiio Echo Mini",
+   "link": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
+   "source": "Planet Python",
+   "date": "2026-12-27T04:04:26+00:00",
+   "summary": "I somehow managed to brick my music player, a Fiio Echo Mini . How it failed I did nothing special, at least as far as I can tell. I tried to upgrade from 2.5.0 to 5.1.0..."
+  },
+  {
+   "title": "Doug Hellmann: sphinxcontrib-spelling 9.2.0",
+   "link": "https://doughellmann.com/releases/sphinxcontrib-spelling-9-2-0/",
+   "source": "Planet Python",
+   "date": "2026-12-26T22:27:35+00:00",
+   "summary": "What’s new in 9.2.0? Fix duplicate release history heading Prepare 9.2.0 release fix: update release instructions Check the spelling of bold, italic and link text..."
+  },
   {
    "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
    "link": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/",
@@ -161,13 +175,6 @@
    "source": "PyCoder's Weekly",
    "date": "2026-12-22T19:30:00+00:00",
    "summary": "#766 – DECEMBER 22, 2026 View in Browser » A Real-Time Chat in Django, Without Channels Working with WebSockets in Django has always been a bit cumbersome. You need..."
-  },
-  {
-   "title": "Doug Hellmann: sphinxcontrib-spelling 9.1.0",
-   "link": "https://doughellmann.com/releases/sphinxcontrib-spelling-9-1-0/",
-   "source": "Planet Python",
-   "date": "2026-12-22T16:48:10+00:00",
-   "summary": "What’s new in 9.1.0? Prepare 9.1.0 release notes Support multiple spelling languages Fix spelling in identifier documentation Add release note for identifier spelling..."
   },
   {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -434,6 +441,90 @@
    "source": "Python Insider",
    "date": "2026-09-30T12:00:11+00:00",
    "summary": "The 2026 Python Language Summit was hosted in Kraków, Poland as part of EuroPython 2026. There were 15 talks covering free-threading, Rust, garbage collection, type..."
+  },
+  {
+   "title": "Detecting LLM-Generated Texts with “Classical” Machine Learning",
+   "link": "https://blog.lyc8503.net/en/post/llm-classifier/",
+   "source": "Hacker News: ML",
+   "date": "2026-07-16T16:41:37+00:00",
+   "summary": "Article URL: https://blog.lyc8503.net/en/post/llm-classifier/ Comments URL: https://news.ycombinator.com/item?id=48936880 Points: 248 # Comments: 177"
+  },
+  {
+   "title": "Zen and the Art of Machine Learning Research",
+   "link": "https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning",
+   "source": "Hacker News: ML",
+   "date": "2026-06-16T00:45:50+00:00",
+   "summary": "Article URL: https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning Comments URL: https://news.ycombinator.com/item?id=48549118 Points: 289 # Comments: 104"
+  },
+  {
+   "title": "Ultrafast machine learning on FPGAs via Kolmogorov-Arnold Networks",
+   "link": "https://aarushgupta.io/posts/kan-fpga/",
+   "source": "Hacker News: ML",
+   "date": "2026-06-09T19:21:45+00:00",
+   "summary": "https://web.archive.org/web/20260609200156/https://aarushgup... Comments URL: https://news.ycombinator.com/item?id=48466277 Points: 283 # Comments: 52"
+  },
+  {
+   "title": "A Visual Introduction to Machine Learning (2015)",
+   "link": "https://r2d3.us/visual-intro-to-machine-learning-part-1/",
+   "source": "Hacker News: ML",
+   "date": "2026-03-15T10:47:35+00:00",
+   "summary": "Article URL: https://r2d3.us/visual-intro-to-machine-learning-part-1/ Comments URL: https://news.ycombinator.com/item?id=47386116 Points: 399 # Comments: 30"
+  },
+  {
+   "title": "TikTok has turned culture into a feedback loop of impulse and machine learning",
+   "link": "https://www.thenexus.media/tiktok-won-now-everything-is-60-seconds/",
+   "source": "Hacker News: ML",
+   "date": "2025-09-10T16:08:39+00:00",
+   "summary": "Article URL: https://www.thenexus.media/tiktok-won-now-everything-is-60-seconds/ Comments URL: https://news.ycombinator.com/item?id=45199760 Points: 295 # Comments: 213"
+  },
+  {
+   "title": "Important machine learning equations",
+   "link": "https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/",
+   "source": "Hacker News: ML",
+   "date": "2025-08-28T11:38:44+00:00",
+   "summary": "Article URL: https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/ Comments URL: https://news.ycombinator.com/item?id=45050931 Points: 302 # Comments: 34"
+  },
+  {
+   "title": "Dyna – Logic Programming for Machine Learning",
+   "link": "https://dyna.org/",
+   "source": "Hacker News: ML",
+   "date": "2025-08-16T19:50:15+00:00",
+   "summary": "Article URL: https://dyna.org/ Comments URL: https://news.ycombinator.com/item?id=44926414 Points: 163 # Comments: 21"
+  },
+  {
+   "title": "I counted all of the yurts in Mongolia using machine learning",
+   "link": "https://monroeclinton.com/counting-all-yurts-in-mongolia/",
+   "source": "Hacker News: ML",
+   "date": "2025-06-18T07:58:18+00:00",
+   "summary": "Article URL: https://monroeclinton.com/counting-all-yurts-in-mongolia/ Comments URL: https://news.ycombinator.com/item?id=44307629 Points: 250 # Comments: 97"
+  },
+  {
+   "title": "Understanding Machine Learning: From Theory to Algorithms",
+   "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
+   "source": "Hacker News: ML",
+   "date": "2025-04-04T18:25:23+00:00",
+   "summary": "Article URL: https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html Comments URL: https://news.ycombinator.com/item?id=43586073 Points: 449 # Comments..."
+  },
+  {
+   "title": "Matrix Calculus (For Machine Learning and Beyond)",
+   "link": "https://arxiv.org/abs/2501.14787",
+   "source": "Hacker News: ML",
+   "date": "2025-03-29T20:00:33+00:00",
+   "summary": "Article URL: https://arxiv.org/abs/2501.14787 Comments URL: https://news.ycombinator.com/item?id=43518220 Points: 183 # Comments: 30"
+  },
+  {
+   "title": "Pen and Paper Exercises in Machine Learning (2022)",
+   "link": "https://arxiv.org/abs/2206.13446",
+   "source": "Hacker News: ML",
+   "date": "2025-03-21T20:07:12+00:00",
+   "summary": "Article URL: https://arxiv.org/abs/2206.13446 Comments URL: https://news.ycombinator.com/item?id=43440267 Points: 413 # Comments: 58"
+  },
+  {
+   "title": "Finding Signal in the Noise: Machine Learning and the Markets (Jane Street)",
+   "link": "https://signalsandthreads.com/finding-signal-in-the-noise/",
+   "source": "Hacker News: ML",
+   "date": "2025-03-14T11:10:12+00:00",
+   "summary": "Article URL: https://signalsandthreads.com/finding-signal-in-the-noise/ Comments URL: https://news.ycombinator.com/item?id=43361440 Points: 185 # Comments: 146"
   }
  ]
 }
