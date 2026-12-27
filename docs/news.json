@@ -1,12 +1,103 @@
 {
- "updated": "2026-12-27T13:06:48+00:00",
+ "updated": "2026-12-27T22:11:12+00:00",
  "items": [
+  {
+   "title": "Brett Cannon: Moving from Mullvad VPN to Proton VPN",
+   "link": "https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/",
+   "source": "Planet Python",
+   "date": "2026-12-27T21:31:30+00:00",
+   "summary": "In 2026, it came to light that one of the two co-owners of Mullvad VPN was the main sponsor of a right-wing political party in Sweden . Not only do the politics of the..."
+  },
+  {
+   "title": "Ned Batchelder: Skipping macOS in CI",
+   "link": "https://nedbatchelder.com/blog/202612/skipping_macos_in_ci",
+   "source": "Planet Python",
+   "date": "2026-12-27T14:12:15+00:00",
+   "summary": "Recently GitHub’s continuous integration (CI) has been annoying: macOS jobs wait forever and then are cancelled because there aren’t enough runners available. Every pull..."
+  },
+  {
+   "title": "Exploring HTTPS With Python",
+   "link": "https://realpython.com/python-https/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority."
+  },
+  {
+   "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
+   "link": "https://realpython.com/mcp-vs-api/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself."
+  },
+  {
+   "title": "How to Build a Python GUI Application With wxPython",
+   "link": "https://realpython.com/python-gui-with-wxpython/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application."
+  },
+  {
+   "title": "Plot With pandas: Python Data Visualization for Beginners",
+   "link": "https://realpython.com/pandas-plot-python/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "Create a pandas plot to explore your data. Learn which plot types pandas offers and when to use histograms, scatter plots, bar charts, and pie plots."
+  },
+  {
+   "title": "Flask Project Structure: Build a Scalable Web App",
+   "link": "https://realpython.com/flask-project/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "Set up a scalable Flask project structure for your Python web app using packages, an application factory, blueprints, and Jinja templates."
+  },
+  {
+   "title": "Build a Platform Game in Python With Arcade",
+   "link": "https://realpython.com/platformer-python-arcade/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "Build a platform game with the Python arcade library. You'll design levels, source game assets, and add advanced features like enemies and joysticks."
+  },
+  {
+   "title": "Emacs: The Best Python Editor?",
+   "link": "https://realpython.com/emacs-the-best-python-editor/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "Install and configure Emacs for Python development, then write, run, test, and debug your Python code without leaving the editor."
+  },
+  {
+   "title": "Python AI: How to Build a Neural Network & Make Predictions",
+   "link": "https://realpython.com/python-ai-neural-network/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "Build a Python neural network from scratch as an introduction to AI. Train it on a dataset and use it to make accurate predictions."
+  },
+  {
+   "title": "Generative Adversarial Networks: Build Your First Models",
+   "link": "https://realpython.com/generative-adversarial-networks/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "Learn how generative adversarial networks work, then build your first GAN models in PyTorch, from a toy 2D example to handwritten digit images."
+  },
+  {
+   "title": "Python Polars: A Lightning-Fast DataFrame Library",
+   "link": "https://realpython.com/polars-python/",
+   "source": "Real Python",
+   "date": "2026-12-27T14:00:00+00:00",
+   "summary": "Learn how Polars, a lightning-fast DataFrame library for Python, uses expressions, contexts, and lazy queries to process large datasets."
+  },
   {
    "title": "Quiz: SimPy: Simulating Real-World Processes With Python",
    "link": "https://realpython.com/quizzes/simpy-simulating-with-python/",
    "source": "Real Python",
    "date": "2026-12-27T12:00:00+00:00",
    "summary": "Test your SimPy skills. Model resources, processes, and arrivals in Python, then tune the parameters to cut wait times in a simulated system."
+  },
+  {
+   "title": "Quiz: Emacs: The Best Python Editor?",
+   "link": "https://realpython.com/quizzes/emacs-the-best-python-editor/",
+   "source": "Real Python",
+   "date": "2026-12-27T12:00:00+00:00",
+   "summary": "Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor."
   },
   {
    "title": "Anarcat: Unbricking a Fiio Echo Mini",
@@ -16,6 +107,20 @@
    "summary": "I somehow managed to brick my music player, a Fiio Echo Mini . How it failed I did nothing special, at least as far as I can tell. I tried to upgrade from 2.5.0 to 5.1.0..."
   },
   {
+   "title": "Modernising speed.python.org",
+   "link": "https://blog.python.org/2026/12/spe-refresh/",
+   "source": "Python Insider",
+   "date": "2026-12-27T00:00:00+00:00",
+   "summary": "What happened to the benchmark results on the Python Speed Center homepage?"
+  },
+  {
+   "title": "Armin Ronacher: Endings and Beginnings",
+   "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+   "source": "Planet Python",
+   "date": "2026-12-27T00:00:00+00:00",
+   "summary": "Looking back at this year, I was very wrong. In January I was convinced that models had peaked and that we had already seen most of the change they would bring to..."
+  },
+  {
    "title": "Doug Hellmann: sphinxcontrib-spelling 9.2.0",
    "link": "https://doughellmann.com/releases/sphinxcontrib-spelling-9-2-0/",
    "source": "Planet Python",
@@ -23,88 +128,11 @@
    "summary": "What’s new in 9.2.0? Fix duplicate release history heading Prepare 9.2.0 release fix: update release instructions Check the spelling of bold, italic and link text..."
   },
   {
-   "title": "Using and Creating Global Variables in Your Python Functions",
-   "link": "https://realpython.com/python-use-global-variable-in-function/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Learn how to use Python global variables inside functions with the global keyword and globals(), and when to replace them with cleaner alternatives."
-  },
-  {
-   "title": "Using Python datetime to Work With Dates and Times",
-   "link": "https://realpython.com/python-datetime/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Work with dates and times in Python using datetime, manage time zones and daylight saving time, and do accurate arithmetic on dates."
-  },
-  {
-   "title": "Python Thread Safety: Using a Lock and Other Techniques",
-   "link": "https://realpython.com/python-thread-lock/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Use a Python thread lock to prevent race conditions, then explore RLock, semaphores, events, conditions, and barriers to make your code thread-safe."
-  },
-  {
-   "title": "Python's exec(): Execute Dynamically Generated Code",
-   "link": "https://realpython.com/python-exec/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "In this tutorial, you'll learn how to use Python's built-in exec() function to execute code that comes as either a string or a compiled code object."
-  },
-  {
-   "title": "Choosing the Best Coding Font for Programming",
-   "link": "https://realpython.com/coding-font/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Find the best coding font for Python programming. Compare twenty-seven free monospace fonts, learn which characters matter, and install your favorite."
-  },
-  {
-   "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
-   "link": "https://realpython.com/ai-benchmark-kimi-k3-2-flash/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-   "title": "How to Download Files From URLs With Python",
-   "link": "https://realpython.com/python-download-file-from-url/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Use Python to download a file from a URL with urllib or requests, stream large files in chunks, and fetch several at once with threads or aiohttp."
-  },
-  {
-   "title": "Python Closures: Common Use Cases and Examples",
-   "link": "https://realpython.com/python-closure/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Learn how Python closures work and how to use them to create decorators, factory functions, and stateful functions that remember data between calls."
-  },
-  {
-   "title": "What Are Python Asterisk and Slash Special Parameters For?",
-   "link": "https://realpython.com/python-asterisk-and-slash-special-parameters/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Learn how the Python asterisk and slash special parameters let you define functions that accept positional-only or keyword-only arguments."
-  },
-  {
-   "title": "How to Read Python Input as Integers",
-   "link": "https://realpython.com/python-input-integer/",
-   "source": "Real Python",
-   "date": "2026-12-26T14:00:00+00:00",
-   "summary": "Convert Python input to an integer, handle invalid entries with try and except, and build a reusable get_integer() function around input()."
-  },
-  {
    "title": "The No Title® Tech Blog: Just updated - Optimize Images v2.3.0",
    "link": "https://no-title.victordomingos.com/articles/2026/updated_optimize-images-v2-3-0",
    "source": "Planet Python",
    "date": "2026-12-26T13:00:00+00:00",
    "summary": "Optimize Images 2.3.0 has just been released, and it lets you process several sources in one run, keep your originals untouched with a new output directory or ZIP..."
-  },
-  {
-   "title": "Quiz: What Are Python Asterisk and Slash Special Parameters For?",
-   "link": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/",
-   "source": "Real Python",
-   "date": "2026-12-26T12:00:00+00:00",
-   "summary": "Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments."
   },
   {
    "title": "CodersLegacy: GLIBC_2.34 Not Found: Fix It for Python Apps and PyInstaller",
@@ -140,34 +168,6 @@
    "source": "Planet Python",
    "date": "2026-12-23T07:00:00+00:00",
    "summary": "An inner Python function can change a local in the enclosing function with “nonlocal”: def x(): c = 0 def y(b): nonlocal c c += 1 return f'{b=}, {c=}' return y func =..."
-  },
-  {
-   "title": "Paolo Melchiorre: Standing on the shoulders of giants",
-   "link": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
-   "source": "Planet Python",
-   "date": "2026-12-22T23:00:00+00:00",
-   "summary": "Two years on the DSF board, a new term ahead, and some thoughts on AI , free software, and the people who make the Django community."
-  },
-  {
-   "title": "Talk Python to Me: #574: AI Agents + Python vs. Black Hole Jets",
-   "link": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets",
-   "source": "Planet Python",
-   "date": "2026-12-22T22:15:45+00:00",
-   "summary": "How long does it take to fit a physics model to a black hole jet? An hour, overnight? One run of the simulation takes about a second. But a proper Bayesian fit needs..."
-  },
-  {
-   "title": "Python Bytes: #510 Glazing dux",
-   "link": "https://pythonbytes.fm/episodes/show/510/glazing-dux",
-   "source": "Planet Python",
-   "date": "2026-12-22T22:10:11+00:00",
-   "summary": "Topics covered in this episode: DuckDB previews dux , a desktop app for exploring local data Extra, extra, extra, hear all about it The 2026 Python Developers Survey is..."
-  },
-  {
-   "title": "Django Weblog: 2027 DSF Board Election Results",
-   "link": "https://www.djangoproject.com/weblog/2026/dec/22/2027-dsf-board-election-results/",
-   "source": "Planet Python",
-   "date": "2026-12-22T20:24:39+00:00",
-   "summary": "We are pleased to share the results of the 2027 DSF Board election. Congratulations to the five candidates elected to the Board: Jeff Triplett Daniele Procida Abigail..."
   },
   {
    "title": "Issue #766: Django Chat, Parallel AI, Polars 2.0, and More (2026-12-22)",
@@ -434,13 +434,6 @@
    "source": "Python Insider",
    "date": "2026-10-01T00:00:00+00:00",
    "summary": "Security updates across Python 3.10–3.14, the final maintenance release of 3.13, and a farewell to Python 3.10."
-  },
-  {
-   "title": "Python Language Summit 2026",
-   "link": "https://blog.python.org/2026/09/language-summit-2026/",
-   "source": "Python Insider",
-   "date": "2026-09-30T12:00:11+00:00",
-   "summary": "The 2026 Python Language Summit was hosted in Kraków, Poland as part of EuroPython 2026. There were 15 talks covering free-threading, Rust, garbage collection, type..."
   }
  ]
 }
