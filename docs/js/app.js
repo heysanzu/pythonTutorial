@@ -65,6 +65,18 @@ async function loadText(path) {
   throw new Error(`Could not load ${path}`);
 }
 
+const SECTION_ICONS = {
+  basics: "book", "data-structures": "layers", functions: "code", oop: "cube", intermediate: "sliders",
+  advanced: "rocket", "data-science": "chart", "machine-learning": "network", projects: "folder",
+  algorithms: "branch", "interview-questions": "chat", "viva-questions": "chat", flowcharts: "diagram",
+  design: "pen", "cheat-sheets": "cheat"
+};
+
+function sectionIcon(id) {
+  const key = id.slice(3);
+  return ICONS[SECTION_ICONS[key] || (key.startsWith("practice") ? "code" : "folder")];
+}
+
 function buildNav(filter = "") {
   const query = filter.trim().toLowerCase();
   const current = location.hash.replace("#/", "").split("/").slice(0, 2).join("/");
@@ -83,8 +95,8 @@ function buildNav(filter = "") {
       .join("");
 
     html += `
-      <div class="nav-section ${open ? "open" : ""}">
-        <button type="button" aria-expanded="${Boolean(open)}">${ICONS.chevron}<span>${section.title}</span></button>
+      <div class="nav-section ${open ? "open" : ""} ${current.startsWith(section.id) ? "current" : ""}">
+        <button type="button" title="${section.title}" aria-expanded="${Boolean(open)}"><span class="sec-icon">${sectionIcon(section.id)}</span><span>${section.title}</span>${ICONS.chevron}</button>
         <ul>${items}</ul>
       </div>`;
   }
@@ -328,7 +340,24 @@ function route() {
   buildNav(els.search.value);
   setMenu(false);
   markNavigation(sectionId, topicId);
+  if (document.activeElement && document.getElementById("sidebar").contains(document.activeElement)) document.activeElement.blur();
   window.scrollTo(0, 0);
+}
+
+function initPin() {
+  const sidebar = document.getElementById("sidebar");
+  const button = document.getElementById("pinBtn");
+  button.innerHTML = ICONS.pin;
+
+  const apply = (pinned) => {
+    sidebar.classList.toggle("pinned", pinned);
+    button.setAttribute("aria-pressed", String(pinned));
+    button.setAttribute("aria-label", pinned ? "Let the sidebar minimise" : "Keep the sidebar open");
+    storeSet("sidebar-pinned", pinned ? "1" : "0");
+  };
+
+  apply(storeGet("sidebar-pinned") === "1");
+  button.addEventListener("click", () => apply(!sidebar.classList.contains("pinned")));
 }
 
 function bindEvents() {
@@ -367,6 +396,7 @@ function bindEvents() {
 
 async function init() {
   initIcons();
+  initPin();
   bindEvents();
 
   try {
