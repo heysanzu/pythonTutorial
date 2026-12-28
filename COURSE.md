@@ -294,6 +294,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 168. [Regex Remove Extra Whitespace](11-practice/168-regex-remove-extra-whitespace)
 169. [Regex Word Boundaries](11-practice/169-regex-word-boundaries)
 170. [Regex Camel Case Splitter](11-practice/170-regex-camel-case-splitter)
+171. [Regex Tokenizer for a Calculator](11-practice/171-regex-tokenizer-for-a-calculator)
+172. [Dice Roller with Notation](11-practice/172-dice-roller-with-notation)
+173. [Rock Paper Scissors Lizard Spock](11-practice/173-rock-paper-scissors-lizard-spock)
+174. [Number Guessing Game Bot](11-practice/174-number-guessing-game-bot)
+175. [Hangman Word Display](11-practice/175-hangman-word-display)
+176. [Blackjack Hand Value](11-practice/176-blackjack-hand-value)
+177. [Deck of Cards Shuffle and Deal](11-practice/177-deck-of-cards-shuffle-and-deal)
+178. [Poker Hand Ranking](11-practice/178-poker-hand-ranking)
+179. [Snakes and Ladders Simulation](11-practice/179-snakes-and-ladders-simulation)
+180. [Lottery Number Picker](11-practice/180-lottery-number-picker)
 
 ### 12 Interview Questions
 

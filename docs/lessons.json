@@ -1696,6 +1696,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "171-regex-tokenizer-for-a-calculator",
+        "title": "Regex Tokenizer for a Calculator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "172-dice-roller-with-notation",
+        "title": "Dice Roller with Notation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "173-rock-paper-scissors-lizard-spock",
+        "title": "Rock Paper Scissors Lizard Spock",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "174-number-guessing-game-bot",
+        "title": "Number Guessing Game Bot",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "175-hangman-word-display",
+        "title": "Hangman Word Display",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "176-blackjack-hand-value",
+        "title": "Blackjack Hand Value",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "177-deck-of-cards-shuffle-and-deal",
+        "title": "Deck of Cards Shuffle and Deal",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "178-poker-hand-ranking",
+        "title": "Poker Hand Ranking",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "179-snakes-and-ladders-simulation",
+        "title": "Snakes and Ladders Simulation",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "180-lottery-number-picker",
+        "title": "Lottery Number Picker",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
