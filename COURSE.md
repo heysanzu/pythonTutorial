@@ -289,6 +289,11 @@ This list is generated automatically by `scripts/build_manifest.py`.
 163. [Regex Parse Log Lines](11-practice/163-regex-parse-log-lines)
 164. [Regex Split on Multiple Separators](11-practice/164-regex-split-on-multiple-separators)
 165. [Regex Find Repeated Words](11-practice/165-regex-find-repeated-words)
+166. [Regex Password Strength Rules](11-practice/166-regex-password-strength-rules)
+167. [Regex Date Formats](11-practice/167-regex-date-formats)
+168. [Regex Remove Extra Whitespace](11-practice/168-regex-remove-extra-whitespace)
+169. [Regex Word Boundaries](11-practice/169-regex-word-boundaries)
+170. [Regex Camel Case Splitter](11-practice/170-regex-camel-case-splitter)
 
 ### 12 Interview Questions
 

@@ -1661,6 +1661,41 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "166-regex-password-strength-rules",
+        "title": "Regex Password Strength Rules",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "167-regex-date-formats",
+        "title": "Regex Date Formats",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "168-regex-remove-extra-whitespace",
+        "title": "Regex Remove Extra Whitespace",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "169-regex-word-boundaries",
+        "title": "Regex Word Boundaries",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "170-regex-camel-case-splitter",
+        "title": "Regex Camel Case Splitter",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
