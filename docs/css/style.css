@@ -1154,7 +1154,8 @@ pre.hl .ln { display: block; height: var(--lh); }
   .f-paper.two { top: -28px; height: 76px; }
   .f-paper.three { top: -20px; height: 72px; }
   .f-front { min-height: 78px; padding: 16px 12px 12px; justify-content: center; border-radius: 4px 14px 14px 14px; }
-  .f-front::before { top: -13px; height: 16px; border-radius: 10px 0 0 0; }
-  .card-tab, .card-files, .card-foot { display: none; }
+  .f-front::before { top: -13px; width: 58%; height: 16px; border-radius: 10px 0 0 0; }
+  .card-tab { top: -12px; left: 10px; font-size: 0.64rem; line-height: 14px; letter-spacing: 0; }
+  .card-files, .card-foot { display: none; }
   .card h3 { font-size: 1rem; }
 }
