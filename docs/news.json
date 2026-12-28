@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-28T06:51:52+00:00",
+ "updated": "2026-12-28T16:46:32+00:00",
  "items": [
+  {
+   "title": "Python Mappings: A Comprehensive Guide",
+   "link": "https://realpython.com/python-mappings/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Learn how Python mappings work, explore the Mapping and MutableMapping abstract base classes, and create your own custom mapping class."
+  },
+  {
+   "title": "What Is Python's __init__.py For?",
+   "link": "https://realpython.com/python-init-py/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Learn to declare packages with Python's __init__.py, set package variables, simplify imports, and understand what happens if this module is missing."
+  },
+  {
+   "title": "How to Read User Input From the Keyboard in Python",
+   "link": "https://realpython.com/python-keyboard-input/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Learn how to handle Python keyboard input with input(), convert it to numbers, catch errors, and validate what your users type with PyInputPlus."
+  },
+  {
+   "title": "Build Conway's Game of Life With Python",
+   "link": "https://realpython.com/conway-game-of-life-python/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Build Conway's Game of Life in Python with a curses view and a command-line interface that lets you run different life patterns in your terminal."
+  },
+  {
+   "title": "Python and TOML: Read, Write, and Configure With tomllib",
+   "link": "https://realpython.com/python-toml/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Learn how to read, write, and manage TOML files in Python using tomllib and tomli. Parse config data, validate settings, and support pyproject.toml."
+  },
+  {
+   "title": "Image Processing With the Python Pillow Library",
+   "link": "https://realpython.com/image-processing-with-the-python-pillow-library/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Learn how to use the Python Pillow library to crop, rotate, filter, and segment images, then create GIF animations with NumPy."
+  },
+  {
+   "title": "Full Stack Python: Why JavaScript Is Worth Learning",
+   "link": "https://realpython.com/full-stack-python/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Full stack Python keeps your backend in Python and adds the JavaScript your pages run on. Here's why it's worth learning, and where to start on RealJS."
+  },
+  {
+   "title": "How to Write an Installable Django App",
+   "link": "https://realpython.com/installable-django-app/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Extract an installable Django app from a project, package it with pyproject.toml, test it across versions with nox, and publish it to PyPI."
+  },
+  {
+   "title": "Build a Maze Solver in Python Using Graphs",
+   "link": "https://realpython.com/python-maze-solver/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG."
+  },
+  {
+   "title": "Python's raise: Effectively Raising Exceptions in Your Code",
+   "link": "https://realpython.com/python-raise-exception/",
+   "source": "Real Python",
+   "date": "2026-12-28T14:00:00+00:00",
+   "summary": "Learn how to use Python's raise statement to trigger built-in and custom exceptions, chain and reraise errors, and write robust, maintainable code."
+  },
+  {
+   "title": "Quiz: Full Stack Python: Why JavaScript Is Worth Learning",
+   "link": "https://realpython.com/quizzes/full-stack-python/",
+   "source": "Real Python",
+   "date": "2026-12-28T12:00:00+00:00",
+   "summary": "Check how well you can spot the JavaScript traps in a full stack Python app, from a missing await to fetch() errors and choosing htmx."
+  },
+  {
+   "title": "Quiz: Python Keywords: An Introduction",
+   "link": "https://realpython.com/quizzes/python-keywords/",
+   "source": "Real Python",
+   "date": "2026-12-28T12:00:00+00:00",
+   "summary": "In this quiz, you'll test your understanding of Python keywords and soft keywords. These reserved words have specific functions and restrictions in Python, and..."
+  },
   {
    "title": "Brett Cannon: Moving from Mullvad VPN to Proton VPN",
    "link": "https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/",
@@ -16,88 +100,11 @@
    "summary": "Recently GitHub’s continuous integration (CI) has been annoying: macOS jobs wait forever and then are cancelled because there aren’t enough runners available. Every pull..."
   },
   {
-   "title": "Exploring HTTPS With Python",
-   "link": "https://realpython.com/python-https/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority."
-  },
-  {
-   "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
-   "link": "https://realpython.com/mcp-vs-api/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself."
-  },
-  {
-   "title": "How to Build a Python GUI Application With wxPython",
-   "link": "https://realpython.com/python-gui-with-wxpython/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application."
-  },
-  {
-   "title": "Plot With pandas: Python Data Visualization for Beginners",
-   "link": "https://realpython.com/pandas-plot-python/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "Create a pandas plot to explore your data. Learn which plot types pandas offers and when to use histograms, scatter plots, bar charts, and pie plots."
-  },
-  {
-   "title": "Flask Project Structure: Build a Scalable Web App",
-   "link": "https://realpython.com/flask-project/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "Set up a scalable Flask project structure for your Python web app using packages, an application factory, blueprints, and Jinja templates."
-  },
-  {
-   "title": "Build a Platform Game in Python With Arcade",
-   "link": "https://realpython.com/platformer-python-arcade/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "Build a platform game with the Python arcade library. You'll design levels, source game assets, and add advanced features like enemies and joysticks."
-  },
-  {
-   "title": "Emacs: The Best Python Editor?",
-   "link": "https://realpython.com/emacs-the-best-python-editor/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "Install and configure Emacs for Python development, then write, run, test, and debug your Python code without leaving the editor."
-  },
-  {
-   "title": "Python AI: How to Build a Neural Network & Make Predictions",
-   "link": "https://realpython.com/python-ai-neural-network/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "Build a Python neural network from scratch as an introduction to AI. Train it on a dataset and use it to make accurate predictions."
-  },
-  {
-   "title": "Generative Adversarial Networks: Build Your First Models",
-   "link": "https://realpython.com/generative-adversarial-networks/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "Learn how generative adversarial networks work, then build your first GAN models in PyTorch, from a toy 2D example to handwritten digit images."
-  },
-  {
-   "title": "Python Polars: A Lightning-Fast DataFrame Library",
-   "link": "https://realpython.com/polars-python/",
-   "source": "Real Python",
-   "date": "2026-12-27T14:00:00+00:00",
-   "summary": "Learn how Polars, a lightning-fast DataFrame library for Python, uses expressions, contexts, and lazy queries to process large datasets."
-  },
-  {
-   "title": "Quiz: SimPy: Simulating Real-World Processes With Python",
-   "link": "https://realpython.com/quizzes/simpy-simulating-with-python/",
-   "source": "Real Python",
-   "date": "2026-12-27T12:00:00+00:00",
-   "summary": "Test your SimPy skills. Model resources, processes, and arrivals in Python, then tune the parameters to cut wait times in a simulated system."
-  },
-  {
-   "title": "Quiz: Emacs: The Best Python Editor?",
-   "link": "https://realpython.com/quizzes/emacs-the-best-python-editor/",
-   "source": "Real Python",
-   "date": "2026-12-27T12:00:00+00:00",
-   "summary": "Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor."
+   "title": "LernerPython blog, from Reuven Lerner: Python decorators: Using @ syntax to wrap a function’s output",
+   "link": "https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/",
+   "source": "Planet Python",
+   "date": "2026-12-27T07:00:00+00:00",
+   "summary": "We can rewrite yesterday’s Python further: def deco_output(func): def wrapper(*args): return f'func says {func(*args)}' return wrapper @deco_output # same as \"add =..."
   },
   {
    "title": "Anarcat: Unbricking a Fiio Echo Mini",
@@ -161,13 +168,6 @@
    "source": "Planet Python",
    "date": "2026-12-23T16:17:11+00:00",
    "summary": "What’s new in 0.12.0? Require package publish check before queueing Prepare 0.12.0 release add a workflow to automatically create a release on a tag Fix Mergify check..."
-  },
-  {
-   "title": "LernerPython blog, from Reuven Lerner: Python nonlocal: Changing enclosing function variables in closures",
-   "link": "https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/",
-   "source": "Planet Python",
-   "date": "2026-12-23T07:00:00+00:00",
-   "summary": "An inner Python function can change a local in the enclosing function with “nonlocal”: def x(): c = 0 def y(b): nonlocal c c += 1 return f'{b=}, {c=}' return y func =..."
   },
   {
    "title": "Issue #766: Django Chat, Parallel AI, Polars 2.0, and More (2026-12-22)",
@@ -434,90 +434,6 @@
    "source": "Python Insider",
    "date": "2026-10-01T00:00:00+00:00",
    "summary": "Security updates across Python 3.10–3.14, the final maintenance release of 3.13, and a farewell to Python 3.10."
-  },
-  {
-   "title": "Detecting LLM-Generated Texts with “Classical” Machine Learning",
-   "link": "https://blog.lyc8503.net/en/post/llm-classifier/",
-   "source": "Hacker News: ML",
-   "date": "2026-07-16T16:41:37+00:00",
-   "summary": "Article URL: https://blog.lyc8503.net/en/post/llm-classifier/ Comments URL: https://news.ycombinator.com/item?id=48936880 Points: 248 # Comments: 177"
-  },
-  {
-   "title": "Zen and the Art of Machine Learning Research",
-   "link": "https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning",
-   "source": "Hacker News: ML",
-   "date": "2026-06-16T00:45:50+00:00",
-   "summary": "Article URL: https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning Comments URL: https://news.ycombinator.com/item?id=48549118 Points: 289 # Comments: 104"
-  },
-  {
-   "title": "Ultrafast machine learning on FPGAs via Kolmogorov-Arnold Networks",
-   "link": "https://aarushgupta.io/posts/kan-fpga/",
-   "source": "Hacker News: ML",
-   "date": "2026-06-09T19:21:45+00:00",
-   "summary": "https://web.archive.org/web/20260609200156/https://aarushgup... Comments URL: https://news.ycombinator.com/item?id=48466277 Points: 283 # Comments: 52"
-  },
-  {
-   "title": "A Visual Introduction to Machine Learning (2015)",
-   "link": "https://r2d3.us/visual-intro-to-machine-learning-part-1/",
-   "source": "Hacker News: ML",
-   "date": "2026-03-15T10:47:35+00:00",
-   "summary": "Article URL: https://r2d3.us/visual-intro-to-machine-learning-part-1/ Comments URL: https://news.ycombinator.com/item?id=47386116 Points: 399 # Comments: 30"
-  },
-  {
-   "title": "TikTok has turned culture into a feedback loop of impulse and machine learning",
-   "link": "https://www.thenexus.media/tiktok-won-now-everything-is-60-seconds/",
-   "source": "Hacker News: ML",
-   "date": "2025-09-10T16:08:39+00:00",
-   "summary": "Article URL: https://www.thenexus.media/tiktok-won-now-everything-is-60-seconds/ Comments URL: https://news.ycombinator.com/item?id=45199760 Points: 295 # Comments: 213"
-  },
-  {
-   "title": "Important machine learning equations",
-   "link": "https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/",
-   "source": "Hacker News: ML",
-   "date": "2025-08-28T11:38:44+00:00",
-   "summary": "Article URL: https://chizkidd.github.io//2025/05/30/machine-learning-key-math-eqns/ Comments URL: https://news.ycombinator.com/item?id=45050931 Points: 302 # Comments: 34"
-  },
-  {
-   "title": "Dyna – Logic Programming for Machine Learning",
-   "link": "https://dyna.org/",
-   "source": "Hacker News: ML",
-   "date": "2025-08-16T19:50:15+00:00",
-   "summary": "Article URL: https://dyna.org/ Comments URL: https://news.ycombinator.com/item?id=44926414 Points: 163 # Comments: 21"
-  },
-  {
-   "title": "I counted all of the yurts in Mongolia using machine learning",
-   "link": "https://monroeclinton.com/counting-all-yurts-in-mongolia/",
-   "source": "Hacker News: ML",
-   "date": "2025-06-18T07:58:18+00:00",
-   "summary": "Article URL: https://monroeclinton.com/counting-all-yurts-in-mongolia/ Comments URL: https://news.ycombinator.com/item?id=44307629 Points: 250 # Comments: 97"
-  },
-  {
-   "title": "Understanding Machine Learning: From Theory to Algorithms",
-   "link": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html",
-   "source": "Hacker News: ML",
-   "date": "2025-04-04T18:25:23+00:00",
-   "summary": "Article URL: https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html Comments URL: https://news.ycombinator.com/item?id=43586073 Points: 449 # Comments..."
-  },
-  {
-   "title": "Matrix Calculus (For Machine Learning and Beyond)",
-   "link": "https://arxiv.org/abs/2501.14787",
-   "source": "Hacker News: ML",
-   "date": "2025-03-29T20:00:33+00:00",
-   "summary": "Article URL: https://arxiv.org/abs/2501.14787 Comments URL: https://news.ycombinator.com/item?id=43518220 Points: 183 # Comments: 30"
-  },
-  {
-   "title": "Pen and Paper Exercises in Machine Learning (2022)",
-   "link": "https://arxiv.org/abs/2206.13446",
-   "source": "Hacker News: ML",
-   "date": "2025-03-21T20:07:12+00:00",
-   "summary": "Article URL: https://arxiv.org/abs/2206.13446 Comments URL: https://news.ycombinator.com/item?id=43440267 Points: 413 # Comments: 58"
-  },
-  {
-   "title": "Finding Signal in the Noise: Machine Learning and the Markets (Jane Street)",
-   "link": "https://signalsandthreads.com/finding-signal-in-the-noise/",
-   "source": "Hacker News: ML",
-   "date": "2025-03-14T11:10:12+00:00",
-   "summary": "Article URL: https://signalsandthreads.com/finding-signal-in-the-noise/ Comments URL: https://news.ycombinator.com/item?id=43361440 Points: 185 # Comments: 146"
   }
  ]
 }
