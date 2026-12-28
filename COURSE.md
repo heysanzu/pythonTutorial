@@ -304,6 +304,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 178. [Poker Hand Ranking](11-practice/178-poker-hand-ranking)
 179. [Snakes and Ladders Simulation](11-practice/179-snakes-and-ladders-simulation)
 180. [Lottery Number Picker](11-practice/180-lottery-number-picker)
+181. [Bingo Number Caller](11-practice/181-bingo-number-caller)
+182. [Maze Generation with Depth First Search](11-practice/182-maze-generation-with-depth-first-search)
+183. [Trivia Quiz Scoring](11-practice/183-trivia-quiz-scoring)
+184. [NumPy Array Creation Tour](11-practice/184-numpy-array-creation-tour)
+185. [NumPy Indexing and Slicing](11-practice/185-numpy-indexing-and-slicing)
+186. [NumPy Broadcasting](11-practice/186-numpy-broadcasting)
+187. [NumPy Statistics Along Axes](11-practice/187-numpy-statistics-along-axes)
+188. [NumPy Reshape Transpose and Stack](11-practice/188-numpy-reshape-transpose-and-stack)
+189. [NumPy Matrix Operations](11-practice/189-numpy-matrix-operations)
+190. [NumPy Vectorised Maths versus Loops](11-practice/190-numpy-vectorised-maths-versus-loops)
 
 ### 12 Interview Questions
 

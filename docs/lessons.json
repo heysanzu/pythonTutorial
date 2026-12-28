@@ -1766,6 +1766,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "181-bingo-number-caller",
+        "title": "Bingo Number Caller",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "182-maze-generation-with-depth-first-search",
+        "title": "Maze Generation with Depth First Search",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "183-trivia-quiz-scoring",
+        "title": "Trivia Quiz Scoring",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "184-numpy-array-creation-tour",
+        "title": "NumPy Array Creation Tour",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "185-numpy-indexing-and-slicing",
+        "title": "NumPy Indexing and Slicing",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "186-numpy-broadcasting",
+        "title": "NumPy Broadcasting",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "187-numpy-statistics-along-axes",
+        "title": "NumPy Statistics Along Axes",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "188-numpy-reshape-transpose-and-stack",
+        "title": "NumPy Reshape Transpose and Stack",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "189-numpy-matrix-operations",
+        "title": "NumPy Matrix Operations",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "190-numpy-vectorised-maths-versus-loops",
+        "title": "NumPy Vectorised Maths versus Loops",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
