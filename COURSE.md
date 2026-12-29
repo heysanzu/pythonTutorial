@@ -314,6 +314,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 188. [NumPy Reshape Transpose and Stack](11-practice/188-numpy-reshape-transpose-and-stack)
 189. [NumPy Matrix Operations](11-practice/189-numpy-matrix-operations)
 190. [NumPy Vectorised Maths versus Loops](11-practice/190-numpy-vectorised-maths-versus-loops)
+191. [NumPy Where and Clip](11-practice/191-numpy-where-and-clip)
+192. [NumPy Sorting and Searching](11-practice/192-numpy-sorting-and-searching)
+193. [NumPy Random with Seed](11-practice/193-numpy-random-with-seed)
+194. [NumPy Image as an Array](11-practice/194-numpy-image-as-an-array)
+195. [NumPy Moving Average with Convolution](11-practice/195-numpy-moving-average-with-convolution)
+196. [NumPy Distance Matrix](11-practice/196-numpy-distance-matrix)
+197. [NumPy Polynomial Fit](11-practice/197-numpy-polynomial-fit)
+198. [NumPy Boolean Counting](11-practice/198-numpy-boolean-counting)
+199. [NumPy Normalise Columns](11-practice/199-numpy-normalise-columns)
+200. [Pandas Build and Inspect a DataFrame](11-practice/200-pandas-build-and-inspect-a-dataframe)
 
 ### 12 Interview Questions
 

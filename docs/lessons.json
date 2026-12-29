@@ -1836,6 +1836,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "191-numpy-where-and-clip",
+        "title": "NumPy Where and Clip",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "192-numpy-sorting-and-searching",
+        "title": "NumPy Sorting and Searching",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "193-numpy-random-with-seed",
+        "title": "NumPy Random with Seed",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "194-numpy-image-as-an-array",
+        "title": "NumPy Image as an Array",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "195-numpy-moving-average-with-convolution",
+        "title": "NumPy Moving Average with Convolution",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "196-numpy-distance-matrix",
+        "title": "NumPy Distance Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "197-numpy-polynomial-fit",
+        "title": "NumPy Polynomial Fit",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "198-numpy-boolean-counting",
+        "title": "NumPy Boolean Counting",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "199-numpy-normalise-columns",
+        "title": "NumPy Normalise Columns",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "200-pandas-build-and-inspect-a-dataframe",
+        "title": "Pandas Build and Inspect a DataFrame",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
