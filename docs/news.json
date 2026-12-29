@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-29T14:56:21+00:00",
+ "updated": "2026-12-29T23:30:35+00:00",
  "items": [
+  {
+   "title": "Issue #767: Top 5 Articles You Clicked in 2026, and More (2026-12-29)",
+   "link": "https://pycoders.com/issues/767",
+   "source": "PyCoder's Weekly",
+   "date": "2026-12-29T19:30:00+00:00",
+   "summary": "#767 – DECEMBER 29, 2026 View in Browser » It is that time of year again, everybody is making lists. Hopefully you weren’t on the “naughty” one. 2026 has seen a lot of..."
+  },
+  {
+   "title": "Mike C. Fletcher: PyDispatcher 3.0.0a3 Released",
+   "link": "http://blog.vrplumber.com/b/2026/12/29/pydispatcher-300a3-released/",
+   "source": "Planet Python",
+   "date": "2026-12-29T18:39:40+00:00",
+   "summary": "For those of you using PyDispatcher , there's a new alpha of the 3.0.0 release. If you're on 2.0.7 you likely only want to test for compatibility with your code. The..."
+  },
+  {
+   "title": "Doug Hellmann: sphinxcontrib-spelling 9.3.1",
+   "link": "https://doughellmann.com/releases/sphinxcontrib-spelling-9-3-1/",
+   "source": "Planet Python",
+   "date": "2026-12-29T14:47:49+00:00",
+   "summary": "What’s new in 9.3.1? Document cleanup of deleted spelling reports (contributions by vikashkumar302004) Remove spelling reports for deleted documents (contributions by..."
+  },
   {
    "title": "Ruff: A Modern Python Linter for Error-Free and Maintainable Code",
    "link": "https://realpython.com/ruff-python/",
@@ -100,6 +121,13 @@
    "summary": "Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG."
   },
   {
+   "title": "LernerPython blog, from Reuven Lerner: Python decorators: What the @ syntax does to your function",
+   "link": "https://lernerpython.com/2026/12/28/python-decorators-what-the-syntax-does-to-your-function/",
+   "source": "Planet Python",
+   "date": "2026-12-28T07:00:00+00:00",
+   "summary": "Consider this Python code: @thing def add(x, y): return x + y @thing is a *decorator*. You would get the same result saying: def add(x, y): return x + y add = thing(add)..."
+  },
+  {
    "title": "Israel Fruchter: מאחורי הקלעים של קוד פתוח",
    "link": "https://fruch.github.io/general/2026/12/28/open-source-behind-the-scenes",
    "source": "Planet Python",
@@ -147,27 +175,6 @@
    "source": "Python Insider",
    "date": "2026-12-27T00:00:00+00:00",
    "summary": "What happened to the benchmark results on the Python Speed Center homepage?"
-  },
-  {
-   "title": "Armin Ronacher: Endings and Beginnings",
-   "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
-   "source": "Planet Python",
-   "date": "2026-12-27T00:00:00+00:00",
-   "summary": "Looking back at this year, I was very wrong. In January I was convinced that models had peaked and that we had already seen most of the change they would bring to..."
-  },
-  {
-   "title": "Doug Hellmann: sphinxcontrib-spelling 9.2.0",
-   "link": "https://doughellmann.com/releases/sphinxcontrib-spelling-9-2-0/",
-   "source": "Planet Python",
-   "date": "2026-12-26T22:28:51+00:00",
-   "summary": "What’s new in 9.2.0? Fix duplicate release history heading Prepare 9.2.0 release fix: update release instructions Check the spelling of bold, italic and link text..."
-  },
-  {
-   "title": "The No Title® Tech Blog: Just updated - Optimize Images v2.3.0",
-   "link": "https://no-title.victordomingos.com/articles/2026/updated_optimize-images-v2-3-0",
-   "source": "Planet Python",
-   "date": "2026-12-26T13:00:00+00:00",
-   "summary": "Optimize Images 2.3.0 has just been released, and it lets you process several sources in one run, keep your originals untouched with a new output directory or ZIP..."
   },
   {
    "title": "Issue #766: Django Chat, Parallel AI, Polars 2.0, and More (2026-12-22)",
@@ -287,13 +294,6 @@
    "source": "Python Insider",
    "date": "2026-12-14T00:00:00+00:00",
    "summary": ""
-  },
-  {
-   "title": "Issue #764: abi3t, Generating Tests With AI, and More (2026-12-08)",
-   "link": "https://pycoders.com/issues/764",
-   "source": "PyCoder's Weekly",
-   "date": "2026-12-08T19:30:00+00:00",
-   "summary": "#764 – DECEMBER 8, 2026 View in Browser » Python abi3t : What Is It? Learn what the abi3t and the limited C API are and what that means for Python users. RODRIGO GIRÃO..."
   },
   {
    "title": "Python 3.15.3 and 3.14.11 are out",
