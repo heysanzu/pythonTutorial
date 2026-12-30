@@ -2060,6 +2060,76 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "201-pandas-select-rows-and-columns",
+        "title": "Pandas Select Rows and Columns",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "202-pandas-groupby-summary",
+        "title": "Pandas GroupBy Summary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "203-pandas-handle-missing-values",
+        "title": "Pandas Handle Missing Values",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "204-pandas-merge-two-tables",
+        "title": "Pandas Merge Two Tables",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "205-pandas-sorting-and-ranking",
+        "title": "Pandas Sorting and Ranking",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "206-pandas-apply-and-map",
+        "title": "Pandas Apply and Map",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "207-pandas-string-methods",
+        "title": "Pandas String Methods",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "208-pandas-pivot-table",
+        "title": "Pandas Pivot Table",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "209-pandas-time-series-resample",
+        "title": "Pandas Time Series Resample",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "210-pandas-rolling-average",
+        "title": "Pandas Rolling Average",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },

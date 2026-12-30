@@ -346,6 +346,16 @@ This list is generated automatically by `scripts/build_manifest.py`.
 198. [NumPy Boolean Counting](11-practice/198-numpy-boolean-counting)
 199. [NumPy Normalise Columns](11-practice/199-numpy-normalise-columns)
 200. [Pandas Build and Inspect a DataFrame](11-practice/200-pandas-build-and-inspect-a-dataframe)
+201. [Pandas Select Rows and Columns](11-practice/201-pandas-select-rows-and-columns)
+202. [Pandas GroupBy Summary](11-practice/202-pandas-groupby-summary)
+203. [Pandas Handle Missing Values](11-practice/203-pandas-handle-missing-values)
+204. [Pandas Merge Two Tables](11-practice/204-pandas-merge-two-tables)
+205. [Pandas Sorting and Ranking](11-practice/205-pandas-sorting-and-ranking)
+206. [Pandas Apply and Map](11-practice/206-pandas-apply-and-map)
+207. [Pandas String Methods](11-practice/207-pandas-string-methods)
+208. [Pandas Pivot Table](11-practice/208-pandas-pivot-table)
+209. [Pandas Time Series Resample](11-practice/209-pandas-time-series-resample)
+210. [Pandas Rolling Average](11-practice/210-pandas-rolling-average)
 
 ### 12 Interview Questions
 
