@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-30T14:16:33+00:00",
+ "updated": "2026-12-30T23:34:55+00:00",
  "items": [
+  {
+   "title": "Talk Python to Me: #575: Designing Large Django Applications",
+   "link": "https://talkpython.fm/episodes/show/575/designing-large-django-applications",
+   "source": "Planet Python",
+   "date": "2026-12-30T21:46:50+00:00",
+   "summary": "How do you go from your first Python tutorial to one of the largest Django codebases in the world? In 2020, Prosper Ibe was helping run his family’s business selling..."
+  },
+  {
+   "title": "EuroPython: EuroPython 2027 Announcement",
+   "link": "https://blog.europython.eu/europython-2027-announcement/",
+   "source": "Planet Python",
+   "date": "2026-12-30T17:00:00+00:00",
+   "summary": "🐍 EuroPython 2027 is returning to Kraków 🇵🇱 We were going through some of our favourite moments from EuroPython 2026 and thought… Let&aposs do it all over again! More..."
+  },
+  {
+   "title": "The Python Coding Stack: Running on Empty",
+   "link": "https://notes.the-near-future.com/p/running-on-empty",
+   "source": "Planet Python",
+   "date": "2026-12-30T16:31:09+00:00",
+   "summary": "Subscribe now stephengruppetta.com"
+  },
   {
    "title": "NumPy's max() and maximum(): Find Extreme Values in Arrays",
    "link": "https://realpython.com/numpy-max-maximum/",
@@ -147,27 +168,6 @@
    "source": "Planet Python",
    "date": "2026-12-28T00:00:00+00:00",
    "summary": "באוקטובר 2025 אוריאל אופיר, שמנהל את קהילת מעק”ף , קהילת קוד פתוח ישראלית, הזמין אותי ל שיחה על מה שקורה מאחורי הקלעים של קוד פתוח. דיברנו על פרויקט קטן שקיבלתי כמעט..."
-  },
-  {
-   "title": "Seth Michael Larson: Apple Messaging continues to frustrate and isolate",
-   "link": "https://sethmlarson.dev/apple-messaging-continues-to-frustrate-and-isolate?utm_campaign=rss",
-   "source": "Planet Python",
-   "date": "2026-12-28T00:00:00+00:00",
-   "summary": "This is a bit of a rant, so apologies in advance. I'm writing this fresh from receiving tons of messages from group chats because RCS Messaging switched to disabled on..."
-  },
-  {
-   "title": "Brett Cannon: Moving from Mullvad VPN to Proton VPN",
-   "link": "https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/",
-   "source": "Planet Python",
-   "date": "2026-12-27T21:31:30+00:00",
-   "summary": "In 2026, it came to light that one of the two co-owners of Mullvad VPN was the main sponsor of a right-wing political party in Sweden . Not only do the politics of the..."
-  },
-  {
-   "title": "Ned Batchelder: Skipping macOS in CI",
-   "link": "https://nedbatchelder.com/blog/202612/skipping_macos_in_ci",
-   "source": "Planet Python",
-   "date": "2026-12-27T14:12:15+00:00",
-   "summary": "Recently GitHub’s continuous integration (CI) has been annoying: macOS jobs wait forever and then are cancelled because there aren’t enough runners available. Every pull..."
   },
   {
    "title": "Modernising speed.python.org",
