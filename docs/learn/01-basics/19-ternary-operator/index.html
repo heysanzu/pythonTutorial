@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ternary Operator - Basics | Python Tutorial</title>
+<meta name="description" content="The conditional expression, often called the ternary operator, is a one-line if else that produces a value.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/01-basics/19-ternary-operator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="The Ternary Operator - Basics | Python Tutorial">
+<meta property="og:description" content="The conditional expression, often called the ternary operator, is a one-line if else that produces a value.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/01-basics/19-ternary-operator/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Ternary Operator - Basics | Python Tutorial">
+<meta name="twitter:description" content="The conditional expression, often called the ternary operator, is a one-line if else that produces a value.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Basics", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "The Ternary Operator", "item": "https://heysanzu.github.io/pythonTutorial/learn/01-basics/19-ternary-operator/"}]}, {"@type": "TechArticle", "headline": "The Ternary Operator", "description": "The conditional expression, often called the ternary operator, is a one-line if else that produces a value.", "url": "https://heysanzu.github.io/pythonTutorial/learn/01-basics/19-ternary-operator/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Basics</nav>
+<article class="prose">
+<h1>The Ternary Operator</h1>
+<h2>Definition</h2>
+<p>The <strong>conditional expression</strong>, often called the ternary operator, is a one-line <code>if else</code> that <strong>produces a value</strong>.</p>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">value = result_if_true if condition else result_if_false</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["Start"]) --&gt; B{"Is the condition True?"}
+    B --&gt;|Yes| C["value = result_if_true"]
+    B --&gt;|No| D["value = result_if_false"]
+    C --&gt; E(["Use value"])
+    D --&gt; E</pre></div>
+<h2>Example</h2>
+<pre class="code" data-lang="python"><span class="ln">age = 20</span><span class="ln">status = "adult" if age &gt;= 18 else "minor"</span><span class="ln">print(status)</span></pre>
+<h2>Key points</h2>
+<ul><li>Great for simple choices, hard to read when nested.</li><li>It is an expression, so it can be used inside <code>print()</code> or a function call.</li><li>For several outcomes use <code>elif</code> instead.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">age = 20</span><span class="ln">status = "adult" if age &gt;= 18 else "minor"</span><span class="ln">print(status)</span><span class="ln"></span><span class="ln">for n in (3, 8):</span><span class="ln">    print(n, "even" if n % 2 == 0 else "odd")</span><span class="ln"></span><span class="ln">a, b = 14, 9</span><span class="ln">print("larger:", a if a &gt; b else b)</span><span class="ln"></span><span class="ln">marks = 35</span><span class="ln">print(f"Result: {'pass' if marks &gt;= 40 else 'fail'}")</span><span class="ln"></span><span class="ln">n = 0</span><span class="ln">print("positive" if n &gt; 0 else "negative" if n &lt; 0 else "zero")</span></pre>
+<p class="runline"><span>cd 01-basics/19-ternary-operator &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/01-basics/19-ternary-operator">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/01-basics/18-nested-if/"><small>Previous</small><span>Nested if</span></a><a class="next" href="../../../learn/01-basics/20-match-case/"><small>Next</small><span>match and case</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

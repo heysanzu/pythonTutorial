@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loops with enumerate() and zip() - Basics | Python Tutorial</title>
+<meta name="description" content="Loops with enumerate() and zip():  Learn it step by step with explanations and runnable Python code.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/01-basics/29-enumerate-and-zip/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Loops with enumerate() and zip() - Basics | Python Tutorial">
+<meta property="og:description" content="Loops with enumerate() and zip():  Learn it step by step with explanations and runnable Python code.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/01-basics/29-enumerate-and-zip/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Loops with enumerate() and zip() - Basics | Python Tutorial">
+<meta name="twitter:description" content="Loops with enumerate() and zip():  Learn it step by step with explanations and runnable Python code.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Basics", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Loops with enumerate() and zip()", "item": "https://heysanzu.github.io/pythonTutorial/learn/01-basics/29-enumerate-and-zip/"}]}, {"@type": "TechArticle", "headline": "Loops with enumerate() and zip()", "description": "Loops with enumerate() and zip():  Learn it step by step with explanations and runnable Python code.", "url": "https://heysanzu.github.io/pythonTutorial/learn/01-basics/29-enumerate-and-zip/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Basics</nav>
+<article class="prose">
+<h1>Loops with enumerate() and zip()</h1>
+<h2>Definition</h2>
+<ul><li><code>enumerate(items)</code> gives <strong>the index and the item</strong> together.</li><li><code>zip(a, b)</code> walks through <strong>several sequences at the same time</strong>, pairing their items.</li></ul>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">for index, item in enumerate(items, start=1):</span><span class="ln">    ...</span><span class="ln"></span><span class="ln">for x, y in zip(list_a, list_b):</span><span class="ln">    ...</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["Two lists: names and marks"]) --&gt; B["zip pairs the first of each, then the second, and so on"]
+    B --&gt; C{"Any pairs left?"}
+    C --&gt;|Yes| D["Unpack a pair into two variables"]
+    D --&gt; E["Run the loop body"]
+    E --&gt; C
+    C --&gt;|No| F(["Loop finished"])</pre></div>
+<h2>Key points</h2>
+<ul><li><code>enumerate</code> replaces <code>range(len(items))</code> and is easier to read.</li><li><code>zip</code> stops at the shortest sequence.</li><li><code>dict(zip(keys, values))</code> builds a dictionary from two lists.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">fruits = ["apple", "banana", "mango"]</span><span class="ln">for index, fruit in enumerate(fruits, start=1):</span><span class="ln">    print(index, fruit)</span><span class="ln"></span><span class="ln">names = ["Ana", "Raj", "Lee"]</span><span class="ln">marks = [88, 72, 95]</span><span class="ln">for name, mark in zip(names, marks):</span><span class="ln">    print(f"{name}: {mark}")</span><span class="ln"></span><span class="ln">for i, (name, mark) in enumerate(zip(names, marks)):</span><span class="ln">    print(i, name, mark)</span><span class="ln"></span><span class="ln">print(dict(zip(names, marks)))</span><span class="ln">print(list(zip("abc", [1, 2])))</span></pre>
+<p class="runline"><span>cd 01-basics/29-enumerate-and-zip &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/01-basics/29-enumerate-and-zip">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/01-basics/28-nested-loops/"><small>Previous</small><span>Nested Loops</span></a><a class="next" href="../../../learn/02-data-structures/01-lists/"><small>Next</small><span>Lists</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

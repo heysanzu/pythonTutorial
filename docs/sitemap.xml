@@ -5,12 +5,34 @@
   <url><loc>https://heysanzu.github.io/pythonTutorial/ide/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/news/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/01-hello-world/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/02-variables-data-types/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/03-input-output/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/04-operators/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/05-strings/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/06-conditionals/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/07-loops/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/02-comments-and-indentation/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/03-variables/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/04-data-types/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/05-type-casting/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/06-input-output/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/07-arithmetic-operators/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/08-comparison-operators/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/09-logical-operators/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/10-assignment-operators/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/11-membership-and-identity-operators/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/12-operator-precedence/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/13-strings/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/14-string-methods/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/15-if-statement/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/16-if-else-statement/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/17-elif-statement/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/18-nested-if/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/19-ternary-operator/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/20-match-case/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/21-for-loop/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/22-range-function/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/23-while-loop/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/24-break-statement/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/25-continue-statement/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/26-pass-statement/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/27-loop-else/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/28-nested-loops/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/01-basics/29-enumerate-and-zip/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/01-lists/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/02-tuples/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/03-sets/</loc></url>

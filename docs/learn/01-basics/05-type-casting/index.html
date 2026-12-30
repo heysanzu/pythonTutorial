@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type Casting - Basics | Python Tutorial</title>
+<meta name="description" content="Type casting means converting a value from one type to another with a function such as int(), float(), str() or bool().">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/01-basics/05-type-casting/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Type Casting - Basics | Python Tutorial">
+<meta property="og:description" content="Type casting means converting a value from one type to another with a function such as int(), float(), str() or bool().">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/01-basics/05-type-casting/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Type Casting - Basics | Python Tutorial">
+<meta name="twitter:description" content="Type casting means converting a value from one type to another with a function such as int(), float(), str() or bool().">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Basics", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Type Casting", "item": "https://heysanzu.github.io/pythonTutorial/learn/01-basics/05-type-casting/"}]}, {"@type": "TechArticle", "headline": "Type Casting", "description": "Type casting means converting a value from one type to another with a function such as int(), float(), str() or bool().", "url": "https://heysanzu.github.io/pythonTutorial/learn/01-basics/05-type-casting/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Basics</nav>
+<article class="prose">
+<h1>Type Casting</h1>
+<h2>Definition</h2>
+<p><strong>Type casting</strong> means converting a value from one type to another with a function such as <code>int()</code>, <code>float()</code>, <code>str()</code> or <code>bool()</code>.</p>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">int("25")      # 25</span><span class="ln">float("3.5")   # 3.5</span><span class="ln">str(100)       # "100"</span><span class="ln">bool(0)        # False</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["Text typed by the user: 25"]) --&gt; B["Call int(text)"]
+    B --&gt; C{"Does the text look like a whole number?"}
+    C --&gt;|Yes| D["A number is returned"]
+    C --&gt;|No| E["ValueError is raised"]
+    D --&gt; F(["Use it in maths"])
+    E --&gt; G(["Catch it with try and except"])</pre></div>
+<h2>Key points</h2>
+<ul><li><code>input()</code> always returns text, so convert it before doing maths.</li><li><code>int(3.9)</code> cuts the decimals and gives <code>3</code>, it does not round.</li><li>Empty values (<code>0</code>, <code>""</code>, <code>[]</code>, <code>None</code>) become <code>False</code>, everything else <code>True</code>.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">text = "25"</span><span class="ln">number = int(text) + 5</span><span class="ln">print(number, type(number).__name__)</span><span class="ln"></span><span class="ln">print(int(3.9), round(3.9), float("2.5"), str(100) + "%")</span><span class="ln">print(bool(0), bool(""), bool([]), bool(None))</span><span class="ln">print(bool(1), bool("a"), bool([0]))</span><span class="ln"></span><span class="ln">for item in ("42", "4.2", "abc"):</span><span class="ln">    try:</span><span class="ln">        print(item, "-&gt;", int(item))</span><span class="ln">    except ValueError as error:</span><span class="ln">        print(item, "-&gt; cannot convert:", error)</span></pre>
+<p class="runline"><span>cd 01-basics/05-type-casting &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/01-basics/05-type-casting">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/01-basics/04-data-types/"><small>Previous</small><span>Data Types</span></a><a class="next" href="../../../learn/01-basics/06-input-output/"><small>Next</small><span>Input and Output</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

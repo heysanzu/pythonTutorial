@@ -5,49 +5,203 @@
     "topics": [
       {
         "id": "01-hello-world",
-        "title": "Hello World",
+        "title": "Hello World and print()",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "02-variables-data-types",
-        "title": "Variables and Data Types",
+        "id": "02-comments-and-indentation",
+        "title": "Comments and Indentation",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "03-input-output",
+        "id": "03-variables",
+        "title": "Variables",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-data-types",
+        "title": "Data Types",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-type-casting",
+        "title": "Type Casting",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-input-output",
         "title": "Input and Output",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "04-operators",
-        "title": "Operators",
+        "id": "07-arithmetic-operators",
+        "title": "Arithmetic Operators",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "05-strings",
+        "id": "08-comparison-operators",
+        "title": "Comparison Operators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "09-logical-operators",
+        "title": "Logical Operators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "10-assignment-operators",
+        "title": "Assignment Operators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "11-membership-and-identity-operators",
+        "title": "Membership and Identity Operators",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "12-operator-precedence",
+        "title": "Operator Precedence",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "13-strings",
         "title": "Strings",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "06-conditionals",
-        "title": "Conditionals",
+        "id": "14-string-methods",
+        "title": "String Methods",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "07-loops",
-        "title": "Loops",
+        "id": "15-if-statement",
+        "title": "The if Statement",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "16-if-else-statement",
+        "title": "The else Statement",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "17-elif-statement",
+        "title": "The elif Statement",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "18-nested-if",
+        "title": "Nested if",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "19-ternary-operator",
+        "title": "The Ternary Operator",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "20-match-case",
+        "title": "match and case",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "21-for-loop",
+        "title": "The for Loop",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "22-range-function",
+        "title": "The range() Function",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "23-while-loop",
+        "title": "The while Loop",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "24-break-statement",
+        "title": "The break Statement",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "25-continue-statement",
+        "title": "The continue Statement",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "26-pass-statement",
+        "title": "The pass Statement",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "27-loop-else",
+        "title": "The else Clause of a Loop",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "28-nested-loops",
+        "title": "Nested Loops",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "29-enumerate-and-zip",
+        "title": "Loops with enumerate() and zip()",
         "files": [
           "main.py"
         ]
