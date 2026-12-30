@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-30T06:11:29+00:00",
+ "updated": "2026-12-30T14:16:33+00:00",
  "items": [
+  {
+   "title": "NumPy's max() and maximum(): Find Extreme Values in Arrays",
+   "link": "https://realpython.com/numpy-max-maximum/",
+   "source": "Real Python",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "Learn how to use NumPy's max() and maximum() functions to find extreme values in arrays, handle missing data, and compare arrays with broadcasting."
+  },
+  {
+   "title": "Python's reduce(): From Functional to Pythonic Style",
+   "link": "https://realpython.com/python-reduce-function/",
+   "source": "Real Python",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "Learn how Python's reduce() works and how to use it effectively. You'll also explore modern, Pythonic tools that can replace it in your code."
+  },
+  {
+   "title": "Learn IP Address Concepts With Python's ipaddress Module",
+   "link": "https://realpython.com/python-ipaddress-module/",
+   "source": "Real Python",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "Inspect and manipulate IP addresses as Python objects with Python's ipaddress module, and learn the composition pattern behind its API."
+  },
+  {
+   "title": "Python's assert: Debug and Test Your Code Like a Pro",
+   "link": "https://realpython.com/python-assert-statement/",
+   "source": "Real Python",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "Use Python's assert statement to document, debug, and test your code, and learn why you shouldn't rely on assertions to validate data in production."
+  },
+  {
+   "title": "Quiz: Why Is It Important to Close Files in Python?",
+   "link": "https://realpython.com/quizzes/why-close-file-python/",
+   "source": "Real Python",
+   "date": "2026-12-30T12:00:00+00:00",
+   "summary": "Test your understanding of why closing files matters in Python, from file descriptors and open file limits to buffered writes and context managers."
+  },
+  {
+   "title": "Quiz: Python Bytes",
+   "link": "https://realpython.com/quizzes/python-bytes/",
+   "source": "Real Python",
+   "date": "2026-12-30T12:00:00+00:00",
+   "summary": "In this quiz, you'll test your understanding of Python bytes objects. By working through this quiz, you'll revisit the key concepts related to this low-level data type."
+  },
   {
    "title": "Mike C. Fletcher: PyOpenGL 4.1.0a1 (Vulkan Support)",
    "link": "http://blog.vrplumber.com/b/2026/12/29/pyopengl-410a1-released-vulkan-support/",
@@ -30,32 +72,11 @@
    "summary": "What’s new in 9.3.1? Document cleanup of deleted spelling reports (contributions by vikashkumar302004) Remove spelling reports for deleted documents (contributions by..."
   },
   {
-   "title": "Ruff: A Modern Python Linter for Error-Free and Maintainable Code",
-   "link": "https://realpython.com/ruff-python/",
+   "title": "Build Physical Projects With Python on the Raspberry Pi",
+   "link": "https://realpython.com/python-raspberry-pi/",
    "source": "Real Python",
    "date": "2026-12-29T14:00:00+00:00",
-   "summary": "Learn how to use Ruff, an extremely fast Python linter and formatter, to check your code for errors, fix them automatically, and keep it readable."
-  },
-  {
-   "title": "SOLID Design Principles: Improve Object-Oriented Python Code",
-   "link": "https://realpython.com/solid-principles-python/",
-   "source": "Real Python",
-   "date": "2026-12-29T14:00:00+00:00",
-   "summary": "Learn how to apply SOLID design principles in Python and build maintainable, reusable, and testable object-oriented code."
-  },
-  {
-   "title": "Python's Assignment Operator: Write Robust Assignments",
-   "link": "https://realpython.com/python-assignment-operator/",
-   "source": "Real Python",
-   "date": "2026-12-29T14:00:00+00:00",
-   "summary": "Learn how to use Python's assignment operators to write assignment statements that create, initialize, and update variables in your code."
-  },
-  {
-   "title": "Hands-On Linear Programming: Optimization With Python",
-   "link": "https://realpython.com/linear-programming-python/",
-   "source": "Real Python",
-   "date": "2026-12-29T14:00:00+00:00",
-   "summary": "Learn how to solve optimization problems in Python with linear programming. Use SciPy and PuLP to define models, add constraints, and find solutions."
+   "summary": "Learn to use Python on the Raspberry Pi to build physical computing projects that read sensors and control LEDs, buzzers, and other components."
   },
   {
    "title": "The Python Standard REPL: Try Out Code and Ideas Quickly",
@@ -65,18 +86,11 @@
    "summary": "The Python REPL gives you instant feedback as you code. Learn to use this powerful tool to type, run, debug, edit, and explore Python interactively."
   },
   {
-   "title": "How to Write Docstrings in Python",
-   "link": "https://realpython.com/how-to-write-docstrings-in-python/",
+   "title": "Python's Assignment Operator: Write Robust Assignments",
+   "link": "https://realpython.com/python-assignment-operator/",
    "source": "Real Python",
    "date": "2026-12-29T14:00:00+00:00",
-   "summary": "Learn to write effective Python docstrings that clearly and professionally document your code using best practices and built-in conventions."
-  },
-  {
-   "title": "Python's doctest: Document and Test Your Code at Once",
-   "link": "https://realpython.com/python-doctest/",
-   "source": "Real Python",
-   "date": "2026-12-29T14:00:00+00:00",
-   "summary": "Learn how Python's doctest module turns the usage examples in your documentation and docstrings into automated tests that keep your code reliable."
+   "summary": "Learn how to use Python's assignment operators to write assignment statements that create, initialize, and update variables in your code."
   },
   {
    "title": "How to Split a String in Python",
@@ -86,25 +100,25 @@
    "summary": "Use Python to split strings with .split(), .splitlines(), and re.split(), so you can handle whitespace, custom delimiters, and multiline text."
   },
   {
-   "title": "Build Physical Projects With Python on the Raspberry Pi",
-   "link": "https://realpython.com/python-raspberry-pi/",
+   "title": "Python's doctest: Document and Test Your Code at Once",
+   "link": "https://realpython.com/python-doctest/",
    "source": "Real Python",
    "date": "2026-12-29T14:00:00+00:00",
-   "summary": "Learn to use Python on the Raspberry Pi to build physical computing projects that read sensors and control LEDs, buzzers, and other components."
+   "summary": "Learn how Python's doctest module turns the usage examples in your documentation and docstrings into automated tests that keep your code reliable."
   },
   {
-   "title": "Quiz: The Python Standard REPL: Try Out Code and Ideas Quickly",
-   "link": "https://realpython.com/quizzes/python-repl/",
+   "title": "Hands-On Linear Programming: Optimization With Python",
+   "link": "https://realpython.com/linear-programming-python/",
    "source": "Real Python",
-   "date": "2026-12-29T12:00:00+00:00",
-   "summary": "Test your understanding of the Python standard REPL, which lets you run code interactively to try out ideas, explore libraries, and debug code."
+   "date": "2026-12-29T14:00:00+00:00",
+   "summary": "Learn how to solve optimization problems in Python with linear programming. Use SciPy and PuLP to define models, add constraints, and find solutions."
   },
   {
-   "title": "Quiz: Python Microservices With gRPC",
-   "link": "https://realpython.com/quizzes/python-microservices-grpc/",
-   "source": "Real Python",
-   "date": "2026-12-29T12:00:00+00:00",
-   "summary": "Test your understanding of Python microservices with gRPC, from protobufs and Docker to Kubernetes, interceptors, and graceful shutdowns."
+   "title": "LernerPython blog, from Reuven Lerner: Python decorators: What the @ syntax before a function does",
+   "link": "https://lernerpython.com/2026/12/29/python-decorators-what-the-syntax-before-a-function-does/",
+   "source": "Planet Python",
+   "date": "2026-12-29T07:00:00+00:00",
+   "summary": "@thing before a #Python def applies a decorator — thing: @thing def add(x, y): return x + y In other words: – It’s a callable (function or class) – It takes a callable..."
   },
   {
    "title": "Doug Hellmann: sphinxcontrib-spelling 9.3.0",
@@ -119,13 +133,6 @@
    "source": "Planet Python",
    "date": "2026-12-28T17:00:00+00:00",
    "summary": "How It Started, How It’s Going How it started: July 2016, DjangoCon US, Philadelphia. The first ice cream selfie, just me and a gelato."
-  },
-  {
-   "title": "Build a Maze Solver in Python Using Graphs",
-   "link": "https://realpython.com/python-maze-solver/",
-   "source": "Real Python",
-   "date": "2026-12-28T14:00:00+00:00",
-   "summary": "Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG."
   },
   {
    "title": "LernerPython blog, from Reuven Lerner: Python decorators: What the @ syntax does to your function",
@@ -161,13 +168,6 @@
    "source": "Planet Python",
    "date": "2026-12-27T14:12:15+00:00",
    "summary": "Recently GitHub’s continuous integration (CI) has been annoying: macOS jobs wait forever and then are cancelled because there aren’t enough runners available. Every pull..."
-  },
-  {
-   "title": "LernerPython blog, from Reuven Lerner: Python decorators: Using @ syntax to wrap a function’s output",
-   "link": "https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/",
-   "source": "Planet Python",
-   "date": "2026-12-27T07:00:00+00:00",
-   "summary": "We can rewrite yesterday’s Python further: def deco_output(func): def wrapper(*args): return f'func says {func(*args)}' return wrapper @deco_output # same as \"add =..."
   },
   {
    "title": "Modernising speed.python.org",
