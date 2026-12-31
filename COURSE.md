@@ -374,6 +374,12 @@ This list is generated automatically by `scripts/build_manifest.py`.
 208. [Pandas Pivot Table](11-practice/208-pandas-pivot-table)
 209. [Pandas Time Series Resample](11-practice/209-pandas-time-series-resample)
 210. [Pandas Rolling Average](11-practice/210-pandas-rolling-average)
+211. [Pandas Value Counts and Percentages](11-practice/211-pandas-value-counts-and-percentages)
+212. [Pandas Correlation Matrix](11-practice/212-pandas-correlation-matrix)
+213. [Pandas Binning with cut](11-practice/213-pandas-binning-with-cut)
+214. [Pandas Duplicates and Unique Values](11-practice/214-pandas-duplicates-and-unique-values)
+215. [Pandas Read CSV from Text](11-practice/215-pandas-read-csv-from-text)
+216. [Tic Tac Toe Computer Move](11-practice/216-tic-tac-toe-computer-move)
 
 ### 12 Interview Questions
 

@@ -2256,6 +2256,48 @@
         "files": [
           "main.py"
         ]
+      },
+      {
+        "id": "211-pandas-value-counts-and-percentages",
+        "title": "Pandas Value Counts and Percentages",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "212-pandas-correlation-matrix",
+        "title": "Pandas Correlation Matrix",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "213-pandas-binning-with-cut",
+        "title": "Pandas Binning with cut",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "214-pandas-duplicates-and-unique-values",
+        "title": "Pandas Duplicates and Unique Values",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "215-pandas-read-csv-from-text",
+        "title": "Pandas Read CSV from Text",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "216-tic-tac-toe-computer-move",
+        "title": "Tic Tac Toe Computer Move",
+        "files": [
+          "main.py"
+        ]
       }
     ]
   },
