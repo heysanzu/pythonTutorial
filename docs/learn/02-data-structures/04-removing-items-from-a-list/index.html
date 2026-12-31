@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Removing Items from a List - Data Structures | Python Tutorial</title>
+<meta name="description" content="You can remove by value with remove(), by position with pop() or del, or empty the list with clear().">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/04-removing-items-from-a-list/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Removing Items from a List - Data Structures | Python Tutorial">
+<meta property="og:description" content="You can remove by value with remove(), by position with pop() or del, or empty the list with clear().">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/04-removing-items-from-a-list/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Removing Items from a List - Data Structures | Python Tutorial">
+<meta name="twitter:description" content="You can remove by value with remove(), by position with pop() or del, or empty the list with clear().">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Data Structures", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Removing Items from a List", "item": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/04-removing-items-from-a-list/"}]}, {"@type": "TechArticle", "headline": "Removing Items from a List", "description": "You can remove by value with remove(), by position with pop() or del, or empty the list with clear().", "url": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/04-removing-items-from-a-list/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Data Structures</nav>
+<article class="prose">
+<h1>Removing Items from a List</h1>
+<h2>Definition</h2>
+<p>You can remove by <strong>value</strong> with <code>remove()</code>, by <strong>position</strong> with <code>pop()</code> or <code>del</code>, or empty the list with <code>clear()</code>.</p>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">items.remove(x)      # first x, error if missing</span><span class="ln">items.pop()          # last item, returns it</span><span class="ln">items.pop(index)     # item at index, returns it</span><span class="ln">del items[index]     # delete by position</span><span class="ln">items.clear()        # remove everything</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["Remove something"]) --&gt; B{"What do you know?"}
+    B --&gt;|"The value"| C["remove(value)"]
+    B --&gt;|"The position and you want the item"| D["pop(index)"]
+    B --&gt;|"The position only"| E["del items[index]"]
+    B --&gt;|"Nothing, empty it"| F["clear()"]
+    C --&gt; G(["List is shorter"])
+    D --&gt; G
+    E --&gt; G
+    F --&gt; G</pre></div>
+<h2>Key points</h2>
+<ul><li><code>remove()</code> raises <code>ValueError</code> when the value is not in the list.</li><li><code>pop()</code> on an empty list raises <code>IndexError</code>.</li><li>Do not remove items from a list while looping over it, loop over a copy instead.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">items = [5, 3, 8, 3, 9, 1]</span><span class="ln">items.remove(3)</span><span class="ln">print(items)</span><span class="ln">last = items.pop()</span><span class="ln">print(last, items)</span><span class="ln">second = items.pop(1)</span><span class="ln">print(second, items)</span><span class="ln">del items[0]</span><span class="ln">print(items)</span><span class="ln">items.clear()</span><span class="ln">print(items)</span><span class="ln"></span><span class="ln">data = [1, 2, 3, 4, 5, 6]</span><span class="ln">data = [n for n in data if n % 2 == 1]</span><span class="ln">print(data)</span><span class="ln"></span><span class="ln">try:</span><span class="ln">    [1, 2].remove(9)</span><span class="ln">except ValueError as error:</span><span class="ln">    print("ValueError:", error)</span></pre>
+<p class="runline"><span>cd 02-data-structures/04-removing-items-from-a-list &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/02-data-structures/04-removing-items-from-a-list">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/02-data-structures/03-adding-items-to-a-list/"><small>Previous</small><span>Adding Items to a List</span></a><a class="next" href="../../../learn/02-data-structures/05-sorting-a-list/"><small>Next</small><span>Sorting a List</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

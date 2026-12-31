@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Searching and Counting in a List | Python Tutorial</title>
+<meta name="description" content="Use in to test whether a value exists, index() to find its position, and count() to see how many times it appears. Built-ins len, min, max and sum...">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/06-searching-and-counting-in-a-list/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Searching and Counting in a List | Python Tutorial">
+<meta property="og:description" content="Use in to test whether a value exists, index() to find its position, and count() to see how many times it appears. Built-ins len, min, max and sum...">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/06-searching-and-counting-in-a-list/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Searching and Counting in a List | Python Tutorial">
+<meta name="twitter:description" content="Use in to test whether a value exists, index() to find its position, and count() to see how many times it appears. Built-ins len, min, max and sum...">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Data Structures", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Searching and Counting in a List", "item": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/06-searching-and-counting-in-a-list/"}]}, {"@type": "TechArticle", "headline": "Searching and Counting in a List", "description": "Use in to test whether a value exists, index() to find its position, and count() to see how many times it appears. Built-ins len, min, max and sum...", "url": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/06-searching-and-counting-in-a-list/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Data Structures</nav>
+<article class="prose">
+<h1>Searching and Counting in a List</h1>
+<h2>Definition</h2>
+<p>Use <code>in</code> to test whether a value exists, <code>index()</code> to find its position, and <code>count()</code> to see how many times it appears. Built-ins <code>len</code>, <code>min</code>, <code>max</code> and <code>sum</code> describe the whole list.</p>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">x in items</span><span class="ln">items.index(x)</span><span class="ln">items.count(x)</span><span class="ln">len(items), min(items), max(items), sum(items)</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["Look for x in items"]) --&gt; B{"x in items?"}
+    B --&gt;|No| C["Not found, index would raise ValueError"]
+    B --&gt;|Yes| D["index(x) gives the first position"]
+    D --&gt; E["count(x) says how many copies"]
+    C --&gt; F(["End"])
+    E --&gt; F</pre></div>
+<h2>Key points</h2>
+<ul><li><code>in</code> on a list checks every item (slow for big lists). Use a set for fast lookups.</li><li><code>index()</code> returns only the first match.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">items = [4, 8, 15, 16, 23, 42, 8]</span><span class="ln">print(15 in items, 99 in items)</span><span class="ln">print(items.index(8), items.index(8, 2))</span><span class="ln">print(items.count(8), items.count(5))</span><span class="ln">print(len(items), min(items), max(items), sum(items))</span><span class="ln"></span><span class="ln">if 99 in items:</span><span class="ln">    print(items.index(99))</span><span class="ln">else:</span><span class="ln">    print("99 is not in the list")</span><span class="ln"></span><span class="ln">positions = [i for i, n in enumerate(items) if n == 8]</span><span class="ln">print(positions)</span></pre>
+<p class="runline"><span>cd 02-data-structures/06-searching-and-counting-in-a-list &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/02-data-structures/06-searching-and-counting-in-a-list">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/02-data-structures/05-sorting-a-list/"><small>Previous</small><span>Sorting a List</span></a><a class="next" href="../../../learn/02-data-structures/07-copying-a-list/"><small>Next</small><span>Copying a List</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

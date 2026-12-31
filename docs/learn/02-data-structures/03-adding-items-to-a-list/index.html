@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adding Items to a List - Data Structures | Python Tutorial</title>
+<meta name="description" content="Lists grow with three methods: append() adds one item at the end, insert() adds one item at a position, and extend() adds every item of another sequence.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/03-adding-items-to-a-list/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Adding Items to a List - Data Structures | Python Tutorial">
+<meta property="og:description" content="Lists grow with three methods: append() adds one item at the end, insert() adds one item at a position, and extend() adds every item of another sequence.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/03-adding-items-to-a-list/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adding Items to a List - Data Structures | Python Tutorial">
+<meta name="twitter:description" content="Lists grow with three methods: append() adds one item at the end, insert() adds one item at a position, and extend() adds every item of another sequence.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Data Structures", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Adding Items to a List", "item": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/03-adding-items-to-a-list/"}]}, {"@type": "TechArticle", "headline": "Adding Items to a List", "description": "Lists grow with three methods: append() adds one item at the end, insert() adds one item at a position, and extend() adds every item of another sequence.", "url": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/03-adding-items-to-a-list/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Data Structures</nav>
+<article class="prose">
+<h1>Adding Items to a List</h1>
+<h2>Definition</h2>
+<p>Lists grow with three methods: <code>append()</code> adds one item at the end, <code>insert()</code> adds one item at a position, and <code>extend()</code> adds every item of another sequence.</p>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">items.append(x)</span><span class="ln">items.insert(index, x)</span><span class="ln">items.extend([x, y, z])</span><span class="ln">items += [x, y]</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["Add something to a list"]) --&gt; B{"How many items?"}
+    B --&gt;|"One, at the end"| C["append(x)"]
+    B --&gt;|"One, at a position"| D["insert(index, x)"]
+    B --&gt;|"Many"| E["extend(other_list)"]
+    C --&gt; F(["The list is changed in place"])
+    D --&gt; F
+    E --&gt; F</pre></div>
+<h2>Key points</h2>
+<ul><li><code>append([1, 2])</code> adds the list as <strong>one</strong> item, <code>extend([1, 2])</code> adds two items.</li><li><code>insert(0, x)</code> puts an item at the front (slower for big lists).</li><li>These methods return <code>None</code>, they change the list itself.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">items = ["a", "b"]</span><span class="ln">items.append("c")</span><span class="ln">print(items)</span><span class="ln">items.insert(0, "start")</span><span class="ln">print(items)</span><span class="ln">items.extend(["x", "y"])</span><span class="ln">print(items)</span><span class="ln">items += ["z"]</span><span class="ln">print(items)</span><span class="ln"></span><span class="ln">nested = [1, 2]</span><span class="ln">nested.append([3, 4])</span><span class="ln">print(nested, len(nested))</span><span class="ln">nested = [1, 2]</span><span class="ln">nested.extend([3, 4])</span><span class="ln">print(nested, len(nested))</span><span class="ln"></span><span class="ln">print(["a"].append("b"))</span></pre>
+<p class="runline"><span>cd 02-data-structures/03-adding-items-to-a-list &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/02-data-structures/03-adding-items-to-a-list">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/02-data-structures/02-list-indexing-and-slicing/"><small>Previous</small><span>List Indexing and Slicing</span></a><a class="next" href="../../../learn/02-data-structures/04-removing-items-from-a-list/"><small>Next</small><span>Removing Items from a List</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

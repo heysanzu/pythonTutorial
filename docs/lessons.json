@@ -220,36 +220,162 @@
         ]
       },
       {
-        "id": "02-tuples",
+        "id": "02-list-indexing-and-slicing",
+        "title": "List Indexing and Slicing",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "03-adding-items-to-a-list",
+        "title": "Adding Items to a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-removing-items-from-a-list",
+        "title": "Removing Items from a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-sorting-a-list",
+        "title": "Sorting a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-searching-and-counting-in-a-list",
+        "title": "Searching and Counting in a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "07-copying-a-list",
+        "title": "Copying a List",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "08-nested-lists",
+        "title": "Nested Lists",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "09-list-comprehension",
+        "title": "List Comprehension",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "10-tuples",
         "title": "Tuples",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "03-sets",
+        "id": "11-tuple-unpacking",
+        "title": "Tuple Unpacking",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "12-sets",
         "title": "Sets",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "04-dictionaries",
+        "id": "13-set-operations",
+        "title": "Set Operations",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "14-dictionaries",
         "title": "Dictionaries",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "05-comprehensions",
-        "title": "Comprehensions",
+        "id": "15-dictionary-methods",
+        "title": "Dictionary Methods",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "06-collections-module",
-        "title": "The collections Module",
+        "id": "16-looping-over-a-dictionary",
+        "title": "Looping over a Dictionary",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "17-nested-dictionaries",
+        "title": "Nested Dictionaries",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "18-dictionary-comprehension",
+        "title": "Dictionary Comprehension",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "19-counter",
+        "title": "Counter",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "20-defaultdict",
+        "title": "defaultdict",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "21-deque",
+        "title": "deque",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "22-namedtuple",
+        "title": "namedtuple",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "23-mutable-vs-immutable",
+        "title": "Mutable and Immutable Types",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "24-choosing-a-data-structure",
+        "title": "Choosing a Data Structure",
         "files": [
           "main.py"
         ]

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorting a List - Data Structures | Python Tutorial</title>
+<meta name="description" content="sort() orders a list in place. sorted() returns a new sorted list and leaves the original alone. Both accept reverse=True and a key function.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/05-sorting-a-list/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Sorting a List - Data Structures | Python Tutorial">
+<meta property="og:description" content="sort() orders a list in place. sorted() returns a new sorted list and leaves the original alone. Both accept reverse=True and a key function.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/05-sorting-a-list/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sorting a List - Data Structures | Python Tutorial">
+<meta name="twitter:description" content="sort() orders a list in place. sorted() returns a new sorted list and leaves the original alone. Both accept reverse=True and a key function.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Data Structures", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Sorting a List", "item": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/05-sorting-a-list/"}]}, {"@type": "TechArticle", "headline": "Sorting a List", "description": "sort() orders a list in place. sorted() returns a new sorted list and leaves the original alone. Both accept reverse=True and a key function.", "url": "https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/05-sorting-a-list/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Data Structures</nav>
+<article class="prose">
+<h1>Sorting a List</h1>
+<h2>Definition</h2>
+<p><code>sort()</code> orders a list <strong>in place</strong>. <code>sorted()</code> returns a <strong>new</strong> sorted list and leaves the original alone. Both accept <code>reverse=True</code> and a <code>key</code> function.</p>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">items.sort()</span><span class="ln">items.sort(reverse=True)</span><span class="ln">new = sorted(items, key=len)</span><span class="ln">items.reverse()</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["Need a sorted list"]) --&gt; B{"Keep the original order?"}
+    B --&gt;|Yes| C["new_list = sorted(items)"]
+    B --&gt;|No| D["items.sort()"]
+    C --&gt; E{"Special order?"}
+    D --&gt; E
+    E --&gt;|Yes| F["Add key=function or reverse=True"]
+    E --&gt;|No| G(["Done"])
+    F --&gt; G</pre></div>
+<h2>Key points</h2>
+<ul><li>Python's sort is stable: equal items keep their original order.</li><li>All items must be comparable, you cannot sort numbers together with text.</li><li><code>key</code> is called once for each item, for example <code>key=str.lower</code>.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">nums = [34, 7, 23, 32, 5, 62]</span><span class="ln">print(sorted(nums), nums)</span><span class="ln">nums.sort(reverse=True)</span><span class="ln">print(nums)</span><span class="ln"></span><span class="ln">words = ["banana", "Apple", "cherry", "date"]</span><span class="ln">print(sorted(words))</span><span class="ln">print(sorted(words, key=str.lower))</span><span class="ln">print(sorted(words, key=len))</span><span class="ln"></span><span class="ln">people = [("Ana", 30), ("Raj", 22), ("Lee", 27)]</span><span class="ln">print(sorted(people, key=lambda p: p[1]))</span><span class="ln">print(list(reversed([1, 2, 3])))</span></pre>
+<p class="runline"><span>cd 02-data-structures/05-sorting-a-list &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/02-data-structures/05-sorting-a-list">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/02-data-structures/04-removing-items-from-a-list/"><small>Previous</small><span>Removing Items from a List</span></a><a class="next" href="../../../learn/02-data-structures/06-searching-and-counting-in-a-list/"><small>Next</small><span>Searching and Counting in a List</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>
