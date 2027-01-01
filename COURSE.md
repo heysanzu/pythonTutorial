@@ -90,9 +90,25 @@ This list is generated automatically by `scripts/build_manifest.py`.
 
 ### 03 Functions
 
-1. [Functions](03-functions/01-functions)
-2. [Lambda, map, filter, sorted](03-functions/02-lambda-map-filter)
-3. [Scope, Closures and Recursion](03-functions/03-scope-recursion)
+1. [Defining and Calling a Function](03-functions/01-defining-and-calling-a-function)
+2. [Parameters and Arguments](03-functions/02-parameters-and-arguments)
+3. [The return Statement](03-functions/03-return-statement)
+4. [Returning Multiple Values](03-functions/04-returning-multiple-values)
+5. [Default Arguments](03-functions/05-default-arguments)
+6. [Keyword Arguments](03-functions/06-keyword-arguments)
+7. [*args: Any Number of Positional Arguments](03-functions/07-args-variable-positional)
+8. [**kwargs: Any Number of Keyword Arguments](03-functions/08-kwargs-variable-keyword)
+9. [Docstrings](03-functions/09-docstrings)
+10. [Scope: Local and Global Variables](03-functions/10-scope-local-and-global)
+11. [Closures and nonlocal](03-functions/11-nonlocal-and-closures)
+12. [Lambda Functions](03-functions/12-lambda-functions)
+13. [The map() Function](03-functions/13-map-function)
+14. [The filter() Function](03-functions/14-filter-function)
+15. [The reduce() Function](03-functions/15-reduce-function)
+16. [sorted() with a key Function](03-functions/16-sorted-with-key)
+17. [Recursion](03-functions/17-recursion)
+18. [Recursion with Memoization](03-functions/18-recursion-with-memoization)
+19. [Higher-Order Functions](03-functions/19-higher-order-functions)
 
 ### 04 OOP
 

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parameters and Arguments - Functions | Python Tutorial</title>
+<meta name="description" content="Parameters are the names in the function definition. Arguments are the actual values you pass in the call. Arguments are matched to parameters by position.">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/03-functions/02-parameters-and-arguments/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Parameters and Arguments - Functions | Python Tutorial">
+<meta property="og:description" content="Parameters are the names in the function definition. Arguments are the actual values you pass in the call. Arguments are matched to parameters by position.">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/03-functions/02-parameters-and-arguments/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Parameters and Arguments - Functions | Python Tutorial">
+<meta name="twitter:description" content="Parameters are the names in the function definition. Arguments are the actual values you pass in the call. Arguments are matched to parameters by position.">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Functions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Parameters and Arguments", "item": "https://heysanzu.github.io/pythonTutorial/learn/03-functions/02-parameters-and-arguments/"}]}, {"@type": "TechArticle", "headline": "Parameters and Arguments", "description": "Parameters are the names in the function definition. Arguments are the actual values you pass in the call. Arguments are matched to parameters by position.", "url": "https://heysanzu.github.io/pythonTutorial/learn/03-functions/02-parameters-and-arguments/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Functions</nav>
+<article class="prose">
+<h1>Parameters and Arguments</h1>
+<h2>Definition</h2>
+<p><strong>Parameters</strong> are the names in the function definition. <strong>Arguments</strong> are the actual values you pass in the call. Arguments are matched to parameters by position.</p>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">def power(base, exponent):      # base and exponent are parameters</span><span class="ln">    return base ** exponent</span><span class="ln"></span><span class="ln">power(2, 10)                    # 2 and 10 are arguments</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["power(2, 10)"]) --&gt; B["Argument 2 goes to base"]
+    B --&gt; C["Argument 10 goes to exponent"]
+    C --&gt; D{"Right number of arguments?"}
+    D --&gt;|Yes| E["Run the body"]
+    D --&gt;|No| F["TypeError"]</pre></div>
+<h2>Key points</h2>
+<ul><li>Too few or too many arguments cause a <code>TypeError</code>.</li><li>Arguments can be any object: numbers, text, lists, even other functions.</li><li>Changing a mutable argument (like a list) inside the function changes the original.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">def power(base, exponent):</span><span class="ln">    return base ** exponent</span><span class="ln"></span><span class="ln">print(power(2, 10), power(3, 2), power(exponent=2, base=5))</span><span class="ln"></span><span class="ln">def add_item(items, item):</span><span class="ln">    items.append(item)</span><span class="ln"></span><span class="ln">cart = ["pen"]</span><span class="ln">add_item(cart, "book")</span><span class="ln">print(cart)</span><span class="ln"></span><span class="ln">try:</span><span class="ln">    power(2)</span><span class="ln">except TypeError as error:</span><span class="ln">    print("TypeError:", error)</span><span class="ln">try:</span><span class="ln">    power(1, 2, 3)</span><span class="ln">except TypeError as error:</span><span class="ln">    print("TypeError:", error)</span></pre>
+<p class="runline"><span>cd 03-functions/02-parameters-and-arguments &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/03-functions/02-parameters-and-arguments">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/03-functions/01-defining-and-calling-a-function/"><small>Previous</small><span>Defining and Calling a Function</span></a><a class="next" href="../../../learn/03-functions/03-return-statement/"><small>Next</small><span>The return Statement</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>

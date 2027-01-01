@@ -57,9 +57,25 @@
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/22-namedtuple/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/23-mutable-vs-immutable/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/02-data-structures/24-choosing-a-data-structure/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/01-functions/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/02-lambda-map-filter/</loc></url>
-  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/03-scope-recursion/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/01-defining-and-calling-a-function/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/02-parameters-and-arguments/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/03-return-statement/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/04-returning-multiple-values/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/05-default-arguments/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/06-keyword-arguments/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/07-args-variable-positional/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/08-kwargs-variable-keyword/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/09-docstrings/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/10-scope-local-and-global/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/11-nonlocal-and-closures/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/12-lambda-functions/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/13-map-function/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/14-filter-function/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/15-reduce-function/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/16-sorted-with-key/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/17-recursion/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/18-recursion-with-memoization/</loc></url>
+  <url><loc>https://heysanzu.github.io/pythonTutorial/learn/03-functions/19-higher-order-functions/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/04-oop/01-classes-objects/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/04-oop/02-inheritance/</loc></url>
   <url><loc>https://heysanzu.github.io/pythonTutorial/learn/04-oop/03-dunder-methods/</loc></url>

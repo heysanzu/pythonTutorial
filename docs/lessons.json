@@ -387,22 +387,134 @@
     "title": "Functions",
     "topics": [
       {
-        "id": "01-functions",
-        "title": "Functions",
+        "id": "01-defining-and-calling-a-function",
+        "title": "Defining and Calling a Function",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "02-lambda-map-filter",
-        "title": "Lambda, map, filter, sorted",
+        "id": "02-parameters-and-arguments",
+        "title": "Parameters and Arguments",
         "files": [
           "main.py"
         ]
       },
       {
-        "id": "03-scope-recursion",
-        "title": "Scope, Closures and Recursion",
+        "id": "03-return-statement",
+        "title": "The return Statement",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "04-returning-multiple-values",
+        "title": "Returning Multiple Values",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "05-default-arguments",
+        "title": "Default Arguments",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "06-keyword-arguments",
+        "title": "Keyword Arguments",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "07-args-variable-positional",
+        "title": "*args: Any Number of Positional Arguments",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "08-kwargs-variable-keyword",
+        "title": "**kwargs: Any Number of Keyword Arguments",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "09-docstrings",
+        "title": "Docstrings",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "10-scope-local-and-global",
+        "title": "Scope: Local and Global Variables",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "11-nonlocal-and-closures",
+        "title": "Closures and nonlocal",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "12-lambda-functions",
+        "title": "Lambda Functions",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "13-map-function",
+        "title": "The map() Function",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "14-filter-function",
+        "title": "The filter() Function",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "15-reduce-function",
+        "title": "The reduce() Function",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "16-sorted-with-key",
+        "title": "sorted() with a key Function",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "17-recursion",
+        "title": "Recursion",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "18-recursion-with-memoization",
+        "title": "Recursion with Memoization",
+        "files": [
+          "main.py"
+        ]
+      },
+      {
+        "id": "19-higher-order-functions",
+        "title": "Higher-Order Functions",
         "files": [
           "main.py"
         ]

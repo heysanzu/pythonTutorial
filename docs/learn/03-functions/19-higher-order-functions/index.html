@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Higher-Order Functions | Python Tutorial</title>
+<meta name="description" content="In Python functions are values. A higher-order function takes another function as an argument, or returns a function. map, filter and sorted(key=...) are...">
+<link rel="canonical" href="https://heysanzu.github.io/pythonTutorial/learn/03-functions/19-higher-order-functions/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="@heysanzu">
+<meta name="theme-color" id="themeColor" content="#ffffff">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../../fonts/comic_sans_regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Python Tutorial">
+<meta property="og:title" content="Higher-Order Functions | Python Tutorial">
+<meta property="og:description" content="In Python functions are values. A higher-order function takes another function as an argument, or returns a function. map, filter and sorted(key=...) are...">
+<meta property="og:url" content="https://heysanzu.github.io/pythonTutorial/learn/03-functions/19-higher-order-functions/">
+<meta property="og:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Python Tutorial: Zero to Hero by @heysanzu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Higher-Order Functions | Python Tutorial">
+<meta name="twitter:description" content="In Python functions are values. A higher-order function takes another function as an argument, or returns a function. map, filter and sorted(key=...) are...">
+<meta name="twitter:image" content="https://heysanzu.github.io/pythonTutorial/assets/og-image.png">
+<link rel="stylesheet" href="../../../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heysanzu.github.io/pythonTutorial/"}, {"@type": "ListItem", "position": 2, "name": "Lessons", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 3, "name": "Functions", "item": "https://heysanzu.github.io/pythonTutorial/learn/"}, {"@type": "ListItem", "position": 4, "name": "Higher-Order Functions", "item": "https://heysanzu.github.io/pythonTutorial/learn/03-functions/19-higher-order-functions/"}]}, {"@type": "TechArticle", "headline": "Higher-Order Functions", "description": "In Python functions are values. A higher-order function takes another function as an argument, or returns a function. map, filter and sorted(key=...) are...", "url": "https://heysanzu.github.io/pythonTutorial/learn/03-functions/19-higher-order-functions/", "inLanguage": "en", "image": "https://heysanzu.github.io/pythonTutorial/assets/og-image.png", "author": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "publisher": {"@type": "Person", "name": "heysanzu", "url": "https://github.com/heysanzu"}, "isPartOf": {"@type": "WebSite", "name": "Python Tutorial", "url": "https://heysanzu.github.io/pythonTutorial/"}, "learningResourceType": "tutorial", "educationalLevel": "Beginner to Advanced"}]}</script>
+
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../../../">
+      <img src="../../../assets/icon-192.png" alt="" width="28" height="28">
+      <span>pythonTutorial</span>
+    </a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="../../../learn/" aria-label="All lessons" data-icon="book"></a>
+      <a class="icon-btn" href="../../../ide/" aria-label="Python IDE" data-icon="terminal"></a>
+      <a class="icon-btn" href="https://github.com/heysanzu" target="_blank" rel="noopener" aria-label="GitHub profile @heysanzu" data-icon="github"></a>
+      <button class="icon-btn" id="installBtn" data-install type="button" hidden aria-label="Install app" data-icon="download"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+    </nav>
+  </header>
+  <main class="static-wrap" id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> / <a href="../../../learn/">Lessons</a> / Functions</nav>
+<article class="prose">
+<h1>Higher-Order Functions</h1>
+<h2>Definition</h2>
+<p>In Python <strong>functions are values</strong>. A <strong>higher-order function</strong> takes another function as an argument, or returns a function. <code>map</code>, <code>filter</code> and <code>sorted(key=...)</code> are all higher-order functions.</p>
+<h2>Syntax</h2>
+<pre class="code" data-lang="python"><span class="ln">def apply(func, value):</span><span class="ln">    return func(value)</span><span class="ln"></span><span class="ln">apply(abs, -5)</span></pre>
+<h2>Flowchart</h2>
+<div class="diagram"><pre class="mermaid">flowchart TD
+    A(["apply(func, value)"]) --&gt; B["func is just a name pointing to a function"]
+    B --&gt; C["Call func(value)"]
+    C --&gt; D(["Return what func returned"])
+    E(["make_adder(5)"]) --&gt; F["Define add inside"]
+    F --&gt; G(["Return the function add"])</pre></div>
+<h2>Key points</h2>
+<ul><li>Store functions in lists and dictionaries to choose behaviour by name.</li><li>Pass a function without brackets: <code>apply(abs, -5)</code>. With brackets you would call it first.</li></ul>
+<h2>Code</h2>
+<h3>main.py</h3>
+<pre class="code" data-lang="python"><span class="ln">def apply(func, value):</span><span class="ln">    return func(value)</span><span class="ln"></span><span class="ln">print(apply(abs, -5), apply(str.upper, "hi"), apply(lambda x: x * x, 7))</span><span class="ln"></span><span class="ln">def make_adder(n):</span><span class="ln">    def add(x):</span><span class="ln">        return x + n</span><span class="ln">    return add</span><span class="ln"></span><span class="ln">add5 = make_adder(5)</span><span class="ln">print(add5(10), make_adder(100)(1))</span><span class="ln"></span><span class="ln">operations = {"double": lambda x: x * 2, "square": lambda x: x ** 2, "negate": lambda x: -x}</span><span class="ln">for name, fn in operations.items():</span><span class="ln">    print(name, fn(6))</span><span class="ln"></span><span class="ln">def compose(f, g):</span><span class="ln">    return lambda x: f(g(x))</span><span class="ln"></span><span class="ln">inc_then_double = compose(lambda x: x * 2, lambda x: x + 1)</span><span class="ln">print(inc_then_double(4))</span></pre>
+<p class="runline"><span>cd 03-functions/19-higher-order-functions &amp;&amp; python main.py</span></p>
+<p class="actions"><a class="btn" href="../../../#/03-functions/19-higher-order-functions">Open interactive lesson</a> <a class="btn ghost" href="../../../ide/">Open Python IDE</a></p>
+</article>
+<nav class="pager" aria-label="Previous and next lesson"><a class="prev" href="../../../learn/03-functions/18-recursion-with-memoization/"><small>Previous</small><span>Recursion with Memoization</span></a><a class="next" href="../../../learn/04-oop/01-classes-objects/"><small>Next</small><span>Classes and Objects</span></a></nav>
+  </main>
+  <footer class="footer">
+    <span>Made by <a href="https://github.com/heysanzu" target="_blank" rel="noopener">@heysanzu</a></span>
+    <a href="https://github.com/heysanzu/pythonTutorial" target="_blank" rel="noopener">Source on GitHub</a>
+  </footer>
+  <script src="../../../js/icons.js"></script>
+  <script src="../../../js/markdown.js"></script>
+  <script src="../../../js/highlight.js"></script>
+  <script src="../../../js/diagrams.js"></script>
+  <script src="../../../js/static-page.js"></script>
+  <script src="../../../js/pwa.js"></script>
+</body>
+</html>
